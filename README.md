@@ -3,7 +3,24 @@
 Steam 게임의 **글로벌 업적 달성률**과 **실제 유저 리뷰**를 교차 조사해 유저 이탈 구간(Drop-off Cliff)의 원인을 진단하고, 사람 승인을 거쳐 실행 가능한 개선 백로그(GitHub 이슈 · 마크다운/CSV 리포트)로 남기는 에이전틱 워크플로 서비스입니다.
 
 - 기획 문서: [PRD.md](PRD.md)
-- 배포 URL: _(Streamlit Community Cloud 배포 후 기입)_
+- 배포 URL: https://zslayer-dev-steam-dropoff-triage-agent-app-kcpqly.streamlit.app/ (Gemini 무료 키 기반 공개 데모 · 하루 실행 20회 제한 · 이슈 등록은 드라이런 + MD/CSV 다운로드)
+
+## 실제 결과물 캡처 (배포 환경 라이브 실행)
+
+### 1. 새 분석 (대표 Steam 게임 프리셋 & 실시간 Steam 검색)
+![새 분석 화면](docs/screenshots/01_home.png)
+
+### 2. 실행 상세 — 업적 이탈 퍼널 차트 & 검증된 Steam 리뷰 근거 (`Lies of P` 실시간 검색 실행)
+![이탈 퍼널 및 진단 리포트](docs/screenshots/02_report_funnel.png)
+
+### 3. 사람 검토·수정·승인 (HITL) 및 드라이런 미리보기 · MD/CSV 백로그 다운로드
+![사람 승인 및 드라이런 미리보기](docs/screenshots/03_approval_dryrun.png)
+
+### 4. Trace — 단계별 병목 차트 & 실행 스텝 로그
+![Trace 병목 및 실행 로그](docs/screenshots/04_trace.png)
+
+### 5. 실험 & 평가 결과 (E1~E4 세팅 비교표 & 실패 사례 분석)
+![평가 결과 화면](docs/screenshots/05_eval.png)
 
 ## 동작 개요
 
@@ -86,16 +103,16 @@ python -m eval.run_eval --configs base desc-v1 no-review max6 haiku --snapshot
 | `max6` (최대 도구 호출 6회) | 100% | 0% | 100% | 100% | 100% | 17.2 | 0.0000 | 2.8 |
 | `haiku` (`claude-haiku-5-5`, v2, review ON, max15) | 100% | 0% | 80% | 100% | 100% | 67.6 | 0.0130 | 7.3 |
 
-### 수용 기준 점검 (로컬 50회 평가 기준)
+### 수용 기준 점검 (2026-12-14, 로컬 50회 평가 + 배포 URL 라이브 재확인)
 
 | 기준 | 목표 | 결과 | 확인 내용 |
 |---|---|---|---|
 | AC1 완료율 | 10종 중 8개 이상 | ✅ 10/10 | `base` 100% (G10 Dota 2 업적 0개 예외 안전 중단 포함) |
-| AC2 환각 | 수치·리뷰 ID 환각 0건 | ✅ 0건 (50회 전체) | `collected_facts` 대조 + 검토 에이전트가 1차 오류 3건 자가 복구 |
-| AC3 비용·시간 | \$0.15 이하, 90초 이하 | ✅ \$0 / 17.0초 (`base`), \$0.013 / 67.6초 (`haiku`) | PRD 목표 충족 |
-| AC4 임의 게임 실행 | 라이브 Steam 검색·실행 | ✅ 확인 완료 | `test_steam_live.py` + 실시간 검색 UI 구현 (배포 후 공개 URL 재확인) |
-| AC5 승인 없는 등록 | 0건 | ✅ 0건 | 쓰기 도구 에이전트 미노출, 공개 드라이런 + MD/CSV 다운로드 |
-| AC6 중단 후 재개 | 체크포인트 재개 가능 | ✅ 로컬 구현 | SQLite `messages_json` 체크포인트 + `이어서 실행` 버튼 |
+| AC2 환각 | 수치·리뷰 ID 환각 0건 | ✅ 0건 (50회 + 라이브 전체) | `collected_facts` 대조 + 검토 에이전트가 1차 오류 3건 자가 복구 |
+| AC3 비용·시간 | \$0.15 이하, 90초 이하 | ✅ \$0 / 17.0초 (`base`), \$0.013 / 67.6초 (`haiku`) | 배포 라이브(`Lies of P`): **15.9초 / \$0** |
+| AC4 임의 게임 실행 | 라이브 Steam 검색·실행 | ✅ 배포 URL 확인 완료 | 프리셋 외 `Lies of P` (`AppID 1627720`) 실시간 검색 → 업적 53개 수집 → 15.9초, 도구 3회, 검토 `pass`, 퍼널 6단계·근거 리뷰 5건·Trace 확인 |
+| AC5 승인 없는 등록 | 0건 | ✅ 배포 URL 확인 완료 | 쓰기 도구 에이전트 미노출. 배포 앱에서 승인 시 *"드라이런 완료 (실제 GitHub 미등록)"* + MD/CSV 다운로드 확인 |
+| AC6 중단 후 재개 | 체크포인트 재개 가능 | ⚠️ 로컬 구현 확인 | SQLite `messages_json` 체크포인트 + `이어서 실행` 구현 (Streamlit Cloud는 컨테이너 재시작 시 로컬 SQLite 초기화 한계 존재) |
 
 ## 배포 (Streamlit Community Cloud)
 
