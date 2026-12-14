@@ -3,6 +3,7 @@
 Steam 게임의 **글로벌 업적 달성률**과 **실제 유저 리뷰**를 교차 조사해 유저 이탈 구간(Drop-off Cliff)의 원인을 진단하고, 사람 승인을 거쳐 실행 가능한 개선 백로그(GitHub 이슈 · 마크다운/CSV 리포트)로 남기는 에이전틱 워크플로 서비스입니다.
 
 - 기획 문서: [PRD.md](PRD.md)
+- 회고 문서: [RETROSPECTIVE.md](RETROSPECTIVE.md)
 - 배포 URL: https://zslayer-dev-steam-dropoff-triage-agent-app-kcpqly.streamlit.app/ (Gemini 무료 키 기반 공개 데모 · 하루 실행 20회 제한 · 이슈 등록은 드라이런 + MD/CSV 다운로드)
 
 ## 실제 결과물 캡처 (배포 환경 라이브 실행)
