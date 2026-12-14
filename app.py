@@ -17,11 +17,13 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-# Streamlit Secrets -> 환경변수 통일
+# Streamlit Secrets -> 환경변수 통일 (문자열/숫자/불리언 모두 지원)
 try:
     for k, v in st.secrets.items():
-        if isinstance(v, str):
-            os.environ.setdefault(k, v)
+        if isinstance(v, (str, int, float, bool)):
+            val = str(v).lower() if isinstance(v, bool) else str(v)
+            if val.strip():
+                os.environ[k] = val
 except Exception:
     from dotenv import load_dotenv
 
@@ -336,6 +338,12 @@ def run_with_status(run_id: str, cfg: AppConfig) -> None:
 
 def badge_html(text: str, cls: str = "pill") -> str:
     return f'<span class="pill {cls}">{html.escape(text)}</span>'
+
+
+def render_html(markup: str) -> None:
+    """CommonMark 빈 줄/들여쓰기 코드블록 오파싱 방지용 HTML 렌더러."""
+    clean = "\n".join(line.strip() for line in markup.splitlines() if line.strip())
+    st.markdown(clean, unsafe_allow_html=True)
 
 
 # ---------------------------------------------------------------------------
@@ -780,7 +788,16 @@ def page_detail() -> None:
         verdict_badge = badge_html(f"검토: {v}", v_cls)
 
     img_html = f'<img src="{steam_header_img(run["appid"])}" alt="banner" />' if run.get("appid") else ""
-    st.markdown(
+    pills_html = " ".join(
+        p for p in [
+            badge_html(status_label, status_cls),
+            verdict_badge,
+            badge_html(f"AppID {run['appid'] or '-'}", "pill-blue"),
+            badge_html(run["config_label"], "pill"),
+            badge_html(f"Run {run_id}", "pill"),
+        ] if p
+    )
+    render_html(
         f"""
         <div class="detail-hero">
             {img_html}
@@ -788,17 +805,10 @@ def page_detail() -> None:
                 <div style="font-size:1.45rem; font-weight:800; color:#F8FAFC; margin-bottom:0.4rem;">
                     {html.escape(run['game_name'] or run['query_text'])}
                 </div>
-                <div class="pill-row">
-                    {badge_html(status_label, status_cls)}
-                    {verdict_badge}
-                    {badge_html(f"AppID {run['appid'] or '-'}", "pill-blue")}
-                    {badge_html(run['config_label'], "pill")}
-                    {badge_html(f"Run {run_id}", "pill")}
-                </div>
+                <div class="pill-row">{pills_html}</div>
             </div>
         </div>
-        """,
-        unsafe_allow_html=True,
+        """
     )
 
     if run["stop_reason"]:
@@ -849,7 +859,7 @@ def page_detail() -> None:
         else:
             r = rep["body"]
             revs_map = db.get_facts(run_id, "review")
-            st.markdown(
+            render_html(
                 f"""
                 <div class="finding-card" style="border-color: rgba(56, 189, 248, 0.35);">
                     <div class="kpi-label" style="margin-bottom: 0.35rem;">핵심 진단 요약</div>
@@ -857,8 +867,7 @@ def page_detail() -> None:
                         {html.escape(r['executive_summary'])}
                     </div>
                 </div>
-                """,
-                unsafe_allow_html=True,
+                """
             )
             if rep.get("review_notes"):
                 with st.expander(f"🧐 검토 에이전트 판정 의견 ({rep['review_verdict']})"):
@@ -875,7 +884,7 @@ def page_detail() -> None:
             st.markdown("#### 2. 이탈 구간별 원인 진단 & 검증된 Steam 리뷰 근거")
             for f in r.get("dropoff_findings", []):
                 cause_cls = CAUSE_PILL.get(f["cause_category"], "pill")
-                st.markdown(
+                render_html(
                     f"""
                     <div class="finding-card">
                         <div class="finding-header">
@@ -893,15 +902,14 @@ def page_detail() -> None:
                             {html.escape(f['root_cause'])}
                         </div>
                     </div>
-                    """,
-                    unsafe_allow_html=True,
+                    """
                 )
                 for q in f.get("evidence_quotes", []):
                     rid = str(q["review_id"])
                     actual = revs_map.get(rid)
                     v_txt = "✅ 실제 수집 원문 검증됨" if actual else "⚠️ 미수집 ID"
                     votes_txt = f" · 도움됨 {actual['votes_up']}표 · {actual['timestamp']}" if actual else ""
-                    st.markdown(
+                    render_html(
                         f"""
                         <div class="review-quote">
                             <div class="review-meta">
@@ -909,8 +917,7 @@ def page_detail() -> None:
                             </div>
                             "{html.escape(q['quote'])}"
                         </div>
-                        """,
-                        unsafe_allow_html=True,
+                        """
                     )
                     if actual:
                         with st.expander(f"리뷰 {rid} 전체 원문 펼치기"):

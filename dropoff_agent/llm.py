@@ -152,7 +152,7 @@ class AnthropicProvider(Provider):
                 output_config={"effort": effort},
                 cache_control={"type": "ephemeral"},
             )
-        except anthropic.APIError as e:
+        except (anthropic.APIError, TypeError, ValueError) as e:
             raise LLMError(f"{e.__class__.__name__}: {e}") from e
 
         stop = {
@@ -216,7 +216,7 @@ class AnthropicProvider(Provider):
                 output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}},
                 messages=[{"role": "user", "content": text}],
             )
-        except anthropic.APIError as e:
+        except (anthropic.APIError, TypeError, ValueError) as e:
             raise LLMError(f"{e.__class__.__name__}: {e}") from e
         usage = Usage(
             resp.model,
