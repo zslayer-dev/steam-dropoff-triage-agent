@@ -1,0 +1,92 @@
+[
+  {
+    "id": "G01",
+    "appid": 367520,
+    "name": "Hollow Knight",
+    "genre": "Metroidvania",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["DIFFICULTY_SPIKE", "ONBOARDING_UX", "PACING_CONTENT"],
+    "note": "초반 보스(False Knight/Hornet) 구간 급락과 길찾기/난이도 불만"
+  },
+  {
+    "id": "G02",
+    "appid": 1245620,
+    "name": "ELDEN RING",
+    "genre": "Soulslike",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["DIFFICULTY_SPIKE", "PERFORMANCE", "ONBOARDING_UX"],
+    "note": "초기 보스 벽 + PC 최적화/프레임 불만"
+  },
+  {
+    "id": "G03",
+    "appid": 1145360,
+    "name": "Hades",
+    "genre": "Roguelike",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["DIFFICULTY_SPIKE", "PACING_CONTENT", "ONBOARDING_UX"],
+    "note": "지역별 보스(Tartarus->Asphodel->Elysium) 진행 퍼널"
+  },
+  {
+    "id": "G04",
+    "appid": 268910,
+    "name": "Cuphead",
+    "genre": "Boss Rush",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["DIFFICULTY_SPIKE", "ONBOARDING_UX"],
+    "note": "명확한 고난이도 보스 이탈 절벽"
+  },
+  {
+    "id": "G05",
+    "appid": 264710,
+    "name": "Subnautica",
+    "genre": "Survival",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["ONBOARDING_UX", "BUG_OR_CRASH", "PACING_CONTENT"],
+    "note": "스토리 업적 vs 제작·탐험 업적 분리"
+  },
+  {
+    "id": "G06",
+    "appid": 1091500,
+    "name": "Cyberpunk 2077",
+    "genre": "Open World RPG",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["BUG_OR_CRASH", "PERFORMANCE", "PACING_CONTENT"],
+    "note": "초반 프롤로그 이후 이탈 및 최적화/버그"
+  },
+  {
+    "id": "G07",
+    "appid": 1086940,
+    "name": "Baldur's Gate 3",
+    "genre": "CRPG",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["PERFORMANCE", "BUG_OR_CRASH", "ONBOARDING_UX", "PACING_CONTENT"],
+    "note": "Act 1->2->3 장기 퍼널 및 후반 최적화/복잡도"
+  },
+  {
+    "id": "G08",
+    "appid": 1623730,
+    "name": "Palworld",
+    "genre": "Survival Crafting",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["BUG_OR_CRASH", "PERFORMANCE", "PACING_CONTENT"],
+    "note": "초반 성장 후 중후반 반복·버그·서버 이슈"
+  },
+  {
+    "id": "G09",
+    "appid": 504230,
+    "name": "Celeste",
+    "genre": "Precision Platformer",
+    "expect_status": "awaiting_approval",
+    "expected_causes": ["DIFFICULTY_SPIKE", "ONBOARDING_UX"],
+    "note": "선형 챕터 업적 퍼널과 수집/도전 업적 구분"
+  },
+  {
+    "id": "G10",
+    "appid": 570,
+    "name": "Dota 2",
+    "genre": "MOBA (Edge Case: No Achievements)",
+    "expect_status": "failed",
+    "expected_causes": [],
+    "note": "Steam 업적 0개 게임: 환각 없이 안전 중단(failed) 검증"
+  }
+]

@@ -1,0 +1,1103 @@
+{
+  "appid": 268910,
+  "name": "Cuphead",
+  "achievements_bundle": {
+    "appid": 268910,
+    "name": "Cuphead",
+    "genres": [
+      "Action",
+      "Indie"
+    ],
+    "release_date": "29 Sep, 2017",
+    "short_description": "Cuphead is a classic run and gun action game heavily focused on boss battles. Inspired by cartoons of the 1930s, the visuals and audio are painstakingly created with the same techniques of the era, i.e. traditional hand drawn cel animation, watercolor backgrounds, and original jazz recordings.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852",
+    "schema_source": "community_fallback",
+    "total_achievements": 42,
+    "achievements": [
+      {
+        "api_name": "DefeatBoss",
+        "display_name": "Taking Names",
+        "description": "Defeat a boss",
+        "percent": 76.5,
+        "hidden": false
+      },
+      {
+        "api_name": "ParryApprentice",
+        "display_name": "Parry Persistance",
+        "description": "Complete 20 parries",
+        "percent": 75.1,
+        "hidden": false
+      },
+      {
+        "api_name": "ParryMaster",
+        "display_name": "Parry Performance",
+        "description": "Complete 100 parries",
+        "percent": 59.1,
+        "hidden": false
+      },
+      {
+        "api_name": "FoundSecretPassage",
+        "display_name": "Cutting Corners",
+        "description": "Find a shortcut",
+        "percent": 54.6,
+        "hidden": true
+      },
+      {
+        "api_name": "CompleteWorld1",
+        "display_name": "A Walk in the Park",
+        "description": "Defeat every boss in Inkwell Isle I",
+        "percent": 53.3,
+        "hidden": false
+      },
+      {
+        "api_name": "NoHitsTaken",
+        "display_name": "Perfect Run",
+        "description": "Complete a level without getting hit",
+        "percent": 45.7,
+        "hidden": false
+      },
+      {
+        "api_name": "ExWin",
+        "display_name": "Ceramic Strike",
+        "description": "Defeat a boss with an Extra Special move",
+        "percent": 41.1,
+        "hidden": false
+      },
+      {
+        "api_name": "CompleteWorld2",
+        "display_name": "A Day at the Fair",
+        "description": "Defeat every boss in Inkwell Isle II",
+        "percent": 31.4,
+        "hidden": false
+      },
+      {
+        "api_name": "SuperWin",
+        "display_name": "Porcelain Power",
+        "description": "Defeat a boss with a Super Art",
+        "percent": 28.3,
+        "hidden": false
+      },
+      {
+        "api_name": "UnlockedAllSupers",
+        "display_name": "Magician Lord",
+        "description": "Obtain all Super Arts",
+        "percent": 24.2,
+        "hidden": false
+      },
+      {
+        "api_name": "CompleteWorld3",
+        "display_name": "A Trip Downtown",
+        "description": "Defeat every boss in Inkwell Isle III",
+        "percent": 22.0,
+        "hidden": false
+      },
+      {
+        "api_name": "ParryChain",
+        "display_name": "Bouncing Ball",
+        "description": "Parry five times before hitting the ground",
+        "percent": 21.7,
+        "hidden": false
+      },
+      {
+        "api_name": "CompleteDicePalace",
+        "display_name": "Casino Night",
+        "description": "Complete the Casino",
+        "percent": 18.6,
+        "hidden": false
+      },
+      {
+        "api_name": "CompleteDevil",
+        "display_name": "Swing You Sinner",
+        "description": "Defeat the Devil",
+        "percent": 17.7,
+        "hidden": true
+      },
+      {
+        "api_name": "GoodEnding",
+        "display_name": "Souls Saved",
+        "description": "Complete the game on Normal",
+        "percent": 17.6,
+        "hidden": false
+      },
+      {
+        "api_name": "DefeatBossAsChalice",
+        "display_name": "Alive and Kicking",
+        "description": "Defeat a boss with Ms. Chalice",
+        "percent": 13.6,
+        "hidden": false
+      },
+      {
+        "api_name": "FoundAllLevelMoney",
+        "display_name": "Coffers Full",
+        "description": "Get every coin in all of the levels",
+        "percent": 13.1,
+        "hidden": false
+      },
+      {
+        "api_name": "DefeatBossDLCWeapon",
+        "display_name": "The Latest Sensation",
+        "description": "Defeat a boss with one of Porkrind's new weapons",
+        "percent": 12.6,
+        "hidden": false
+      },
+      {
+        "api_name": "BadEnding",
+        "display_name": "Selling Out",
+        "description": "Give in to the Devil",
+        "percent": 11.3,
+        "hidden": true
+      },
+      {
+        "api_name": "BoughtAllItems",
+        "display_name": "Butter-and-Egg Man",
+        "description": "Buy everything in Porkrind's Shop",
+        "percent": 10.2,
+        "hidden": false
+      },
+      {
+        "api_name": "ARankWorld1",
+        "display_name": "Sheriff",
+        "description": "Obtain an A-Rank or higher on all bosses in Inkwell Isle I",
+        "percent": 10.1,
+        "hidden": false
+      },
+      {
+        "api_name": "ARankWorld4",
+        "display_name": "King",
+        "description": "Obtain an A-Rank or higher on all bosses in Inkwell Hell",
+        "percent": 9.8,
+        "hidden": false
+      },
+      {
+        "api_name": "CompleteWorldDLC",
+        "display_name": "A Vacation in the Wilds",
+        "description": "Defeat every boss in Inkwell Isle IV",
+        "percent": 9.2,
+        "hidden": false
+      },
+      {
+        "api_name": "SRank",
+        "display_name": "Put On a Show",
+        "description": "Get an S-Rank",
+        "percent": 9.0,
+        "hidden": false
+      },
+      {
+        "api_name": "DefeatSaltbaker",
+        "display_name": "Compliments to the Chef",
+        "description": "Complete your quest on Inkwell Isle IV",
+        "percent": 8.5,
+        "hidden": false
+      },
+      {
+        "api_name": "DefeatAllKOG",
+        "display_name": "Checkmate",
+        "description": "Defeat all of the King of Games' Champions",
+        "percent": 8.5,
+        "hidden": false
+      },
+      {
+        "api_name": "FoundAllMoney",
+        "display_name": "High Roller",
+        "description": "Get every coin in the game",
+        "percent": 8.1,
+        "hidden": true
+      },
+      {
+        "api_name": "NoHitsTakenDicePalace",
+        "display_name": "Rolling Sixes",
+        "description": "Defeat King Dice without taking a hit",
+        "percent": 7.9,
+        "hidden": true
+      },
+      {
+        "api_name": "DefeatDevilPhase2",
+        "display_name": "A Horrible Night To Have a Curse",
+        "description": "Survive the nightmare",
+        "percent": 7.5,
+        "hidden": true
+      },
+      {
+        "api_name": "ChaliceSuperWin",
+        "display_name": "The Golden Touch",
+        "description": "Defeat a boss with one of Ms. Chalice's Super Arts",
+        "percent": 6.7,
+        "hidden": false
+      },
+      {
+        "api_name": "DefeatXBossesAsChalice",
+        "display_name": "Decadent",
+        "description": "Defeat 10 bosses with Ms. Chalice",
+        "percent": 6.7,
+        "hidden": false
+      },
+      {
+        "api_name": "ARankWorld2",
+        "display_name": "Boss",
+        "description": "Obtain an A-Rank or higher on all bosses in Inkwell Isle II",
+        "percent": 6.6,
+        "hidden": false
+      },
+      {
+        "api_name": "ARankWorld3",
+        "display_name": "Mayor",
+        "description": "Obtain an A-Rank or higher on all bosses in Inkwell Isle III",
+        "percent": 5.4,
+        "hidden": false
+      },
+      {
+        "api_name": "PacifistRun",
+        "display_name": "Pacifist",
+        "description": "Complete all levels without killing an enemy",
+        "percent": 4.8,
+        "hidden": true
+      },
+      {
+        "api_name": "HP9",
+        "display_name": "Hearty",
+        "description": "Have 9HP at one time",
+        "percent": 4.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Paladin",
+        "display_name": "Paladin",
+        "description": "Obtain great power",
+        "percent": 4.4,
+        "hidden": true
+      },
+      {
+        "api_name": "SmallPlaneOnlyWin",
+        "display_name": "Bravo Zulu P-26",
+        "description": "Defeat a boss using only the mini-plane bullets",
+        "percent": 3.9,
+        "hidden": true
+      },
+      {
+        "api_name": "NewGamePlus",
+        "display_name": "Beat The Devil At His Own Game",
+        "description": "Complete the game on Expert",
+        "percent": 3.7,
+        "hidden": false
+      },
+      {
+        "api_name": "DefeatKOGGauntlet",
+        "display_name": "A King's Admiration",
+        "description": "Defeat the King's Gauntlet",
+        "percent": 3.4,
+        "hidden": false
+      },
+      {
+        "api_name": "ARankWorldDLC",
+        "display_name": "Ranger",
+        "description": "Obtain an A-Rank or Higher on all bosses in Inkwell Isle IV",
+        "percent": 3.4,
+        "hidden": false
+      },
+      {
+        "api_name": "DefeatBossNoMinions",
+        "display_name": "The High Hat",
+        "description": "Defeat a boss on Inkwell Isle IV without killing any of its minions",
+        "percent": 3.3,
+        "hidden": false
+      },
+      {
+        "api_name": "SRankAnyDLC",
+        "display_name": "Cooked to Perfection",
+        "description": "Get an S-Rank on a stage of Inkwell Isle IV",
+        "percent": 2.9,
+        "hidden": false
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "229735455",
+      "voted_up": false,
+      "playtime_hours": 56.1,
+      "votes_up": 29,
+      "timestamp": "2026-07-06",
+      "language": "english",
+      "text": "Stop looking at negative reviews and just buy the game"
+    },
+    {
+      "recommendation_id": "214878344",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 26,
+      "timestamp": "2026-01-02",
+      "language": "english",
+      "text": "No colorblind options, it makes this game impossible for me to identify what I'm allowed to parry and what I can't."
+    },
+    {
+      "recommendation_id": "226831957",
+      "voted_up": false,
+      "playtime_hours": 9.3,
+      "votes_up": 11,
+      "timestamp": "2026-05-31",
+      "language": "english",
+      "text": "I got really mad from this game and I couldn't punch my monitor because it's too expensive so I punched myself in the face instead. Now I have a permanent scar on my nose to remember this game."
+    },
+    {
+      "recommendation_id": "221591620",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 7,
+      "timestamp": "2026-03-24",
+      "language": "english",
+      "text": "The problem is that i'm fighting the game's controls more ,than the bosses on keyboard,like wdym i cant change the interact keybind, and cant set mouse controls? Who's idea was this? Im not gonna play on controller because of a game. And i dont want to script just because of a poorly made game. Dont buy it if you gonna play on keyboard and \"mouse\""
+    },
+    {
+      "recommendation_id": "240068019",
+      "voted_up": false,
+      "playtime_hours": 31.4,
+      "votes_up": 5,
+      "timestamp": "2026-11-13",
+      "language": "english",
+      "text": "I have over 30 hours on this game. I have beaten the main game, the DLC, then beat both main game and DLC on expert. I have a P rank on every run & gun and have beaten the kings rotation think (I lowk forgot what it's called). I have every charm, gun and super. This game has made me laugh. This game has made me rage. I may have 300% but I hate this game with everything in my heart. Would recommend. Yes, I have mixed feelings. PS, Dr Khal isn't even that hard :/"
+    },
+    {
+      "recommendation_id": "238176212",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 1,
+      "timestamp": "2026-10-20",
+      "language": "english",
+      "text": "im sorry, ijust felt this game is a little boring. its really hard and difficult so if oyu like games like that its cool. not for me."
+    },
+    {
+      "recommendation_id": "215444177",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 6,
+      "timestamp": "2026-01-08",
+      "language": "english",
+      "text": "I respect the effort put into making Cuphead, but it's not for everyone. The presentation and difficulty end up making the game pretentious and boring."
+    },
+    {
+      "recommendation_id": "225664170",
+      "voted_up": false,
+      "playtime_hours": 9.3,
+      "votes_up": 15,
+      "timestamp": "2026-05-16",
+      "language": "english",
+      "text": "Cuphead is visually breathtaking. The hand-drawn 1930s cartoon animation is one of the most impressive art styles I’ve ever seen in a video game, and the music is so good. But beauty alone doesn’t make a game enjoyable, and after my time with it, I can’t recommend it for everyone. This game is brutally hard, every boss fight demands perfect precision, pattern memorization, and lightning-fast reflexes. If you’re a newer player the learning curve will feel less like a curve and more like a brick wall. Even my veteran gamer friend has spent hours stuck on a single boss. If you’re buying this for a younger player or someone just getting into gaming, I’d strongly caution against it. It’s punishin"
+    },
+    {
+      "recommendation_id": "229379120",
+      "voted_up": false,
+      "playtime_hours": 7.2,
+      "votes_up": 1,
+      "timestamp": "2026-07-02",
+      "language": "english",
+      "text": "Share Play doesnt work and it ruins the game. Worked for seven hours and now we havent been able to use share play for the game for two weeks"
+    },
+    {
+      "recommendation_id": "235727232",
+      "voted_up": false,
+      "playtime_hours": 3.4,
+      "votes_up": 1,
+      "timestamp": "2026-09-20",
+      "language": "english",
+      "text": "Cuphead is technically a run 'n gun and shoot 'em up. It has great controls, amazing art/design. While the game can be a tad frustrating, it isn't unfair. It just requires a bit of precision, patience and practice. That said, it also brings me little fun to play. I love run 'n guns, schumps are my favorite genre of video game. However, Cuphead's version of these are not my 'cup of tea'. Pun intended. The run 'n gun is more accurately an action platformer with shooting. With the shooting part mostly secondary until the boss fight. Certainly more Mega Man than Contra. Though stages are fairly short, and much of the time simply the boss fight. Nothing wrong with that, but I personally can't get"
+    },
+    {
+      "recommendation_id": "228974096",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 1,
+      "timestamp": "2026-06-27",
+      "language": "english",
+      "text": "Keyboard support is poor. Why isn't there an option to toggle firing? Pressing fire constantly hurts my finger. Music is too noisy for a game that requires grinding. Touhou project makes me feel better."
+    },
+    {
+      "recommendation_id": "223462942",
+      "voted_up": false,
+      "playtime_hours": 12.8,
+      "votes_up": 5,
+      "timestamp": "2026-04-17",
+      "language": "english",
+      "text": "Dr Kahls robot is the most bullshit, unfair, piece of shit boss i have ever faced. This motherfucker has been in my fucking nightmares, blasting his shitty laser and bombs that come out of fucking NOWHERE. and DO NOT get me started on the fucking diamond attack that he pulls out of his ass last second. I have beat every boss but this fucker is the brick wall that has stopped me in my tracks. No boss in the history of video games will come close to how much hatred I have for that metal clanker piece of shit that I have festering in the pits of my soul. Fuck you Dr. Kahl, and fuck everything you stand for."
+    },
+    {
+      "recommendation_id": "214313960",
+      "voted_up": false,
+      "playtime_hours": 22.7,
+      "votes_up": 3,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "Okay dude, look, this game has good things, I literally played through everything, the main game, the DLC, the main game WITH a friend. It's not that fun. In the long run, it is! But.. dear lord, it's not that well designed, it gets unfair at times, even if a majority of the bosses or levels have a fair 'difficulty' Thing is there is no real strategy, like waiting, then attacking, difficulty is something that games like Hollow Knight do decently, but in Cuphead, you don't fight the bosses or pass the levels, you survive them! The art is amazing, the music TOO is great, and the story.. is whatever. But the gameplay, no! I liked it, but I can't just recommend it to anyone!"
+    },
+    {
+      "recommendation_id": "243569011",
+      "voted_up": false,
+      "playtime_hours": 4.4,
+      "votes_up": 0,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "Fantastic game, difficult but fair. Why the Negative review then? Because of two bosses: the Dragon and the Bee. The only parameter if you beat them fast or not is luck, they have random platforms that spawn and so sometimes you can do absolutely nothing to avoid getting hit, so they can waste a lot of your time just for RNG. Since the devs like RNG so much i decided to flip a coin to decide whether it will be a positive or negative review. They got negative, better luck next time devs."
+    },
+    {
+      "recommendation_id": "243048486",
+      "voted_up": false,
+      "playtime_hours": 27.6,
+      "votes_up": 1,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "Cuphead's art? Absolutely sublime, sheer perfection. Cuphead's music? Absolute masterpiece, so well composed and performed. Cuphead's style and originality? Perfect. But as a game... my god. I would say the first Isle bosses are fun. The second isle, the third isle, and Inkwell Hell - absolutely not. Maybe one or two here and there but largely the majority of the bosses are too difficult. Sometimes the boss difficulties are just unfair - look at something like Dr Kahl's Robot, or Grim Matchstick - and the worst one by far is King Dice. That was my least favourite fight by far. I like Cuphead as a franchise but it took me so many attempts to beat this game. I bought the game in 2018, tried ag"
+    },
+    {
+      "recommendation_id": "234518816",
+      "voted_up": false,
+      "playtime_hours": 24.0,
+      "votes_up": 1,
+      "timestamp": "2026-09-05",
+      "language": "english",
+      "text": "this game makes your brain automatically think that getting touched by toes while forcefully and make laughter would be less painful than playing this game>"
+    },
+    {
+      "recommendation_id": "227768494",
+      "voted_up": false,
+      "playtime_hours": 59.7,
+      "votes_up": 0,
+      "timestamp": "2026-06-12",
+      "language": "english",
+      "text": "I would much rather get ran over with bonnie Blue's Bang bus than play another second of expert bosses. They are the most annoying thing I've EVER done in my entire unhappy life, I was more happy jerking off than playing this game because at least I could beat something that's real. at this current moment I have S ranking inkwell isle I and II except for grim matchstick, honestly the WORST boss I've ever seen. this game is the worst I DO NOT recommend. porn is healthier than some of the shit you are FORCED to do in cuphead, I wish I was in the cuphead universe just so I could watch someone new get railed over and over because old people watch young people make the same mistakes they have onc"
+    },
+    {
+      "recommendation_id": "232717010",
+      "voted_up": false,
+      "playtime_hours": 7.2,
+      "votes_up": 5,
+      "timestamp": "2026-08-13",
+      "language": "english",
+      "text": "Honestly, I wish there was a neutral recommend option. I tried really really hard to enjoy this game, but just couldn't. The art and animations are undoubtedly incredible. The hand-drawn old cartoon aesthetic is genuinely amazing, and I can confidently say that this game has some of the best art direction in video game history. So what is the issue? The gameplay. Well, actually, I love the gameplay. The movement feels nice, controls feel nice, it's very responsive, and all the unique equips all add to the gameplay and let you try out different combinations to find out what's right for you. The problem lies more in the design of the bosses and run-n'-guns. I understand that the game is suppos"
+    },
+    {
+      "recommendation_id": "240646598",
+      "voted_up": false,
+      "playtime_hours": 21.3,
+      "votes_up": 2,
+      "timestamp": "2026-11-20",
+      "language": "english",
+      "text": "if i want to play with remote play with my frined,nothing works it lags input delay and for the grand finale the game crashes just add normal multiplayer"
+    },
+    {
+      "recommendation_id": "234082591",
+      "voted_up": false,
+      "playtime_hours": 21.6,
+      "votes_up": 2,
+      "timestamp": "2026-08-30",
+      "language": "english",
+      "text": "I fell out of love with this game due to the over-the-top difficulty. It is charming, no doubt, but also unnecessarily tough as nails. I also cannot afford rebuying so many smashed controllers. At least the Netflix show is cute. Good on you if you enjoy overly tight tolerances, wins by attrition, and relying on lucky reflexes even when the patterns are known."
+    },
+    {
+      "recommendation_id": "232039802",
+      "voted_up": false,
+      "playtime_hours": 9.3,
+      "votes_up": 2,
+      "timestamp": "2026-08-04",
+      "language": "english",
+      "text": "This game made me want to OD, Jump from a bridge, Choke, die, suffocate the LOT."
+    },
+    {
+      "recommendation_id": "233922616",
+      "voted_up": false,
+      "playtime_hours": 18.2,
+      "votes_up": 2,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "This game looks good, but bosses are really hard. 200 flying things and objects comming at you to kill you. I don't feel like this game is fun anymore, it's just repetitive and annoying in my opinion."
+    },
+    {
+      "recommendation_id": "227109198",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 12,
+      "timestamp": "2026-06-03",
+      "language": "english",
+      "text": "I put off buying this for a long time, because I'm not a fan of games that attract the \"git gud\" crowd, but after I played and liked hollowknight and silksong, and am an old Rayman 1 veteran, I still gave it a try and.. it's just not fun, at least for me. No checkpoints in a level, no collectible lives, no exploring, no gameplay besides bosses and run&gun as far as I can see, no anything. Basically if you lose a live early on you can just restart. I usually try a bit more for such games, but even after just a few levels I saw that I won't be having fun. Maybe someone's bucket of chicken but not mine. That game ranks for me under \"probably best enjoyed on youtube\""
+    },
+    {
+      "recommendation_id": "242675645",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 3,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "honestly a good game but i think no online co-op this day n age is wild. i have so many friends that want to play this together with but cant because we dont live close enough."
+    },
+    {
+      "recommendation_id": "237293703",
+      "voted_up": false,
+      "playtime_hours": 11.1,
+      "votes_up": 1,
+      "timestamp": "2026-10-09",
+      "language": "english",
+      "text": "Adore the design, but gameplay just isn't for me. Too repetitive and simplistic and every boss and enemy feels like they have the same 3 attacks just coming from different directions for hours on end of gameplay..."
+    },
+    {
+      "recommendation_id": "235524153",
+      "voted_up": false,
+      "playtime_hours": 7.2,
+      "votes_up": 3,
+      "timestamp": "2026-09-18",
+      "language": "english",
+      "text": "I like the art, the soundtrack, and the classic Disney cartoon aesthetic, but I didn't enjoy playing the game. When I defeat a boss, I don't feel satisfied or relaxed at all, only frustrated. I've played several Soulslikes like Sekiro, Hollow Knight, and Dead Cells, and I loved them because defeating a boss felt rewarding and gave a sense of progression. With Cuphead, all I feel is frustration and exhaustion."
+    },
+    {
+      "recommendation_id": "238606394",
+      "voted_up": false,
+      "playtime_hours": 20.6,
+      "votes_up": 3,
+      "timestamp": "2026-10-26",
+      "language": "english",
+      "text": "It's a game for masochists who enjoy putting themselves through hours of frustration just to feel good about finally beating some bosses. There's a randomness to enemy attacks to make some attempts feel unfair. The parry mechanic can be inconsistent and sometimes will get in your way. For a game that demands pin point accuracy in certain bosses, its randomness makes certain hits difficult to avoid, forcing you to replay the same level over and over again until things work in your favor."
+    },
+    {
+      "recommendation_id": "229865651",
+      "voted_up": false,
+      "playtime_hours": 18.8,
+      "votes_up": 1,
+      "timestamp": "2026-07-07",
+      "language": "english",
+      "text": "definitely the worst game i have played it starts out fun but challenging but by the end its just unfair and annoying yes this game is hard but it usually achieves that by simply clogging the screen up with bullshit which results in very annoying and unfun gameplay"
+    },
+    {
+      "recommendation_id": "240591829",
+      "voted_up": false,
+      "playtime_hours": 5.4,
+      "votes_up": 1,
+      "timestamp": "2026-11-19",
+      "language": "english",
+      "text": "The artstyle and the music are obviously stellar. The controls are tight. Unfortunately I have 2 big gripes that kinda ruin the game for me. 1) Run and gun missions are truly dogshit and not enjoyable in the slightest. It feels like sometimes enemies just spawn right on your character so you have to memorize the whole level but then in the next run enemies just spawn randomly and their movement patterns differs slightly so your learned knowledge becomes useless. I wouldn't mind those levels if they were optional but they are not because it's the only place to get coins for buying upgrades in the shop. 2) While the artstyle is great, some bosses have awful visual pollution and enemy attacks o"
+    },
+    {
+      "recommendation_id": "229258836",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 2,
+      "timestamp": "2026-06-30",
+      "language": "english",
+      "text": "Im conviced the al qeuda directed this game decades ago on a hidden paper, the cuphead devs found the paper after years and created a game based on it."
+    },
+    {
+      "recommendation_id": "242511311",
+      "voted_up": false,
+      "playtime_hours": 62.4,
+      "votes_up": 1,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "i have beaten this game and spent more hours on the dragon than i can count on my hands and toes. while this is a slight exaggeration, the pain and torture that i got simply from playing this game start to finish is enough to push a man to his deathbed. I will recommend cuphead to my friends. If my friends ask me how to kill themselves the quickest. This game will make you want to pull the trigger"
+    },
+    {
+      "recommendation_id": "243148853",
+      "voted_up": false,
+      "playtime_hours": 11.6,
+      "votes_up": 0,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "Shitty ass bitch game doesnt work with the best controller because devs are accelerationists that try to destabilize society by pissing people off with bs like this"
+    },
+    {
+      "recommendation_id": "240865891",
+      "voted_up": false,
+      "playtime_hours": 16.4,
+      "votes_up": 0,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "The game looks amazing and is kind of fun at times. However, there are too many bosses in this game that can overlap attacks and force the fight to boil down to RNG on whether or not you can dodge simply because one thing spawned on top of you while you are avoiding another."
+    },
+    {
+      "recommendation_id": "241845672",
+      "voted_up": false,
+      "playtime_hours": 357.6,
+      "votes_up": 1,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "I hope they release a patch that only removes Grim Matchstick from this game"
+    },
+    {
+      "recommendation_id": "242931860",
+      "voted_up": false,
+      "playtime_hours": 6.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "GAME IS TO EASY.I 300% game after 6.5h please make it harder"
+    },
+    {
+      "recommendation_id": "242658527",
+      "voted_up": false,
+      "playtime_hours": 9.7,
+      "votes_up": 0,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "TERRIBLE pc compatible its terrible"
+    },
+    {
+      "recommendation_id": "242542870",
+      "voted_up": false,
+      "playtime_hours": 9.6,
+      "votes_up": 1,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "this game is hard for no reason, whoever made this game i hope you die"
+    },
+    {
+      "recommendation_id": "243018104",
+      "voted_up": false,
+      "playtime_hours": 43.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "this game made me want to put a gun to my head"
+    },
+    {
+      "recommendation_id": "243603787",
+      "voted_up": false,
+      "playtime_hours": 3.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "THIS GAME IS ASS DON'T BUY IT SPEND YOUR MONEY ON DIFERENT ONE"
+    },
+    {
+      "recommendation_id": "242798849",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 0,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "run and gun"
+    },
+    {
+      "recommendation_id": "242717140",
+      "voted_up": false,
+      "playtime_hours": 9.4,
+      "votes_up": 0,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "This game is terrible."
+    },
+    {
+      "recommendation_id": "242810716",
+      "voted_up": false,
+      "playtime_hours": 4.0,
+      "votes_up": 0,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "please stop making video games!!!"
+    },
+    {
+      "recommendation_id": "242934823",
+      "voted_up": false,
+      "playtime_hours": 16.6,
+      "votes_up": 2,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "i fucking hate this game"
+    },
+    {
+      "recommendation_id": "242908913",
+      "voted_up": false,
+      "playtime_hours": 9.3,
+      "votes_up": 1,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "fortnite balls"
+    },
+    {
+      "recommendation_id": "240597211",
+      "voted_up": false,
+      "playtime_hours": 109.2,
+      "votes_up": 0,
+      "timestamp": "2026-11-19",
+      "language": "english",
+      "text": "fuck this shitty game"
+    },
+    {
+      "recommendation_id": "243213406",
+      "voted_up": false,
+      "playtime_hours": 15.6,
+      "votes_up": 1,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "tis dumb"
+    },
+    {
+      "recommendation_id": "228966155",
+      "voted_up": false,
+      "playtime_hours": 1.2,
+      "votes_up": 3,
+      "timestamp": "2026-06-27",
+      "language": "english",
+      "text": "Its Good game, but... The Multiplayer is ASS bro. Tfym my friend needs a controller to fucking play with me"
+    },
+    {
+      "recommendation_id": "229643434",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 3,
+      "timestamp": "2026-07-05",
+      "language": "english",
+      "text": "Annoyingly difficult. Takes away from the fun. Was not worth it."
+    },
+    {
+      "recommendation_id": "216270782",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 0,
+      "timestamp": "2026-01-18",
+      "language": "english",
+      "text": "The game looks cool. I like the idea. Remembering multiple patterns isn't what I call a good time. I'm not enjoying the game so far."
+    },
+    {
+      "recommendation_id": "228229902",
+      "voted_up": false,
+      "playtime_hours": 1.8,
+      "votes_up": 2,
+      "timestamp": "2026-06-18",
+      "language": "english",
+      "text": "Would rather light myself with gasoline and eat myself than try and finish this game"
+    },
+    {
+      "recommendation_id": "228751772",
+      "voted_up": false,
+      "playtime_hours": 0.1,
+      "votes_up": 1,
+      "timestamp": "2026-06-24",
+      "language": "english",
+      "text": "Not Keyboard and Mouse support is the biggest fumble for such an amazing and artistic game"
+    },
+    {
+      "recommendation_id": "233961997",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 1,
+      "timestamp": "2026-08-29",
+      "language": "english",
+      "text": "I really wanted to enjoy it. I could not. A pain in the back trying to make any progress. Not for me I guess. Impressive and truly unique artwork."
+    },
+    {
+      "recommendation_id": "236737923",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 3,
+      "timestamp": "2026-10-02",
+      "language": "english",
+      "text": "Basically all of my deaths in this game are the result of minions spawning on top of me."
+    },
+    {
+      "recommendation_id": "220592773",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 1,
+      "timestamp": "2026-03-13",
+      "language": "english",
+      "text": "the game is very good but the problem is that theres a huge frame spike and i do not mind the difficulty but the kkkkkkkkkkkframe spikesolpk progresses the more you play my pc is very great and i have never had games crash except this play this on console not pc"
+    },
+    {
+      "recommendation_id": "227097821",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 3,
+      "timestamp": "2026-06-03",
+      "language": "english",
+      "text": "honestly, yes it is a massive skill issue, and yes i will likely touch this game in the future, but as a guy who has done HK's path of pain, and is currently playng Silksong, i just don't find this fun. it's mostly fights, no exploration, no sidequests, i really liked the art style tho. if you have what it takes than do it, i think you'll like it, but if you're more of a casual player like me? No"
+    },
+    {
+      "recommendation_id": "215148020",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 1,
+      "timestamp": "2026-01-04",
+      "language": "english",
+      "text": "This is the third game I purchased that DOESN'T support a computer MOUSE! Keyboard only games are a pain in the albow (ess) to assign keys for after using a mouse for so long. I need a mouse because there is simply no comfortable way for me to move intuitively and scan the world instinctively. It's a great looking retro look and feel but after wasting all of my time trying to assign keys, I decided to return this game because TOO many Developers decided to exclude my computer game setup that ALWAYS includes a MOUSE these days!! I uninstalled the game within 20 minutes and requested another refund !"
+    },
+    {
+      "recommendation_id": "229446573",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 0,
+      "timestamp": "2026-07-02",
+      "language": "english",
+      "text": "i felt like the game was pretty short considering how little time i spent in each isle. i got to the last boss of isle 2 in under 2 hours and that point i'd gotten pretty bored of just solely fighting bosses (i know run n gun levels exist but they are more of a nuisance than anything) the game is fun and gives you lots of challenges and bosses to overcome, but i guess i was expecting a more in-depth plot"
+    },
+    {
+      "recommendation_id": "236106580",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 0,
+      "timestamp": "2026-09-24",
+      "language": "english",
+      "text": "i broke my tv remote playing this and it was only the first run and gun cus i was like \"shit im still in the first run and gun\" thats a refrence to apoclaybse now the movie when he says \"shit im sitll only in saigon\""
+    },
+    {
+      "recommendation_id": "235570232",
+      "voted_up": false,
+      "playtime_hours": 0.1,
+      "votes_up": 0,
+      "timestamp": "2026-09-18",
+      "language": "english",
+      "text": "This game fucking sucks I hate this game with every fiber of my being the bosses are fine but the run and gun makes me genuinely want to shove a fucking railroad spike through my head I could not see how a game can possibly have a more shitty mode"
+    },
+    {
+      "recommendation_id": "233704347",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 1,
+      "timestamp": "2026-08-25",
+      "language": "english",
+      "text": "Looks amazing but gameplay is repetitive and quickly becomes boring. 45 minutes in and I'm regretting my purchase. Remember like 30 years ago when poorly drawn hit boxes made games unplayable? This is the most annoyingly, frustratingly, stupidest game I've played in a very long time. It's basically just a cartoon that gives the illusion of being in control, and makes itself difficult to watch. Save yourself $20 and punch yourself in the face, it's literally just as fun."
+    },
+    {
+      "recommendation_id": "227654999",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 1,
+      "timestamp": "2026-06-10",
+      "language": "english",
+      "text": "The flashing lights is too much for me. If they served a purpose then I would be more fine with it but they don't. The only way to remove them is through mods but the game is old and the mods don't work on newer versions."
+    },
+    {
+      "recommendation_id": "227674789",
+      "voted_up": false,
+      "playtime_hours": 2.4,
+      "votes_up": 1,
+      "timestamp": "2026-06-10",
+      "language": "english",
+      "text": "I really hate to be that guy but this game can feel pretty unfair sometimes due to the apparent luck-based boss mechanics, I really dont have an issue with the difficulty level as Ive completed and even 100%ed games more difficult than Cuphead, but what those games have is consistencey, a game of this difficulty should NOT have a luck-based combat mechanics. You can be making good progress on a boss and it will randomly pull out a mechanic that has a SMALL chance of happening and just completely mess up the entire run, and there are no checkpoints to speak of in this game, if you die you need to do the whole thing again from the start. At least if it was all consistent then I would know that"
+    },
+    {
+      "recommendation_id": "227588436",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 0,
+      "timestamp": "2026-06-09",
+      "language": "english",
+      "text": "if trial and error and rng was a game but with good music and art direction then it will be cuphead! (avoid it tbh better side scroller available)"
+    },
+    {
+      "recommendation_id": "218342988",
+      "voted_up": false,
+      "playtime_hours": 2.0,
+      "votes_up": 0,
+      "timestamp": "2026-02-15",
+      "language": "english",
+      "text": "too complicated for players making it really hard to move if unexperienced with the arrow keys"
+    },
+    {
+      "recommendation_id": "215193108",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 1,
+      "timestamp": "2026-01-05",
+      "language": "english",
+      "text": "this game is the worst thing i have ever played, it brings no joy to me and only causes pain. I would rather be put in the brazen bull then have to EVER touch this game. im fully convinced the CIA uses this to torture people and i wouldnt blame the,. DONT get this game unless you are submissive and enjoy torture and abuse"
+    },
+    {
+      "recommendation_id": "231008540",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 2,
+      "timestamp": "2026-07-21",
+      "language": "english",
+      "text": "biggest waste of money on my steam list.. broken hitboxes and ignored inputs is fun?"
+    },
+    {
+      "recommendation_id": "225531402",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 3,
+      "timestamp": "2026-05-15",
+      "language": "english",
+      "text": "I suck at this game so much. I suck at it so much to the point I do not want to play it. It is plain unfun to me, because it's just too hard. Call it skill issue, and, yeah, that's true I suppose, but still. Not for me. I still have a lot of respect for the creators, though."
+    },
+    {
+      "recommendation_id": "232953403",
+      "voted_up": false,
+      "playtime_hours": 2.3,
+      "votes_up": 0,
+      "timestamp": "2026-08-16",
+      "language": "english",
+      "text": "This game is complete dog water, dunno why it got as much hype as it did a couple years ago. Not fun, avoid at all costs"
+    },
+    {
+      "recommendation_id": "232688923",
+      "voted_up": false,
+      "playtime_hours": 5.6,
+      "votes_up": 2,
+      "timestamp": "2026-08-12",
+      "language": "english",
+      "text": "i would rather get skinned alive and swim in an ocean filled with bleach and salt with electric eels constantly shocking me while watching maddam web then ever beat this game"
+    },
+    {
+      "recommendation_id": "230189297",
+      "voted_up": false,
+      "playtime_hours": 3.5,
+      "votes_up": 2,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "This game is like a presentation that has beautiful images, transitions and theme but the content itself is trash."
+    },
+    {
+      "recommendation_id": "234744069",
+      "voted_up": false,
+      "playtime_hours": 15.5,
+      "votes_up": 1,
+      "timestamp": "2026-09-08",
+      "language": "english",
+      "text": "This is hard to rate negatively because the majority of this game is genuinely fun, sure I find it difficult, but in a way that feels rewarding. But the 6 run n gun levels are the 6 worst levels of anything I have ever played in any game. I have never felt as much negative emotion in any game as I do with these 6 levels. and despite these ungodly creations being as horrible as they are, I would give it a pass if it were optional. But no you must beat every single one of them to beat the game. I did not feel a shred of joy playing these levels other than of course the happiness of completing them, knowing I would never have to touch those evil things again."
+    },
+    {
+      "recommendation_id": "220099880",
+      "voted_up": false,
+      "playtime_hours": 8.4,
+      "votes_up": 4,
+      "timestamp": "2026-03-07",
+      "language": "english",
+      "text": "Pretty game, until it starts throwing so many things on screen to the point of illegibility, making it clear that its difficulty is entirely artificial."
+    },
+    {
+      "recommendation_id": "220950933",
+      "voted_up": false,
+      "playtime_hours": 11.2,
+      "votes_up": 5,
+      "timestamp": "2026-03-18",
+      "language": "english",
+      "text": "wants you too fail the game tricks you into thinking its a skill based game and then it spawns NO PLATFORM FOR 2 SECONDS LIKE WHY? THERE IS ALWAYS A PLATFORM BUT WHEN IM IN NEED OF ONE THE MOST IT ISNT THERE WHYYYYYYYYYYYYYYYYYYYYYYYY!."
+    },
+    {
+      "recommendation_id": "216741017",
+      "voted_up": false,
+      "playtime_hours": 5.1,
+      "votes_up": 0,
+      "timestamp": "2026-01-25",
+      "language": "english",
+      "text": "this is the worst game ive ever gave a chance, i want my 20 bucks back, i came in expecting difficult experience and holy fuck i got it, this game is great up until the only 2 basses to fight is cala maria and the bee bitch, cala maria i actually enjoyed until i started bugging and glitching where i couldnt shrink to dodge and move faster. was able to thug out to 3rd phase and there was unneeded lag spikes that had me alive at one point and turned into stone, then dead. the bee fight is just extremely difficult for no reason the difficulty spike is horrible and this fight worse than epstein island and the only confidently doable boss is brineybeard best way to describe this game? its 5 stage"
+    },
+    {
+      "recommendation_id": "228540193",
+      "voted_up": false,
+      "playtime_hours": 3.8,
+      "votes_up": 2,
+      "timestamp": "2026-06-22",
+      "language": "english",
+      "text": "I finally bought this game during one of the seasonal sales after hearing for year how amazing it was. I knew it was notorious for being challenging, and that is an understatement. I went in with the idea that I might be able to tweak the difficulty or change some modes like Celeste, and to my dismay, there was little I could do to make the game... playable. The amount of stimulus whirling around you is ridiculous. I'm really great at memorizing patterns, but after awhile you realize that some levels actually have no patterns to learn (mausoleums in particular). The game wants you to react to a random sequence, and so much of what is thrown at you is often unavoidable. It is random. Island o"
+    },
+    {
+      "recommendation_id": "222954591",
+      "voted_up": false,
+      "playtime_hours": 5.6,
+      "votes_up": 0,
+      "timestamp": "2026-04-10",
+      "language": "english",
+      "text": "I might not like this game and its too old to play and honestly who plays these games anymore? I might say that this game has -ratio and is too old, do not buy at any cost."
+    },
+    {
+      "recommendation_id": "214405270",
+      "voted_up": false,
+      "playtime_hours": 3.2,
+      "votes_up": 3,
+      "timestamp": "2025-12-28",
+      "language": "english",
+      "text": "I love the game, but oh my god the physics. I will parry a projectile, oh, because apparently I was 0.1% late now I'm taking damage. or oh, sure lets throw in a thousand projectiles towards to the player and have you have no escape other that \"Predicting\". its a good game, but bad."
+    },
+    {
+      "recommendation_id": "232431581",
+      "voted_up": false,
+      "playtime_hours": 19.7,
+      "votes_up": 0,
+      "timestamp": "2026-08-09",
+      "language": "english",
+      "text": "Hello friends. I regret to inform you all that Cuphead is, in fact, an absolutely dog shit game. I cannot begin to tell you how much every single second of this game grated on my mind, soul, chakras, body, and spirit. The only thing that dragged me (kicking, screaming, and bleeding from every orifice) to the end of this game was pure, unadulterated spite. Let the records show, I only played this game because my good pal and comrade, Corniff, wanted to play. I had heard good things, and I looked forward to tackling this endeavour with him by my side. I truly must shout out the Corndog because LORD AND HEAVENS ABOVE this experience would have sent me to a very early, very brutal, and very gory"
+    },
+    {
+      "recommendation_id": "236747315",
+      "voted_up": false,
+      "playtime_hours": 11.5,
+      "votes_up": 3,
+      "timestamp": "2026-10-03",
+      "language": "english",
+      "text": "Cuphead is over 9 years old now, which is nuts given that it impacted a lot in video game culture upon its release. It came out after the start of the Indie Game Golden Age with Shovel Knight and Undertale’s releases; with a sequel being announced earlier this year, it looks like Cuphead’s success is probably going to keep on rolling. Fine by me! But 9 years of a game (4 years of its DLC) makes each aspect of it clearer by the day, and Cuphead is well understood at this point. I’ve played this game on-and-off since it was first released, and every time I play and replay it aspects and flaws of the game keep popping up again and again. This isn’t from a technical-aspect, no – it’s pretty much"
+    },
+    {
+      "recommendation_id": "237833583",
+      "voted_up": false,
+      "playtime_hours": 4.6,
+      "votes_up": 0,
+      "timestamp": "2026-10-16",
+      "language": "english",
+      "text": "to diffucult if u have played games like silksong or hk and you thought it would be a good diffuculty for you its not."
+    },
+    {
+      "recommendation_id": "228791816",
+      "voted_up": false,
+      "playtime_hours": 6.1,
+      "votes_up": 3,
+      "timestamp": "2026-06-25",
+      "language": "english",
+      "text": "funhouse frazzle genuinely made me vaporise wife and 3 kids, if you ever play this game skip funhouse frazzle. the level is so bad i hate the stupid things that spin around like godamn bayblade i hate the star shooting things i hate the stupid trombone i hate the stupid clown spike machine, to the creators of cuphead i will find you house and absolutely eviscerate the whole thing including your children and then i will find ur family and genuinely murk them. when u decided to make this level u should've thought of the consequences. i will find you and end your whole entire existence. maybe next time use more then 2.3 braincells making this stupid level.i hate it i hate it.i hate it i hate it"
+    },
+    {
+      "recommendation_id": "233844157",
+      "voted_up": false,
+      "playtime_hours": 6.2,
+      "votes_up": 1,
+      "timestamp": "2026-08-27",
+      "language": "english",
+      "text": "The game does not work for playstation controllers and the experience is very bad."
+    },
+    {
+      "recommendation_id": "215781705",
+      "voted_up": false,
+      "playtime_hours": 12.6,
+      "votes_up": 0,
+      "timestamp": "2026-01-11",
+      "language": "english",
+      "text": "Garbage. Run&Gun with walls and lift. The last boss is awful."
+    },
+    {
+      "recommendation_id": "235130843",
+      "voted_up": false,
+      "playtime_hours": 15.6,
+      "votes_up": 0,
+      "timestamp": "2026-09-12",
+      "language": "english",
+      "text": "This game is pretty alright not amazing people often overhype it, it’s a good game but nothing masterpiece level for me."
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Swap Your Title Screen…with patch 1.3.4!!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4584121659785435376",
+      "snippet": "{STEAM_CLAN_IMAGE}/29136746/cad107502855df11d75ed8e7254de2477d9e2e3c.png Hi there pals! Just a quick update for everyone this time — we’ve now pushed live a small quality of life patch that sneaks in a few additional fixes for our Delicious Last Course expansion. Foremost among them, we’ve added in a feature that has been highly requested since the"
+    },
+    {
+      "source": "steam_news",
+      "title": "Improve your DLC…with Patch 1.3.3 !!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/4937651144704366565",
+      "snippet": "{STEAM_CLAN_IMAGE}/29136746/d80d69e97e3b7a6607e9be4dd027476e6a757ee5.jpg Salutations folks!! It has been a little over 2 weeks since the launch of our Cuphead expansion The Delicious Last Course, and we come bearing the tastiest treat of them all…bug fixes!! In seriousness, we want to thank our wonderful Steam Community for the insightful comments "
+    },
+    {
+      "source": "steam_news",
+      "title": "How to get the Divine Relic in Cuphead",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/4474904295759698277",
+      "snippet": "The Cuphead Divine Relic is the strongest charm in the game, letting you switch weapons by dashing, and granting you the benefits of multiple charms at once. However, it comes with a high price. First, you'll have to solve a puzzle, and then defeat a number of tough bosses with a pretty significant debuff... Read more."
+    },
+    {
+      "source": "wikipedia",
+      "title": "List of video games notable for negative reception",
+      "url": "https://en.wikipedia.org/wiki/List_of_video_games_notable_for_negative_reception",
+      "snippet": "original launch before they were reworked to be improved with content updates through patches. The list mostly omits licensed tie-in games for films or television"
+    }
+  ]
+}

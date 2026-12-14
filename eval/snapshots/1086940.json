@@ -1,0 +1,1278 @@
+{
+  "appid": 1086940,
+  "name": "Baldur's Gate 3",
+  "achievements_bundle": {
+    "appid": 1086940,
+    "name": "Baldur's Gate 3",
+    "genres": [
+      "Adventure",
+      "RPG",
+      "Strategy"
+    ],
+    "release_date": "3 Aug, 2023",
+    "short_description": "Baldur’s Gate 3 is a story-rich, party-based RPG set in the universe of Dungeons &amp; Dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
+    "schema_source": "community_fallback",
+    "total_achievements": 54,
+    "achievements": [
+      {
+        "api_name": "BG3_Quest01",
+        "display_name": "Descent From Avernus",
+        "description": "Take control of the nautiloid and escape the Hells.",
+        "percent": 88.9,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest10",
+        "display_name": "Bedrolls and Breakfast",
+        "description": "Take four full Long Rests in a single playthrough - adventuring's tiring work.",
+        "percent": 65.1,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest13",
+        "display_name": "No Penny Required",
+        "description": "Successfully use Detect Thoughts to pry into someone's thoughts. ",
+        "percent": 62.1,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest12",
+        "display_name": "Dig for Victory",
+        "description": "Dig up five buried chests in a single playthrough - treasure! ",
+        "percent": 57.8,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest09",
+        "display_name": "Roleplayer",
+        "description": "Complete ten background goals in a single playthrough - you are one with your character.",
+        "percent": 56.8,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest29",
+        "display_name": "Action Surge",
+        "description": "Perform five attacks in one turn. Your enemies won't know what hit them (literally).",
+        "percent": 55.6,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest11",
+        "display_name": "Expand Your Mind",
+        "description": "Consume a parasite and unlock a new power - is it meant to wriggle the whole way down?",
+        "percent": 54.2,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest50",
+        "display_name": "Just a Nibble",
+        "description": "Let Astarion bite you at night - ouch.",
+        "percent": 50.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest02",
+        "display_name": "The Plot Thickens",
+        "description": "Leave Act I - for somewhere altogether darker.",
+        "percent": 50.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest42",
+        "display_name": "Shove Off",
+        "description": "Kill a creature with falling damage.",
+        "percent": 47.3,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest46",
+        "display_name": "Repairing the Weave",
+        "description": "Stabilise Gale's Netherese orb.",
+        "percent": 44.6,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest30",
+        "display_name": "Fists of Fury",
+        "description": "Kill a character with an Unarmed Strike.",
+        "percent": 43.0,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest31",
+        "display_name": "Devil's in the Details ",
+        "description": "Defeat Commander Zhalk on the nautiloid.",
+        "percent": 39.8,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest03",
+        "display_name": "The City Awaits",
+        "description": "Leave Act II - Baldur's Gate is just over the horizon.",
+        "percent": 39.5,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest20",
+        "display_name": "Forged in Blood and Fire",
+        "description": "Craft an item in the Adamantine Forge.",
+        "percent": 39.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest43",
+        "display_name": "Bookworm",
+        "description": "Read 100 different books in a single playthrough. Adventuring isn't just daring quests, you know.",
+        "percent": 38.8,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest45",
+        "display_name": "Fetch Quest",
+        "description": "Play fetch with Scratch - the best boy in the Realms.",
+        "percent": 38.1,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest47",
+        "display_name": "The Lich-Queen's Wrath",
+        "description": "Ally with Voss against the githyanki God-Queen. Good luck.",
+        "percent": 37.1,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest23",
+        "display_name": "Taking Blood",
+        "description": "Steal the Blood of Lathander from underneath Rosymorn Monastery.",
+        "percent": 36.5,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest36",
+        "display_name": "No Free Lunches",
+        "description": "Defeat the Apostle of Myrkul before it consumes any necromites.",
+        "percent": 31.9,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest41",
+        "display_name": "Bottoms Up",
+        "description": "Long Rest using only alcohol - a time-honoured dwarven tradition. ",
+        "percent": 30.2,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest14",
+        "display_name": "Escapologist",
+        "description": "Break out of prison after being arrested - aren't you daring?",
+        "percent": 29.5,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest17",
+        "display_name": "Homebrewer",
+        "description": "Create three unique alchemical solutions in a single playthrough - bottoms up! ",
+        "percent": 29.1,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest35",
+        "display_name": "Penny Pincher",
+        "description": "Defeat the Toll Collector without her using gold against you - excellent budgeting. ",
+        "percent": 27.6,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest48",
+        "display_name": "To Bloom in Darkest Night",
+        "description": "Gift Shadowheart a night orchid - her favourite flower. Always knew she was a softie.",
+        "percent": 26.9,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest21",
+        "display_name": "Under Lock and Key",
+        "description": "Rescue all the prisoners from the depths of Moonrise Towers in one playthrough.",
+        "percent": 26.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest18",
+        "display_name": "You Have Two Hands for a Reason",
+        "description": "Pet Scratch and the owlbear cub at the same time - the greatest joy an adventurer could ask for.",
+        "percent": 24.9,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest06",
+        "display_name": "Hero of the Forgotten Realms",
+        "description": "Save the realms: destroy the Absolute once and for all.",
+        "percent": 24.6,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest51",
+        "display_name": "Loophole",
+        "description": "Break Wyll's pact with Mizora.",
+        "percent": 24.5,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest04",
+        "display_name": "All's Well That Ends Well",
+        "description": "Finish the game (with a heartfelt 'thank you!' from Larian Studios).",
+        "percent": 23.5,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest34",
+        "display_name": "Non-Invasive Procedure",
+        "description": "Kill the Surgeon before he performs surgery on you in combat.",
+        "percent": 23.3,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest33",
+        "display_name": "A Grym Fate",
+        "description": "Kill the Adamantine Golem without using the Forge Hammer.",
+        "percent": 21.2,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest38",
+        "display_name": "First Blood",
+        "description": "Kill Orin while her cultists are performing their ritual chant.",
+        "percent": 19.6,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest15",
+        "display_name": "Outsourcing",
+        "description": "Recruit a hireling. You can befriend them or use them as cannon-fodder - we won't judge.",
+        "percent": 18.3,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest39",
+        "display_name": "Interfectorem Draconis",
+        "description": "Kill the red dragon in the Upper City.",
+        "percent": 17.4,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest19",
+        "display_name": "Rude, Crude, and Full of Attitude",
+        "description": "Find and summon the quasit Shovel. Or is her name... Fork? Maybe Basket?",
+        "percent": 17.1,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest32",
+        "display_name": "Pest Control",
+        "description": "Kill the Spider Matriarch before her eggs hatch - why do they have so many legs?",
+        "percent": 15.6,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest26",
+        "display_name": "Mind Blown",
+        "description": "Romance the Emperor.",
+        "percent": 13.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest27",
+        "display_name": "Kill Two Birds With One Gnome",
+        "description": "Use one enemy as an improvised weapon against another. ",
+        "percent": 11.2,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest08",
+        "display_name": "Ceremorphosis",
+        "description": "Make the ultimate sacrifice: become a mind flayer to defeat the Netherbrain.",
+        "percent": 9.7,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest25",
+        "display_name": "Murder in Baldur's Gate",
+        "description": "Coat the streets of Baldur's Gate in blood - become an Unholy Assassin of Bhaal.",
+        "percent": 9.4,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest52",
+        "display_name": "Embrace Your Urge",
+        "description": "Become Bhaal's ultimate weapon - become his Slayer.",
+        "percent": 7.7,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest40",
+        "display_name": "Crash Landing",
+        "description": "In the Wyrmway, wait until the dragon is mid-flight, then knock it out of the sky - KAPOW.",
+        "percent": 7.6,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest05",
+        "display_name": "Absolute Power Corrupts",
+        "description": "Reign with terror: take control of the Netherbrain and bend the world to your will.",
+        "percent": 6.6,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest53",
+        "display_name": "Critical Hit",
+        "description": "Complete the game in Tactician mode.",
+        "percent": 6.4,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest24",
+        "display_name": "Leave No One Behind",
+        "description": "Save every tiefling refugee you can throughout the game in a single playthrough.",
+        "percent": 6.2,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest49",
+        "display_name": "Hot Date",
+        "description": "Go on a date with Karlach - now that's playing with fire.",
+        "percent": 6.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest37",
+        "display_name": "Fancy Footwork",
+        "description": "Defeat Gortash in Wyrm's Rock without activating any traps.",
+        "percent": 5.1,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest22",
+        "display_name": "She Cannot Be Caged!",
+        "description": "Rescue Sazza from the Emerald Grove, Goblin Camp, and Moonrise Towers in one playthrough. ",
+        "percent": 3.8,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest07",
+        "display_name": "Sins of the Father",
+        "description": "Claim your Throne of Blood: take control of the Netherbrain for Bhaal and break the world.",
+        "percent": 3.4,
+        "hidden": true
+      },
+      {
+        "api_name": "BG3_Quest54",
+        "display_name": "Foehammer",
+        "description": "Complete the game in Honour mode.",
+        "percent": 3.3,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest16",
+        "display_name": "Jack-of-all-Trades",
+        "description": "Multiclass into every class in one playthrough without asking Withers to change your character.",
+        "percent": 3.2,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest44",
+        "display_name": "Punch Drunk",
+        "description": "Defeat twenty opponents while drunk - down them.",
+        "percent": 3.1,
+        "hidden": false
+      },
+      {
+        "api_name": "BG3_Quest28",
+        "display_name": "Busker",
+        "description": "Earn a hundred gold from playing sweet, sweet music in a single playthrough. ",
+        "percent": 2.7,
+        "hidden": false
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "236727166",
+      "voted_up": false,
+      "playtime_hours": 149.8,
+      "votes_up": 59,
+      "timestamp": "2026-10-02",
+      "language": "english",
+      "text": "Yeah, yeah, I know, I must be crazy... But I just really didn't like it, OK? I'm sad to be this disappointed. It's a well-made game for sure, no doubt about it. If it weren't for the great expectations, there might not have been such a great disappointment. I've enjoyed Larian's previous works, loved them even, but there was almost nothing about BG3 to inspire similar feelings. The story was boilerplate D&D plot, stretched to 100+ hours. Meaningless, emotionless, drawn out tropes and cliches. Only Act 2 made me feel something. I put off wrapping up Act 3 for years from sheer boredom, and felt nothing but tedium by the end. The characters were as uninteresting as they were horny, I couldn't c"
+    },
+    {
+      "recommendation_id": "217446345",
+      "voted_up": false,
+      "playtime_hours": 45.5,
+      "votes_up": 13,
+      "timestamp": "2026-02-02",
+      "language": "english",
+      "text": "Good Game, but I've started the game twice and at random parts of the game, the saves just crash the game and won't load. This is without Mods or anything, I'm just trying to play the sodding game! Pretty much 45 hours wasted, as I can't finish the game."
+    },
+    {
+      "recommendation_id": "219538464",
+      "voted_up": false,
+      "playtime_hours": 94.3,
+      "votes_up": 95,
+      "timestamp": "2026-03-01",
+      "language": "english",
+      "text": "A Legendary Franchise Reduced to Shock Value Let’s be honest: this game is obsessed with sex to a point that feels embarrassing. Instead of delivering a mature, lore-driven Dungeons & Dragons epic, it constantly drags the player through intrusive sexual tension, unsolicited advances, and dialogue trees that feel engineered to funnel toward sexual outcomes. You can barely interact with companions without conversations bending toward flirtation or outright propositions. It doesn’t feel natural. It feels compulsive. And when one of the first defining choices in character creation is genital size, that tells you exactly where the priorities were. In a universe built on decades of rich lore, laye"
+    },
+    {
+      "recommendation_id": "236973356",
+      "voted_up": false,
+      "playtime_hours": 200.9,
+      "votes_up": 12,
+      "timestamp": "2026-10-05",
+      "language": "english",
+      "text": "[b]tl;dr[/b] - Many times I've regretted giving this game chances. Turn back... unless you're a masochist. Buy only at deep discount if you're a CRPG fan. Accolades and the community's abusive attachment disorder aside, this is a still painfully janky game three years after release. It's not terrible, but... if you're bothered by poor UX or bugs, prepare to suffer death by a thousand little cuts. [h2][b]The UI - frenemy at best:[/b][/h2] * The default camera constantly gets in the way. At times it's so disorienting you'll struggle to tell what's going on. Just to attack somebody the game keeps obscuring, you'll have to click this over here... then that over there... then that up there...(By "
+    },
+    {
+      "recommendation_id": "214696513",
+      "voted_up": false,
+      "playtime_hours": 19.9,
+      "votes_up": 30,
+      "timestamp": "2025-12-31",
+      "language": "english",
+      "text": "I know this is a personal opinion since basically everybody recommends the game… but if I had to recommend it to myself, I wouldn’t. The game is not deterministic and the gameplay orbits around dialog and npc interaction. 2 things that now I discover I don’t like. I didn’t drop too many games in the past, but two others I remember are darkest dungeon and disco elysium. One is not deterministic and the other relies on dialog. I guess now I know. Probably for people familiar with tabletop rpg would be more fitting, but if you’re looking for a role play game about killing things and leveling up this is not the place."
+    },
+    {
+      "recommendation_id": "230490402",
+      "voted_up": false,
+      "playtime_hours": 55.7,
+      "votes_up": 55,
+      "timestamp": "2026-07-14",
+      "language": "english",
+      "text": "This is my third attempt to get into this game. I'm done. I want to love it. I've played the previous Baldur's Gate titles, I enjoy the genre, and I'm not looking for hand-holding. What I do want is a narrative that gives me a reason to care about what I'm doing next. BG3 mistakes \"mysterious\" for \"unclear.\" There's a brain worm in my head that's supposed to be turning me into a monster — that's a genuinely compelling hook — but the game keeps forgetting to remind me that's the point. I'm following quest markers because the markers exist, not because the story is pulling me forward. The world is reactive and beautifully constructed. The writing is sharp when it wants to be. But the moment-to"
+    },
+    {
+      "recommendation_id": "234102961",
+      "voted_up": false,
+      "playtime_hours": 38.8,
+      "votes_up": 76,
+      "timestamp": "2026-08-30",
+      "language": "english",
+      "text": "I seem to be in the rare minority of people who just can't get into this game. Nearly 40 hours put into the game and I can't get through the first Act, not because of difficulty, but because I just don't like the characters or the story enough to care about any of it. The writing for character interactions feels like a mix of horny teen Tumblr blog and the Witcher TV show after Cavill left. Everything about this game just feels like the same \"Trying to be Hollywood\" spectacle chasing that the AAA game industry has been doing for years, and it is a full miss for me. There are no aspects of the game that I found enjoyable enough to push past the first Act, and I wish I could refund it since I "
+    },
+    {
+      "recommendation_id": "213570897",
+      "voted_up": false,
+      "playtime_hours": 84.3,
+      "votes_up": 42,
+      "timestamp": "2025-12-18",
+      "language": "english",
+      "text": "Unsure how to properly describe this but the game just feels mediocre. The plot feels more railroaded than the previous games. Eg in BG1 the game starts with you setting out for the Friendly Arm Inn to meet with Gorion's assocciates. After [story stuff] happens on the way, you are advised to continue heading there but you are free to go where you want. In BG3 I feel like I am always being pushed by the plot rather than learning about it through exploration and interacting with other characters naturally. At every turn it is just constant 'the parasite is killing us we must find a cure' over and over. I did not care for any of the companions to the point that I launched the game multiple time"
+    },
+    {
+      "recommendation_id": "218074468",
+      "voted_up": false,
+      "playtime_hours": 29.5,
+      "votes_up": 14,
+      "timestamp": "2026-02-11",
+      "language": "english",
+      "text": "I love CRPGs, it's one of my favourite genres; and yet, I could not get into this game. The production value is high, graphics fantastic, voice acting is good. But moving around the world is clunky, the camera angle seems off, particularly once any sort of height comes into the equation. I got 29 hours into this game and it felt like a slog. I had 120 hours in Rogue Trader and it felt like nothing."
+    },
+    {
+      "recommendation_id": "218504049",
+      "voted_up": false,
+      "playtime_hours": 19.3,
+      "votes_up": 46,
+      "timestamp": "2026-02-17",
+      "language": "english",
+      "text": "I bought this game because of the massive hype around it, and unfortunately I can’t say I enjoyed it at all. I was sold on the idea that you can “do whatever you want,” but in practice the game feels extremely restrictive. There were multiple situations where I wanted to do very simple, logical things, like assassinating someone or throwing a sleeping body off a nearby ledge, and the game just outright wouldn’t allow it. Often for no logical reason. Enemies can magically lock doors against you, yet casually run through them themselves. It creates a very caged, artificial feeling. The flow of the game also feels unnatural. Most meaningful character interactions are forced in camp, marked by g"
+    },
+    {
+      "recommendation_id": "236303270",
+      "voted_up": false,
+      "playtime_hours": 78.5,
+      "votes_up": 28,
+      "timestamp": "2026-09-27",
+      "language": "english",
+      "text": "If you are reading this, then you probably already know the positives of Baldur’s Gate 3: freedom of choice, great voice acting, strong quest design, memorable companions, and the ridiculous amount of ways you can solve problems. I'm not going to sit here and pretend those things are not impressive, because they are. But because those parts have already been praised to death, I want to focus on what, in my opinion, makes the game overrated. Baldur’s Gate 3 is clearly a good game, but I don’t think it is the flawless masterpiece people make it out to be. To me, it is also bloated, clunky, awkward, weirdly horny, and surprisingly weak when it comes to the feeling of progression. I will address"
+    },
+    {
+      "recommendation_id": "222300546",
+      "voted_up": false,
+      "playtime_hours": 62.6,
+      "votes_up": 29,
+      "timestamp": "2026-04-02",
+      "language": "english",
+      "text": "Stay on the path... I was looking for an enjoyable romp through an open D&D world. This was not it. This game is a slog on rails along paths with only scripted encounters. Let's start with the main reason I can't recommend this game. It is a game on rails. There are no random encounters, no open world, just paths. Lots and lots of paths that make getting around harder than it should be. It is incredibly boring. If you traveled a path once there is nothing new, no enemies, no random events, just a slog to and from your destination. Want to train up your part early by grinding some levels? Too bad. Want to challenge yourself in an area with tougher creatures? Nope. Follow the path loser. How i"
+    },
+    {
+      "recommendation_id": "225069428",
+      "voted_up": false,
+      "playtime_hours": 11.2,
+      "votes_up": 21,
+      "timestamp": "2026-05-08",
+      "language": "english",
+      "text": "The art, the sound, the voice acting, and the graphics are all brilliant - world class - but the battle mechanics are just a chore and if I can't enjoy the gameplay mechanics I'm going to play something else"
+    },
+    {
+      "recommendation_id": "220897124",
+      "voted_up": false,
+      "playtime_hours": 325.1,
+      "votes_up": 29,
+      "timestamp": "2026-03-17",
+      "language": "english",
+      "text": "finally putting my review in here - and its not great, this game has the sort of weird cult following that ff14 does, and its heresy to say anything bad about it. i encountered so many bugs in my first coop playthrough to the point of losing one of the stones and not being able to get on the boat to go fight the brain. Mind you these bugs were encountered like a month ago AFTER it had somehow received a labor of love award."
+    },
+    {
+      "recommendation_id": "218116638",
+      "voted_up": false,
+      "playtime_hours": 144.1,
+      "votes_up": 11,
+      "timestamp": "2026-02-12",
+      "language": "english",
+      "text": "I just did not enjoy it for some reason. It was a little too campy for me. Even came back a year later and tried the Dark Urge storyline and just couldn't. I WOULD NOT recommend it to other PLAYERS LIKE ME. I WOULD RECOMMEND it to most as an entry point to DnD or Isometric RPGs. I will absolutely say that after revisiting the game, I found a deep respect in how combat areas were designed for optimal freedom and encourage the use of your abilities in creative ways. Divinity was unique but Larian really started to explore this with Divinity:OS. You will like BG3 if you like stuff like Critical Role and creative turn-based rpg mechanics. I prefer the the characters and stories in the Owlcat gam"
+    },
+    {
+      "recommendation_id": "223832015",
+      "voted_up": false,
+      "playtime_hours": 182.0,
+      "votes_up": 32,
+      "timestamp": "2026-04-22",
+      "language": "english",
+      "text": "I should've written this a long time ago, but oh, well. I do really think that this game deserved some of its praise back in the day (mostly 'cause of lack of competition, honestly), but finishing it left such a bittersweet taste in my mouth that i can't truly call it a „masterpiece for ages“. I think i do understand the core vision of developers. Larian tried to ensure that this game will translate pure, chaotic DnD experience: and, I'll be frank, they somewhat did it with the outstanding turn-based combat system and all the possibilities that comes with it. Unfortunately, they failed on the other aspect that makes TTRPG have it's own renown: freedom of choice, being whoever you like to be "
+    },
+    {
+      "recommendation_id": "220820216",
+      "voted_up": false,
+      "playtime_hours": 64.0,
+      "votes_up": 32,
+      "timestamp": "2026-03-16",
+      "language": "english",
+      "text": "An exceptional TTRPG simulator. Possibly the absolute worst CRPG I've ever played, held back by the abysmal game design of Dungeons & Dragons, that the game has ZERO interest in teaching you if you've never played it. I know the game does some crazy things for people who will enjoy them, but generally speaking the script is completely uninteresting, the worldbuilding is DnD at its blandest, and combat EVERYWHERE makes me want to stab myself with a rusty screwdriver. Special shoutout to the Dark Urge, which had the potential to be the most exciting feature in a CRPG ever, which is just a wet firecracker."
+    },
+    {
+      "recommendation_id": "223008274",
+      "voted_up": false,
+      "playtime_hours": 114.9,
+      "votes_up": 20,
+      "timestamp": "2026-04-11",
+      "language": "english",
+      "text": "While playing any of the Infinity/Aurora engine games, did you ever caught yourself thinking: - Damn, wish this game had platforming! - Maybe you would like to spend hours opening barrels and crates to find no loot? - How about spending a LOT of time in inventory management, due to small and generic icons, and a LOT of crappy loot? - Do you want a really clunky UI, that not only doesn't improve on the genre games that preceded this one, but it also makes some things worse? - You think that highlighting interactable items is too easy, and you want to pixel hunt for items? If you answer yes to any of the questions, maybe this game is for you... On a more serious note, this is one of those time"
+    },
+    {
+      "recommendation_id": "234590448",
+      "voted_up": false,
+      "playtime_hours": 87.8,
+      "votes_up": 66,
+      "timestamp": "2026-09-06",
+      "language": "english",
+      "text": "Honestly, I've had this game since release and I just can't with it. All of the characters are so goddamn cringe I cannot stand the story long enough to make it past the first act. It's like being stuck with a bunch of hypersexual theater kids all doing amateur auditions and thinking they're killing it. I just want to exterminate the entire cast, but then you're stuck with the rest of the world...and way less content. I hate how literally everyone in the party has to be \"the special.\" It wasn't even this bad in Divinity Original Sin 2. I think this is why I never got into dnd, it's soooo bad. We need more bullying in highschool."
+    },
+    {
+      "recommendation_id": "225239934",
+      "voted_up": false,
+      "playtime_hours": 11.1,
+      "votes_up": 7,
+      "timestamp": "2026-05-10",
+      "language": "english",
+      "text": "I wasn't a fan of the game. But the playstyle and graphics were great."
+    },
+    {
+      "recommendation_id": "215111703",
+      "voted_up": false,
+      "playtime_hours": 63.8,
+      "votes_up": 26,
+      "timestamp": "2026-01-04",
+      "language": "english",
+      "text": "For me this game is at it's core just not that good. cRPG for me is about the characters, not the how beautiful the world is, and don't get me wrong. The game looks good, it plays well. But that's not what I enjoy about cRPGS. I enjoy character development that make sense, within it's own world. This game forces you to suspend your disbeliefs. And I for one cannot get past it. There is close to zero meaningful consequences for your actions. Oversexualized, I aint a fan. Backstories that are too grand. Playing evil is just getting less content, not different content."
+    },
+    {
+      "recommendation_id": "220272921",
+      "voted_up": false,
+      "playtime_hours": 202.4,
+      "votes_up": 36,
+      "timestamp": "2026-03-09",
+      "language": "english",
+      "text": "Divinity: Original Gate 3 is an impressive game in some aspects. The scale, visuals and how some quests have multiple ways to complete them - the amount of work put into it is truly amazing. But my god is this game boring. I've tried playing it several times and I could not bring myself to playing it longer than the first act. If not for my friends - I would not be able to finish the game. Some say that this is THE best RPG of all times. Well, in last 5-7 years, yeah, maybe. But this speaks of overall RPG games quality of the last years, and does not make BG3 \"the best of all times\". - The writing in the game is between mediocre and just plain bad, with plenty of stupid motivations and illog"
+    },
+    {
+      "recommendation_id": "229676505",
+      "voted_up": false,
+      "playtime_hours": 258.5,
+      "votes_up": 36,
+      "timestamp": "2026-07-05",
+      "language": "english",
+      "text": "Given how hyped this game is, I would like to give you an in-depth analysis of both its positive and negative aspects and explain to you why I don’t recommend Baldur’s Gate 3 for most players. I will break this review down into the Good, the Bad and the Ugly: The Good: Let’s start with what makes this game truly shine. Characters. You’ll get up to 10 recruitable companions with lots of unique dialogues and (for the most part) their own personal quests, some of which fantastically written, revealing rich origin stories including deep character development. Add stellar voice acting on top of all that and you get a highly immersive and memorable experience! Motion capture animations. Another re"
+    },
+    {
+      "recommendation_id": "228902614",
+      "voted_up": false,
+      "playtime_hours": 152.3,
+      "votes_up": 46,
+      "timestamp": "2026-06-26",
+      "language": "english",
+      "text": "It's been 2 years and nobody cares about my opinion, but this is the most overrated game in history. It's fine. It's not a bad game, but I'd recommend Divinity Original Sin 2 instead to anyone who want a good gaming experience. The only reason to play this game (unless you're really into the deeply intertwined settings and can put aside the terrible combat that makes up most of the game, in which case Larian will not disappoint) is if you have absolutely no friends and absolutely NEED to experience Dungeons and Dragons 5e as close as possible to the original RAW. Otherwise skip it. This game strikes me as the sort of thing people played because it was hugely popular at the time, and not beca"
+    },
+    {
+      "recommendation_id": "238996529",
+      "voted_up": false,
+      "playtime_hours": 391.4,
+      "votes_up": 7,
+      "timestamp": "2026-10-31",
+      "language": "english",
+      "text": "Looks good, has nice music, and it sure is entertaining, well, for a time. I enjoy Roleplay, I love Dungeon and Dragons, sadly, both these things are streamlined here, I certainly understand that, they wish to appeal to a bigger crowd. So if you are like me, totally into RPG, branching story, the world, story and people in it changing according to your decisions, you will be disappointed, at some point, it feels shallow. I did play the Pathfinder games, especially Wrath of the Righteous, and as a Roleplayer, I found exactly what I was looking for there, sure, you have to read a lot, it does not look as fancy, but it is filled with content, you can be good, the hero, you can be the most evil "
+    },
+    {
+      "recommendation_id": "215626521",
+      "voted_up": false,
+      "playtime_hours": 13.7,
+      "votes_up": 33,
+      "timestamp": "2026-01-10",
+      "language": "english",
+      "text": "idk what the fuss is about this game. its not fun, the story is mid at best and the overall interface is frustrating. i really did try to like it but i found myself more confused and lost with every hour. it might be for some but its not for me. very disappointed and let down by this one."
+    },
+    {
+      "recommendation_id": "213844530",
+      "voted_up": false,
+      "playtime_hours": 129.2,
+      "votes_up": 3,
+      "timestamp": "2025-12-21",
+      "language": "english",
+      "text": "Full of potential to be fun, but wasted on a bunch of game breaking bugs."
+    },
+    {
+      "recommendation_id": "227438849",
+      "voted_up": false,
+      "playtime_hours": 97.2,
+      "votes_up": 35,
+      "timestamp": "2026-06-07",
+      "language": "english",
+      "text": "The white haired guy in the artwork for this game is so annoying that I killed him after the first conversation. He's supposed to be in your party for the whole game. Half the game is inventory management. That's what this game is like."
+    },
+    {
+      "recommendation_id": "232741495",
+      "voted_up": false,
+      "playtime_hours": 27.5,
+      "votes_up": 12,
+      "timestamp": "2026-08-13",
+      "language": "english",
+      "text": "Nearly perfect for what it is, but people like me might just be the wrong audience. While I love the mature story and freedom to approach the game in a vast amount of ways, the fundamentals are lacking--slow, repetitive, cumbersome user interface and game mechanics. The game is wonderful for the right audience and I really wish I was part of it, but I was just very bored."
+    },
+    {
+      "recommendation_id": "214883779",
+      "voted_up": false,
+      "playtime_hours": 7.6,
+      "votes_up": 22,
+      "timestamp": "2026-01-02",
+      "language": "english",
+      "text": "After playing The Witcher 3, I desperately wanted to find another game with that same kind of energy. It’s probably the best game I’ve ever played, and it left me craving another medieval fantasy experience. That’s when Baldur’s Gate 3 caught my eye, especially because of the Steam reviews. Overwhelmingly positive ratings are pretty rare, so my expectations were high. I knew going in that it was turn-based, but since I enjoyed Expedition 33, I figured I’d be fine with it. Seven hours in, though, I realized I was bored. It’s not that I hate the game, because I don’t. I bought it during the winter sale, and I can see why people love it. It’s just not for me. I don’t look forward to playing it "
+    },
+    {
+      "recommendation_id": "242861686",
+      "voted_up": false,
+      "playtime_hours": 11.8,
+      "votes_up": 9,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "I really wanted to like this game. I play D&D twice a week, and everyone in my group loves it. But I've made multiple attempts at playing this game, and I don't understand the appeal at all. I've tried to articulate what I don't like about it concisely, but it's honestly just everything, Most of the time I found it boring, and when it's not boring its frustrating. I find most of the companions extremely unlikeable. Micromanaging a party of multiple 5e characters is tedious. Dealing with floor traps is an uninteresting hassle. It feels like work to play. Clearly I'm in the minority, but I'm annoyed that I spent so much money on it, and I'm baffled by its popularity."
+    },
+    {
+      "recommendation_id": "241517051",
+      "voted_up": false,
+      "playtime_hours": 285.3,
+      "votes_up": 1,
+      "timestamp": "2026-11-24",
+      "language": "english",
+      "text": "A triumph, certainly, but not without flaw. To start with the good, Larian once again delivered a CRPG with a robust and endlessly flexible combat system. You can see the gradual improvement of each Divinity game reach its zenith in BG3. Larian has been making games like this for over a decade, and it has prepared them very well for a game that is explicitly set in a world of Dungeons and Dragons. It feels like Larian has managed to translate some of the best moments of tabletop gaming to the medium of video games. Dnd combat is granular, but almost endlessly improvisational. Spells and other character abilities can deploy and synergize in ways that are easy to reason through in conversation"
+    },
+    {
+      "recommendation_id": "242214579",
+      "voted_up": false,
+      "playtime_hours": 47.0,
+      "votes_up": 6,
+      "timestamp": "2026-11-27",
+      "language": "english",
+      "text": "Eh. It's mid, just like every other turn based RPG is just mid. Something something story rich - only if you like sex and romance in your games - which I do not. Half of this game is literally cock-blocked, and the other half isn't interesting enough to keep my attention, and the fact that characters that are sub 20th are interacting with Gods beyond getting their spells - shoots my emersion directly in the face. I get it - \"High Fantasy\" - but this is dialed to 12 on a 1 to 10 and that's just too much."
+    },
+    {
+      "recommendation_id": "243206645",
+      "voted_up": false,
+      "playtime_hours": 121.3,
+      "votes_up": 7,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "For a game celebrated for its unprecedented player freedom, Baldur's Gate 3 has a remarkably primitive relationship system. Your romantic partner breaks up with you? Too bad. Want to rebuild that relationship? No. Want to pursue someone else? Sorry, you missed an invisible deadline several dozen hours ago. Congratulations, you've now unlocked the permanent \"Forever Alone\" status effect for the remainder of your playthrough. Apparently, emotional growth, reconciliation and developing new relationships are concepts too advanced for a game praised for its revolutionary role-playing mechanics. I don't mind consequences. I don't mind rejection. What I mind is a supposedly groundbreaking RPG confu"
+    },
+    {
+      "recommendation_id": "243176158",
+      "voted_up": false,
+      "playtime_hours": 115.0,
+      "votes_up": 2,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "Larian Studios is now Pro-AI. Even aside from this this game is truly not all its hyped up to be."
+    },
+    {
+      "recommendation_id": "243310739",
+      "voted_up": false,
+      "playtime_hours": 33.7,
+      "votes_up": 5,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "A degenerate game with quirky millennial writing with self-inserts, questionable fetishes, and other awful writing choices that everyone I guess is fine with in this game. It is also SUCH a slog getting through this game even with friends with a diverse character setup. Can be overly difficult (and yes we know what we're doing) and is one of those games you restart 500 times, never getting past the beginning and eventually giving up on it. Larian continues their horrendous, degenerate choices in their new Divinity game which does NOT surprise me after playing this."
+    },
+    {
+      "recommendation_id": "240679401",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 4,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "The public sentiment it's a good game is probably correct. However, I cannot get myself to care. The whole intro has nothing of interest to me, and the gameplay isn't exactly ground-breaking so that can't hold my interest either. I just don't care. And this level of apathy for a game is pretty rare for me, so I'm putting a 'no' on the board."
+    },
+    {
+      "recommendation_id": "242298528",
+      "voted_up": false,
+      "playtime_hours": 6.6,
+      "votes_up": 2,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "Apparently you need to be a know how to play the game before you start to understand how this game works. Would not recommend to anyone. I have tried this multiple times and its absolutely frustrating to understand from the start, what a joke and waste of money."
+    },
+    {
+      "recommendation_id": "242822870",
+      "voted_up": false,
+      "playtime_hours": 184.2,
+      "votes_up": 11,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "[u]Short version:[/u] A House Party spin-off set in Africa, where most of the characters are frustrated bisexuals, often \"enriched\" with a parade of other deviations and with the look of Tokio Hotel. [u]Longer version:[/u] Probably the most overrated and overhyped game of all time. Putting aside the fact that it’s basically not BG (with its iconic atmosphere), just a hybrid of DOS and D&D leeching off the name of a legend, the game brings nothing revolutionary or innovative. The story is nothing to write home about, and most of the characters are best left ignored. But it wouldn't have to be a bad CRPG at all, if it weren't less of a game and more of a brutal activist propaganda at times eve"
+    },
+    {
+      "recommendation_id": "243206641",
+      "voted_up": false,
+      "playtime_hours": 87.6,
+      "votes_up": 1,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "Not recommended. A great game, but not for everyone. After 87 hours, I have to admit that Baldur's Gate 3 is exceptional in many ways. It has a strong story, dialogue choices with real consequences, superbly written characters and companions, and a richly detailed world. The turn-based combat has the potential for genuine tactics. But randomness undermines all of it. I expected tactics more like chess, where a well-thought-out move decides the outcome. Here, an 80% chance to hit followed by a complete miss simply means a wasted turn. I understand variable damage, but a zero result bothers me. And as enemies get stronger, the weight of luck only grows. Eventually I caught myself saving before"
+    },
+    {
+      "recommendation_id": "240930241",
+      "voted_up": false,
+      "playtime_hours": 48.8,
+      "votes_up": 1,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "Navigating quests can be so frustrating and the mechanics are clunky. The gameplay isn't something I prefer and the plotline isn't that interesting. The only few goods things imo are the characters and dialogue."
+    },
+    {
+      "recommendation_id": "243603626",
+      "voted_up": false,
+      "playtime_hours": 2.7,
+      "votes_up": 3,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "Graphics seem to be good during the game play and the story is 60/40. But the gameplay itself is just trash. This is the first time I have ever requested a refund for a game."
+    },
+    {
+      "recommendation_id": "240916293",
+      "voted_up": false,
+      "playtime_hours": 69.4,
+      "votes_up": 14,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "Story is ass and boring. Every gnome you meet is gay. Got to Baldurs Gate and stopped playing it. This game is lame."
+    },
+    {
+      "recommendation_id": "243667290",
+      "voted_up": false,
+      "playtime_hours": 84.0,
+      "votes_up": 1,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "Everything about it is good, no question. But once again some a studio goes along with the tired story trop'ultimate bad guys are untouchable, good guys must suffer because...' So damn boring. Dark Helmet is correct, 'Evil Will Always Truimph Because Good is Dumb'. Larian Studios did everything correct- except they made the good guys dumb. Which as I said, at my age, is incredibly boring and two dimensional."
+    },
+    {
+      "recommendation_id": "243421806",
+      "voted_up": false,
+      "playtime_hours": 29.9,
+      "votes_up": 0,
+      "timestamp": "2026-12-09",
+      "language": "english",
+      "text": "**Visually stunning, technically infuriating** Baldur's Gate 3 looks absolutely magnificent. The graphics, character design and environments are superb, and there is clearly enormous potential for an immersive gaming experience. Unfortunately, I have never encountered so many bugs in a single game. Characters disappearing, essential quest items vanishing, mechanisms refusing to work and menus becoming completely unresponsive. These aren't minor inconveniences; they're issues that prevent you from progressing through the game. Furthermore, if you're unfamiliar with Dungeons & Dragons, the instructions are practically non-existent. The game seems to assume you already understand its mechanics,"
+    },
+    {
+      "recommendation_id": "243142101",
+      "voted_up": false,
+      "playtime_hours": 8.5,
+      "votes_up": 2,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "Only 8 hours in but this game isn't fun. Without giving away too much not one but two allies pull knives on you. Your choice is to kill them or get out of it. If you kill them, as they deserve, you lose a lot in the game (both much needed expertise/strength and story arcs. I don't mind hard choices in a game but it doesn't seem fair to have the game throw two jerk allies at you but make the penalty for one role playing option so high."
+    },
+    {
+      "recommendation_id": "243079565",
+      "voted_up": false,
+      "playtime_hours": 59.4,
+      "votes_up": 0,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "Unfortunately, the game suffers from the same flaws as the studio’s previous titles—exploration is dull as dishwater, with a million crates to search, filled to the brim with frying pans and rotten tomatoes. *********** BG3 cierpi niestety na te same grzechy, co poprzednie gry studia - eksploracja nudna jak flaki z olejem - milion skrzynek z pierdyliardem patelni i zgniłych pomidorów do przeszukania. Nuda, nic się nie dzieje, dialogi niedobre są..."
+    },
+    {
+      "recommendation_id": "242824725",
+      "voted_up": false,
+      "playtime_hours": 107.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "The combat of this game is horrid. I have never made it past act one on any difficulty. Wiped left and right. Missing 7+ times in a row while my health is whittled down. Played with Kharmic dice both off and on. Played with non cheating mods to try and help. Had no better of an experience. I do not understand how anyone is having fun with this game or even progressing. The rolls are completely stacked against you NO MATTER YOUR GEAR."
+    },
+    {
+      "recommendation_id": "242512161",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 0,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "If you dont like turn based Combat point and klick movement and DnD apects dont buy it the story is good but its not worth doing all the fighting if you dont like this slow type of fights. gonna refund the game"
+    },
+    {
+      "recommendation_id": "242476209",
+      "voted_up": false,
+      "playtime_hours": 34.3,
+      "votes_up": 0,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "The game closes after almost every turn during a final battle. Also all fights near the very end of the game are extra boring and long. Before the last boss all was amazing, but I can't just complete it. So I have to watch ending on Youtube, there are no other options."
+    },
+    {
+      "recommendation_id": "241949396",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 2,
+      "timestamp": "2026-11-26",
+      "language": "english",
+      "text": "Body horror and disgust are the order of the day. Mechanics arent that great graphics have that over detailed look to them - wannting to look good more than it wants to be playable. Camera controls are a nightmare out of the early 2000s."
+    },
+    {
+      "recommendation_id": "240484336",
+      "voted_up": false,
+      "playtime_hours": 78.1,
+      "votes_up": 1,
+      "timestamp": "2026-11-18",
+      "language": "english",
+      "text": "One year of early access, two years after release and this game is still a buggy mess. There is still this UI bug, when the tooltips, although toggled off, hover over the items context menu, covering it perfectly (Gamepad controls). This is such an easy fix and those stupid developers don't seem to bother adressing it. It haunts you through the entire game, forcing you to restart every time it happens, which ist extremely often. This is so unbearably annoying."
+    },
+    {
+      "recommendation_id": "240269593",
+      "voted_up": false,
+      "playtime_hours": 15.0,
+      "votes_up": 1,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "it just crashed ffs and you cant kill some characters as role playing goes its very limited"
+    },
+    {
+      "recommendation_id": "242482018",
+      "voted_up": false,
+      "playtime_hours": 111.8,
+      "votes_up": 2,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "After 111 hours, I can say this game is not for everyone. The pacing is extremely slow, many quests drag on for too long, and the combat became repetitive. While the production quality is high, I didn't find the experience engaging enough to recommend."
+    },
+    {
+      "recommendation_id": "243179740",
+      "voted_up": false,
+      "playtime_hours": 284.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "This game is not worth it since each lame hotfic breaks mods which fucks everything up."
+    },
+    {
+      "recommendation_id": "240324391",
+      "voted_up": false,
+      "playtime_hours": 12.3,
+      "votes_up": 7,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "There are only two words that could describe this game..... \"DEEP HURTING\". Everything from the millions of bugs I encountered playing this game, to the loathsome side characters, the friggin annoying community college Shakespeare in the the park voice acting, the incredibly ugly graphics, long tedious narration behind EVERY SINGLE ACTION you take. I paid full price for this mindless slog for the sake of another's recommendation.... hoping this deserved the title of Game of the Year but now I find that title was just a marketing trick. Like a McDonald's Cheeseburger this fools you into trusting a Marketing Blitz but gives you a flat lifeless mass produced tasteless and bland experience that "
+    },
+    {
+      "recommendation_id": "243035973",
+      "voted_up": false,
+      "playtime_hours": 7.0,
+      "votes_up": 3,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "This game is boring - the inventory management is unreal ... Just boring..."
+    },
+    {
+      "recommendation_id": "243518485",
+      "voted_up": false,
+      "playtime_hours": 254.6,
+      "votes_up": 2,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "Once you get over the wow effect from the game's graphics, voice acting, level of detail and the initial impression of nonlinearity and replayability, you realise that it's not very good. Firstly the game requires you to take every single side quest to not be underleveled, to the point of being immersion breaking, since your protagonist is supposed to be, you know, in a hurry, especially during the game's beginning. The story in general is incoherent and the [spoiler] Elder brain[/spoiler] is incredibly stupid. Now for the companions and the romance, the game has way too much sex, like uncomofortably so, for example it's incredibly hard to not have lae'zel hit on you. The companions in gener"
+    },
+    {
+      "recommendation_id": "242694684",
+      "voted_up": false,
+      "playtime_hours": 3.4,
+      "votes_up": 3,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "its just not my kinda game, im clearly a minority in this but I dont care. ill say it. I think its bad"
+    },
+    {
+      "recommendation_id": "242304725",
+      "voted_up": false,
+      "playtime_hours": 5.2,
+      "votes_up": 4,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "This is just the next Divinity. Same game, different name. Controls are still clumsy, 1 miss click and your allies turn against you or you wind up permanently dead. I'm convinced the publisher is buying all these positive reviews. The game isn't bad, just not nearly worthy of all the hype."
+    },
+    {
+      "recommendation_id": "215009827",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 18,
+      "timestamp": "2026-01-03",
+      "language": "english",
+      "text": "Story seems cool and exploration was reasonably fun, but the slow paced, tactical combat just kills it for me, it slows down the game too much"
+    },
+    {
+      "recommendation_id": "215939979",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 3,
+      "timestamp": "2026-01-14",
+      "language": "english",
+      "text": "I really enjoy story games and this was recommended to me by a friend. I can see the appeal but its just not for me. Very rarely do I drop games without at least a few hours in but I just couldn't do the combat. I was enjoying the story and conversation choices etc. but every time I got into a combat instance it just felt like a massive chore rather than a fun way to spend my time."
+    },
+    {
+      "recommendation_id": "219246525",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 0,
+      "timestamp": "2026-02-26",
+      "language": "english",
+      "text": "Seems like a cool game, I just think the movement is a bit wack, I was expecting something similar to poe ish. I think I will come back to this next winter when I have more time to learn it."
+    },
+    {
+      "recommendation_id": "216628580",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 0,
+      "timestamp": "2026-01-23",
+      "language": "english",
+      "text": "Sorry not for me, just way too slow combat and complex to learn even balanced combat at the start! Wish I had not spent full price on it. Wait for a discount or try it out before you buy with a friend. It's definitely not for everyone this one."
+    },
+    {
+      "recommendation_id": "214779608",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 3,
+      "timestamp": "2026-01-01",
+      "language": "english",
+      "text": "can't get over the turn based combat and sloppy movement, just not for me"
+    },
+    {
+      "recommendation_id": "216643285",
+      "voted_up": false,
+      "playtime_hours": 2.4,
+      "votes_up": 1,
+      "timestamp": "2026-01-23",
+      "language": "english",
+      "text": "super glitchy!!! Takes forever to load!! When you die, you have to go back like at least 30 minutes and replay and re-pick up stuff....super dissapointing UI and experience"
+    },
+    {
+      "recommendation_id": "235580491",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 8,
+      "timestamp": "2026-09-19",
+      "language": "english",
+      "text": "hoping i can get a refund, I was hyped for all the story and complexity but its a bit too much complexity and feel I am just too busy looking up what to do then actually playing anything. very confusing and not very fun. combat is terrible and I like alot of so-called turn based rpgs but this is something different, beware and dont do like i did and spend too much time planning a character. make sure you create something generic just to get a feel for ther very odd gameplay, AAA game ratings and reviews on this title but it really feels like a cheap piece of crap to play it."
+    },
+    {
+      "recommendation_id": "214768176",
+      "voted_up": false,
+      "playtime_hours": 1.2,
+      "votes_up": 4,
+      "timestamp": "2025-12-31",
+      "language": "english",
+      "text": "Bought this game going into it having 0 idea what’s going on. Spent hour+ creating a character and immediately got a refund the hell I look like having to click and manually move this top view camera around just to walk somewhere hell noooo. Not my type of game"
+    },
+    {
+      "recommendation_id": "214802080",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 0,
+      "timestamp": "2026-01-01",
+      "language": "english",
+      "text": "cant play it because it just says \"error server shutting down\" like apearently its a common issue"
+    },
+    {
+      "recommendation_id": "225755445",
+      "voted_up": false,
+      "playtime_hours": 2.5,
+      "votes_up": 1,
+      "timestamp": "2026-05-17",
+      "language": "english",
+      "text": "The game keeps doing weird stuff that make it unplayable. My party stops following me, no triggers happen, I can't interact with the World. Or I get orbited out into \"space\" seeing a blue globe and my character won't move. Saving the game does not save..."
+    },
+    {
+      "recommendation_id": "228448697",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 2,
+      "timestamp": "2026-06-20",
+      "language": "english",
+      "text": "bought it too long ago to refund. my fault going in for not researching the game more. not my type of game the whole point and click to move and turn base system just aint for me. too slow and boring. the cut scenes are cool though. (just pissed i couldn't get a refund honestly)"
+    },
+    {
+      "recommendation_id": "229034607",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 3,
+      "timestamp": "2026-06-28",
+      "language": "english",
+      "text": "This game is a good modern adaptation to BG2. I found navigation and pathfinding to be incredibly frustrating. You spend way too much time left clicking and walking around in terrain to get to where you want to go. Throughout the entire you're aimlessly walking around looking for trails while hitting walls and deadends."
+    },
+    {
+      "recommendation_id": "234975473",
+      "voted_up": false,
+      "playtime_hours": 12.7,
+      "votes_up": 15,
+      "timestamp": "2026-09-11",
+      "language": "english",
+      "text": "I was really hoping that Balder's Gate 3 was something worth playing. I've put in about twice as many hours as I needed to decide that I probably won't play this game again any time soon but I wanted to push through the slump in case I was just feeling grumpy. I should have guessed what was in store, given how little I liked the Pathfinder games. At least Kingmaker had some memorable characters and something like a decent plot. I don't care what's beyond the 'save yourself' plot of the first act. The party characters are vapid, poorly developed and comically formulaic. That each of them that I've met so far is hiding some dark secret dilutes any mystery or intrigue that might have come from "
+    },
+    {
+      "recommendation_id": "222220896",
+      "voted_up": false,
+      "playtime_hours": 6.7,
+      "votes_up": 10,
+      "timestamp": "2026-04-01",
+      "language": "english",
+      "text": "Mechanically just clunky. Suffers form trying to shoehorn in Dungeons and Dragons (TM) mechanics into a video game where if you just ditched cramming in the rules as written the game would flow so much better, Play Divinity, no idea how this won game of the year"
+    },
+    {
+      "recommendation_id": "238707819",
+      "voted_up": false,
+      "playtime_hours": 6.5,
+      "votes_up": 8,
+      "timestamp": "2026-10-27",
+      "language": "english",
+      "text": "I know I'm in the minority here, but I find the UI to be a nightmare and I spent more time going through the menus than actually playing the game. Not for me."
+    },
+    {
+      "recommendation_id": "238024875",
+      "voted_up": false,
+      "playtime_hours": 12.0,
+      "votes_up": 4,
+      "timestamp": "2026-10-18",
+      "language": "english",
+      "text": "Don't be fooled by the reviews, it might be an awesome game but if you dont like turn based gameplay, especially occidental turn based RPG gameplay, you wont like it. Also trigger warning if you dont like DND (the pen and paper rpg) you wont like it either. The story is incredible, the characters, the voice acting.... all are the best you could imagine, but it's not for everyone. I hated it and I feel sad about it!"
+    },
+    {
+      "recommendation_id": "239025668",
+      "voted_up": false,
+      "playtime_hours": 8.9,
+      "votes_up": 12,
+      "timestamp": "2026-10-31",
+      "language": "english",
+      "text": "the game is to slow, to expensive and the story isn't enjoyable. many like it but I'm finding I almost have to force myself to play it. I wish I didn't buy it... However spending the money I did on it I would feel its a waste if I don't keep trying to like it. So many like it, I know I'm in the minority..."
+    },
+    {
+      "recommendation_id": "237965060",
+      "voted_up": false,
+      "playtime_hours": 15.1,
+      "votes_up": 6,
+      "timestamp": "2026-10-17",
+      "language": "english",
+      "text": "So i'm only 15 hours in but.. Cons: Controls ABSOLUTELY SUCK The camera sucks, it gets stuck in terrain and you can't see well half the time Character control sucks, they run into traps and it's damn near impossible to manipulate them individually. inventory management sucks. All the characters have the same british/irish accents, no veriety. only a handful of companions to choose from, and you can only take 4 at a time severely limiting specialization. Still going to give it a chance and play it through but BG2 was a MUCH better game for it's time."
+    },
+    {
+      "recommendation_id": "215514439",
+      "voted_up": false,
+      "playtime_hours": 5.8,
+      "votes_up": 16,
+      "timestamp": "2026-01-08",
+      "language": "english",
+      "text": "The turn-based combat in this game is way too slow, with no obvious way to speed things up. The tedious pacing really kills the fun. Large encounters are a slog."
+    },
+    {
+      "recommendation_id": "216708976",
+      "voted_up": false,
+      "playtime_hours": 12.2,
+      "votes_up": 2,
+      "timestamp": "2026-01-24",
+      "language": "english",
+      "text": "i am bored (~12 hours in)!! I really expected so much but it's literally a point and click interactive story-book. It's not as much of a \"sandbox\" as people make it sound even, and the infinite menu-in-menu is not user-friendly."
+    },
+    {
+      "recommendation_id": "213468079",
+      "voted_up": false,
+      "playtime_hours": 13.7,
+      "votes_up": 29,
+      "timestamp": "2025-12-17",
+      "language": "english",
+      "text": "Don't support Generative AI in games. The CEO of Larian Studios *admits* in his interview that it's not more efficient, they received pushback from their team, but they're making them use it anyway. They don't NEED to use it to hit deadlines or improve the product, they're choosing to. Screw 'em."
+    },
+    {
+      "recommendation_id": "214319712",
+      "voted_up": false,
+      "playtime_hours": 17.4,
+      "votes_up": 5,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "I bought Baldur's 3 yesterday, December 26th 2025. I'm 16ish hours in so far. I'm really enjoying the game. The music is great. The fight mechanics are awesome. I am leaving this game a negative review. Because it forces you down the psionic tree. I don't play psionics on tabletop. I don't want to play psionics on PC. Fuck Psionics."
+    },
+    {
+      "recommendation_id": "214595766",
+      "voted_up": false,
+      "playtime_hours": 13.7,
+      "votes_up": 7,
+      "timestamp": "2025-12-30",
+      "language": "english",
+      "text": "Leaving a negative review upon reading about an interview where Swen Vincke, their CEO, supposedly remarks Larian Studios is \"pushing hard on generative AI.\" Engaging with generative AI when creating art is a slippery slope and \"the creators often use AI 'tools' to explore ideas, flesh out Powerpoint presentations, develop concept art and write placeholder text.\" If the company as a whole is genuinely attempting to phase this technology into game development, perhaps with the initial, innocent headline of \"it's to take some of the load off our hardworking artists by giving them ideas for concept art,\" what do you think will happen later on? Will it always just be a supplementary tool? Is fin"
+    },
+    {
+      "recommendation_id": "214294660",
+      "voted_up": false,
+      "playtime_hours": 7.9,
+      "votes_up": 7,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "I really wanted to like this game. I can't count how many times I played through Baldur's Gate 2. 8h in playing BG3 and I absolutely hate the game mechanics. Everything was made to be super tedious and slow: from the clunky inventory system to super weird and slow camera system. The pace is just suuuuper slow. I reckon this is more for fans of tabletop D&D games then computer games in general. I'll probably give the game a few more hours out of respect. But man it's just super boring and slow. I don't get all the hype from people that actually play this TBH."
+    },
+    {
+      "recommendation_id": "229820826",
+      "voted_up": false,
+      "playtime_hours": 5.5,
+      "votes_up": 2,
+      "timestamp": "2026-07-07",
+      "language": "english",
+      "text": "For a game that is supposed to offer the most player freedom of all time, I've never felt more restricted or railroaded in my ability to play however I want and make choices. I am yet to be offered any dialogue options that reflect how I am actually feeling in any given scenario. Every time I get excited to make a choice about something, the dialogue options (of which there are only usually 3 or 4, akin to skyrim) never align with what I'm feeling. New Vegas and Morrowind do player freedom somehow infinitely better, which is truly all I care about and the only reason I was convinced to buy the game. This game has to be a psyop, with its main selling point \"player freedom* not even existing. "
+    },
+    {
+      "recommendation_id": "233372470",
+      "voted_up": false,
+      "playtime_hours": 6.5,
+      "votes_up": 4,
+      "timestamp": "2026-08-21",
+      "language": "english",
+      "text": "It is sometimes nice to have your expectations proven wrong. Sadly in this case I was looking forward to this game and when playing, it looks great but the camera point of view is just plain rubbish. I continued right up to the point when I was trying to attack some enemies on the roof and I realised you can't look up. You cant even see what is on the roof, because you are only seeing you and your companions on the ground floor. I mean seriously! Can you shoot out of a window .. no not really as you can't see what you would be aiming at. This is supposed to be a good game that has won countless awards...what were the judges playing? Something else? Could be a great game if they introduced a "
+    },
+    {
+      "recommendation_id": "223410307",
+      "voted_up": false,
+      "playtime_hours": 9.1,
+      "votes_up": 0,
+      "timestamp": "2026-04-17",
+      "language": "english",
+      "text": "Hideously over-rated. This game sucks. A complete and utter waste of money. I wish I could return it, but it took more than 2 hours to get into it… I keep thinking it'll get better, or I'll get used to it, but it never does. Avoid it. If you want to try it, unless you fall in love with it right away, return this garbage. It doesn't get better."
+    },
+    {
+      "recommendation_id": "218795409",
+      "voted_up": false,
+      "playtime_hours": 7.0,
+      "votes_up": 0,
+      "timestamp": "2026-02-20",
+      "language": "english",
+      "text": "This game has many glitches, bugs and poorly designed systems that are deliberately left subpar to frustrate players. For some reason the game is glitched. It says there is an auto-save feature. This is a blatant lie. It also deliberately sets your characters up in infinite kill loops. One such loop exists in the underground passage the goblins are using outside the grove. The statue downs your party members and then gives you just enough time to get them up and then deliberately targets them again. For a game that has been out as long as this it is simply unacceptable. I believe that people must be truly brain damaged for such a subpar rpg experience to have gotten so much hype at release. "
+    },
+    {
+      "recommendation_id": "218034623",
+      "voted_up": false,
+      "playtime_hours": 3.1,
+      "votes_up": 0,
+      "timestamp": "2026-02-10",
+      "language": "english",
+      "text": "Played a few hours and was not having fun. The fights were very hard on the normal diffculty and every obstacle I came to, I couldn't figure out the puzzle/what to say so just kinda ignored it. Felt like nothing was happening as a result. Thank you, Steam, for a generous return policy."
+    },
+    {
+      "recommendation_id": "217508756",
+      "voted_up": false,
+      "playtime_hours": 11.3,
+      "votes_up": 1,
+      "timestamp": "2026-02-03",
+      "language": "english",
+      "text": "Mine will be the minority opinion. I did not find the NPCs compelling, just off-putting. The game itself was prettier than the story. Even when not selecting it, the relationship aspect felt forced. However. - I enjoy taking my stories to wherever-the-story-and-character-demands places and building these with other players. DM-directed (as BG3 ultimately is) isn't for me. If you're more of a Morrowind player, where finishing the final quest is optional, this is not for you. You will be forced into character interactions and decisions that your character may just not be interested in, all due to DM Direction. Which is sort of the point of the game. Which, despite installing and reinstalling, "
+    },
+    {
+      "recommendation_id": "216806050",
+      "voted_up": false,
+      "playtime_hours": 7.7,
+      "votes_up": 0,
+      "timestamp": "2026-01-25",
+      "language": "english",
+      "text": "Lackluster story imo, dozens of cardboard characters that want to join your party but because everything feels so flat I don't feel immersed enough to care. Game suddenly ends because without warning Gale's dead body will explode."
+    },
+    {
+      "recommendation_id": "214239532",
+      "voted_up": false,
+      "playtime_hours": 8.0,
+      "votes_up": 3,
+      "timestamp": "2025-12-26",
+      "language": "english",
+      "text": "Not my cup of tea. Character appearance customization is extremely limited/basic. Cutscene transitions typically are not smooth. In town it's fine, but in overworld/wild it seems very poor. Personal saltiness: Everything uses grease, and it's obnoxious. Saltiness 2: RNG is not your friend. Skill issue: Line of sight in game is very weird. Because of the way looking through buildings work, it can be very hard to determine if an angle will kill you or not. Skill issue 2: Tank and/or others will get 1 shot randomly. levels being equal, with 19 AC(no idea if that's good for level 3)."
+    },
+    {
+      "recommendation_id": "214164310",
+      "voted_up": false,
+      "playtime_hours": 9.7,
+      "votes_up": 5,
+      "timestamp": "2025-12-25",
+      "language": "english",
+      "text": "Enemies can one shot you without doing anything special but it seems like u just have to do some tactical play for every single encounter. Everyone is simply better than you and they can slime you anytime they simply wish."
+    },
+    {
+      "recommendation_id": "214083781",
+      "voted_up": false,
+      "playtime_hours": 8.2,
+      "votes_up": 1,
+      "timestamp": "2025-12-24",
+      "language": "english",
+      "text": "If I have any other tabs or programs running (someone send a message in teams, you pause a youtube video, you try opening any other program) the WHOLE GAME CRASHES AND HARD LOCKS MY COMPUTER. The multiplayer sucks too, dialogue only uses the stats from the person that starts the conversation, you don't share loot, and every single character is controlled by the person who started combat, leaving your second player to just sit there while you play 5 turns. Playing with friends is a literal hinderance. (UPDATE) I finally got the game working consistently but it is impossible to use the STEAM REMOTE PLAY FEATURE, that may not be a big deal for smaller games but for a game that is 150GB I don't "
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Романы в Baldur's Gate 3 создавались с оглядкой на фанатские моды для первых частей серии",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137114327",
+      "snippet": "Одним из ключевых источников вдохновения для романтических линий в Baldur's Gate 3 стало моддерское сообщество классических частей серии. Об этом в интервью подкасту FRVR рассказал нарративный дизайнер Бодлер Уэлч, курировавший развитие отношений между персонажами в ролевой игре от Larian Studios. По словам сценариста, текстовая основа оригинальных"
+    },
+    {
+      "source": "steam_news",
+      "title": "Larian Studios сделает мир Divinity гораздо интерактивнее по сравнению с Baldur’s Gate 3",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1851095567591598",
+      "snippet": "Попрощавшись с миром Baldur's Gate и отказавшись от необходимости следовать правилам настольной ролевой системы Dungeons & Dragons, разработчики из Larian Studios намерены значительно расширить возможности игроков по взаимодействию с окружающим миром в Divinity. Одной из ключевых особенностей предстоящей «революционной RPG» станет продвинутая систе"
+    },
+    {
+      "source": "steam_news",
+      "title": "Глава Wizards of the Coast назвал Baldur's Gate 3 главным ориентиром для будущих игр по Dungeons & Dragons",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567583642",
+      "snippet": "Спустя три года после релиза ролевая игра Baldur's Gate 3 от Larian Studios остаётся главным ориентиром для правообладателей вселенной Dungeons & Dragons. Об этом в интервью изданию IGN заявил президент Wizards of the Coast и Hasbro Digital Games Дэн Аюб. По словам руководителя, видеоигры служат отличной альтернативой классическим настольным партия"
+    },
+    {
+      "source": "wikipedia",
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "snippet": "2009-07-05. Retrieved 15 December 2009. Serin, Kaan (2023-11-03). \"Baldur's Gate 3 developer says the game isn't really a CRPG - in any sense of the word\""
+    }
+  ]
+}

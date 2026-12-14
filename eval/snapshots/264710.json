@@ -1,0 +1,976 @@
+{
+  "appid": 264710,
+  "name": "Subnautica",
+  "achievements_bundle": {
+    "appid": 264710,
+    "name": "Subnautica",
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_date": "23 Jan, 2018",
+    "short_description": "Descend into the depths of an alien underwater world filled with wonder and peril. Craft equipment, pilot submarines and out-smart wildlife to explore lush coral reefs, volcanoes, cave systems, and more - all while trying to survive.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1777456112",
+    "schema_source": "community_fallback",
+    "total_achievements": 17,
+    "achievements": [
+      {
+        "api_name": "DiveForTheVeryFirstTime",
+        "display_name": "Getting Your Feet Wet",
+        "description": "Dive for the very first time",
+        "percent": 89.8,
+        "hidden": true
+      },
+      {
+        "api_name": "BuildBase",
+        "display_name": "Settling in for the Long Haul",
+        "description": "Build a habitat",
+        "percent": 53.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BuildSeamoth",
+        "display_name": "Personal Propulsion",
+        "description": "Build a seamoth",
+        "percent": 52.3,
+        "hidden": true
+      },
+      {
+        "api_name": "FindPrecursorGun",
+        "display_name": "Ancient Technologies",
+        "description": "Find the Enforcement Platform",
+        "percent": 43.9,
+        "hidden": true
+      },
+      {
+        "api_name": "FindDegasiFloatingIslandsBase",
+        "display_name": "Seaside Living with an Ocean View",
+        "description": "Find the Degasi habitat on the floating island",
+        "percent": 41.9,
+        "hidden": true
+      },
+      {
+        "api_name": "RepairAuroraReactor",
+        "display_name": "Extinction Event Avoided",
+        "description": "Repair the Aurora reactor",
+        "percent": 36.0,
+        "hidden": true
+      },
+      {
+        "api_name": "BuildCyclops",
+        "display_name": "40-foot Sub For One",
+        "description": "Build a cyclops",
+        "percent": 33.6,
+        "hidden": true
+      },
+      {
+        "api_name": "FindDegasiJellyshroomCavesBase",
+        "display_name": "Follow the Degasi",
+        "description": "Find the Degasi habitat in the jellyshroom caves",
+        "percent": 32.4,
+        "hidden": true
+      },
+      {
+        "api_name": "BuildExosuit",
+        "display_name": "Ordered the Prawn",
+        "description": "Build a prawn suit",
+        "percent": 32.3,
+        "hidden": true
+      },
+      {
+        "api_name": "FindPrecursorLostRiverFacility",
+        "display_name": "Follow the Lost River",
+        "description": "Find the Disease Research Facility",
+        "percent": 23.3,
+        "hidden": true
+      },
+      {
+        "api_name": "FindDegasiDeepGrandReefBase",
+        "display_name": "Seamonsters",
+        "description": "Find the Degasi habitat in the deep grand reef",
+        "percent": 23.1,
+        "hidden": true
+      },
+      {
+        "api_name": "FindPrecursorLavaCastleFacility",
+        "display_name": "Thermal Activity",
+        "description": "Find the Thermal Plant",
+        "percent": 19.0,
+        "hidden": true
+      },
+      {
+        "api_name": "FindPrecursorPrisonFacility",
+        "display_name": "Fourteen Thousand Leagues Under the Sea",
+        "description": "Find the Primary Containment Facility",
+        "percent": 18.5,
+        "hidden": true
+      },
+      {
+        "api_name": "CureInfection",
+        "display_name": "Optimal Health",
+        "description": "Cure the infection",
+        "percent": 17.4,
+        "hidden": true
+      },
+      {
+        "api_name": "LaunchRocket",
+        "display_name": "Go Among the Stars",
+        "description": "Launch the neptune rocket",
+        "percent": 14.2,
+        "hidden": true
+      },
+      {
+        "api_name": "DeployTimeCapsule",
+        "display_name": "Leave Only Time Capsules",
+        "description": "Create and deploy a time capsule",
+        "percent": 14.2,
+        "hidden": true
+      },
+      {
+        "api_name": "HatchCutefish",
+        "display_name": "\"Man's Best Friend\"",
+        "description": "Hatch and release a Cuddlefish",
+        "percent": 12.0,
+        "hidden": true
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "225081172",
+      "voted_up": false,
+      "playtime_hours": 33.4,
+      "votes_up": 27,
+      "timestamp": "2026-05-09",
+      "language": "english",
+      "text": "Had to come back and update my review. I may be in the minority here, but after 30 hours of gameplay, I'm just kinda over this game. Was fun and engaging at first, but the constant slog of having to revisit the same areas to farm materials for the next thing I need to build in order to progress the game has lost its charm. The lack of general direction doesn't help either. On several occasions, I found myself having to Google where to go next, only to discover that I had previously been in the right area, but had no idea. Same with tracking down PDAs. It's super frustrating knowing you were just within a few meters of the next PDA that would advance the story, but have no idea if it's there "
+    },
+    {
+      "recommendation_id": "226796579",
+      "voted_up": false,
+      "playtime_hours": 23.0,
+      "votes_up": 11,
+      "timestamp": "2026-05-30",
+      "language": "english",
+      "text": "The early game- fantastic. Fun exploration, interesting storyline(s), cool fishies. Unfortunately ~7 hours is where it ends. The mid to late game, once you have to cover bigger distances, is absolutely horrible. The vehicles are *sooo* slow, and you have to go back and forth soo much. The % of time spent simply traveling and going back again because I forgot something (or a new need arose) is well over 50%. After a certain point the story progression grinded to an absolute halt. A few blueprints, which are crucial for progression, are also hard to find and easy to miss. \"Just explore, it's an exploration game\". To that I say- the map is big, every blueprint is concentrated in one location, a"
+    },
+    {
+      "recommendation_id": "238495332",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 3,
+      "timestamp": "2026-10-24",
+      "language": "english",
+      "text": "This game is labeled \"VR Supported\" on the store page. The game does not run natively as a VR game. Launching the game in VR mode has no input from the controls. I think you're supposed to play it with a controller. That's an awful way to play in VR. Searching for information reveals that VR support was ditched by the developers many years ago. There are community mods for making the game playable in VR. I spent a whole evening trying to get it all set up. I think it might be working now but I'm too exhausted to play. As it stands right now I don't recommend this game to anyone else who might also think this is a VR game. The store page needs to be updated and I have reported this. I'll give"
+    },
+    {
+      "recommendation_id": "228692623",
+      "voted_up": false,
+      "playtime_hours": 21.1,
+      "votes_up": 4,
+      "timestamp": "2026-06-24",
+      "language": "english",
+      "text": "Devs lied about macOS support, is unplayable on a Mac. Devs refuse to optimize the game for any Mac device. Do not buy if you don't want to run another OS. Devs have had years to optimized but ignored this and made an entirely new game instead (twice)"
+    },
+    {
+      "recommendation_id": "234461529",
+      "voted_up": false,
+      "playtime_hours": 6.3,
+      "votes_up": 3,
+      "timestamp": "2026-09-04",
+      "language": "english",
+      "text": "Game seems fun until it closes all by itself and you discover there is no auto save and you just lost HOURS!!!"
+    },
+    {
+      "recommendation_id": "239558632",
+      "voted_up": false,
+      "playtime_hours": 54.5,
+      "votes_up": 4,
+      "timestamp": "2026-11-07",
+      "language": "english",
+      "text": "Great at the start, good at the end, empty in the middle. At the start of the game, you receive plenty of objectives, and each feels like an exciting foray into the unknown. Beyond that, 90% of the game is either mindless travel from one place to another, or fetching resources from nodes to fill your tiny inventory. The first minute in a new area will be identical to the next twenty, unless you find a wreck that's identical to the last several you found. To beat the game, you have to travel to the deepest region of the map. Unbeknownst to you, there is a lock, so you'll have to backtrack to the surface to find a key. Once you travel the empty hallways back down, you will find, behind the loc"
+    },
+    {
+      "recommendation_id": "226717976",
+      "voted_up": false,
+      "playtime_hours": 23.7,
+      "votes_up": 6,
+      "timestamp": "2026-05-29",
+      "language": "english",
+      "text": "Was enjoying the game, then while exploring my vehicle (seamoth) teleported under the ground. It had storage and in that were all the green cubes and purple tablets of the game. I accidentally saved after so I lost 25 hours of progress... This has been a bug for almost a decade that they haven't fixed."
+    },
+    {
+      "recommendation_id": "230243368",
+      "voted_up": false,
+      "playtime_hours": 62.4,
+      "votes_up": 6,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "Subnautica is fun at the beginning, but it suffers from major progression issues that eventually become so frustrating that I had to quit the game entirely. The core issue lies in the game's restrictive design. For example, breaking large mineral deposits requires a Prawn Suit drill arm, yet the game forces you to deal with an incredibly tedious limitation regarding upgrades. I have spent hours and days playing; I have already built almost every base component, visited the islands, the alien facility, the Aurora, and the floating islands. Despite all this progress, I have been unable to find another drill arm piece. It is baffling that the developers did not provide alternative ways to achie"
+    },
+    {
+      "recommendation_id": "227737427",
+      "voted_up": false,
+      "playtime_hours": 4.7,
+      "votes_up": 6,
+      "timestamp": "2026-06-11",
+      "language": "english",
+      "text": "Really wanted to like this game, but I don't think it's for me. The visuals are pretty good, but I got tired of the crafting pretty quickly (as in most games). It just feels like busy work whilst trying to go through the story. Randomly some radio messages pop up telling you where to go, where there's just some PDA and nothing much progresses. It feels like nothing is happening at all. Honestly most of this I was reasonably ok with, even though I was getting a bit bored. I hated it when I decided to quit and instead of saying \"are you sure\" it said \"last save 40 minutes ago\". 40 minutes it the amount of time I usually have for gaming these days. So yeah I didn't read it right and just said \""
+    },
+    {
+      "recommendation_id": "216246503",
+      "voted_up": false,
+      "playtime_hours": 87.1,
+      "votes_up": 3,
+      "timestamp": "2026-01-18",
+      "language": "english",
+      "text": "great game ... it just escapes me that after so many years the game still have so many gamebreaking bugs .. like the hatching enzyme not being unlocked when you enter the arch with a vehicle"
+    },
+    {
+      "recommendation_id": "227812917",
+      "voted_up": false,
+      "playtime_hours": 13.9,
+      "votes_up": 8,
+      "timestamp": "2026-06-12",
+      "language": "english",
+      "text": "I have no idea what to do in the game. I don't want to dig in the wiki to find out. Nor I want to read all that in-game long text bricks to find a little clue of where to look around mindlessly. All the technology, but not a single map unlocks to make sense of the world a little. Everyone talking about some place names but I have no idea where those names are coming from. The game has no maps. I guess everyone just using an online map to get around until they memorize the places. Also, the map seems small when I think about it but I just can't find the materials or the recipes. All I am getting is just the first two hours of the game repeating. I found an alien place, explored it but that le"
+    },
+    {
+      "recommendation_id": "225941985",
+      "voted_up": false,
+      "playtime_hours": 23.9,
+      "votes_up": 6,
+      "timestamp": "2026-05-19",
+      "language": "english",
+      "text": "This is a fantastic game and I was really loving it. Until I ran into a bug that basically broke the whole game. The moonpool wasn't treated as air any more, it acted like it was underwater; oxygen constantly being used just to use and walk around the moonpool. Not a big deal, I could work around it. Moved all my storage back up to the main base instead of doing work at that level. Then... the Cyclops bug hit and it basically killed my game. Upon exiting the Cyclops, it drops you straight down as if you're in atmosphere, not water. You can't get back into your base, it keeps kicking you back out as an \"exit\" not enterance. I tried for about two hours to fix the issue with various online guid"
+    },
+    {
+      "recommendation_id": "239588289",
+      "voted_up": false,
+      "playtime_hours": 88.3,
+      "votes_up": 7,
+      "timestamp": "2026-11-07",
+      "language": "english",
+      "text": "stop looking at bad reviews and play the game. progress can be a little slow ill admit but thats the fun of it. memorizing where everything is and building your base"
+    },
+    {
+      "recommendation_id": "234716218",
+      "voted_up": false,
+      "playtime_hours": 22.9,
+      "votes_up": 2,
+      "timestamp": "2026-09-07",
+      "language": "english",
+      "text": "The early game is truly phenomenal, and it's by far the best underwater survival game to date. However, the mid-game is a little slow, and the late game is just an unbearable grind. It's worth playing, just be weary that it drops off very hard past a certain point."
+    },
+    {
+      "recommendation_id": "234390367",
+      "voted_up": false,
+      "playtime_hours": 14.4,
+      "votes_up": 5,
+      "timestamp": "2026-09-03",
+      "language": "english",
+      "text": "Probably a great game but not having a normal save system with multiple save slots is horrible design decision. I got 3 crashes. First time I've lost 5 hours of progress. This was the moment I've noticed there is no auto-save at all. Highly disappointed, next day I've gave it a try, this time trying to save every time I was leaving the base. Got two crashes when coming back to base from the mission. Currently, I have no patience to try again and again. For me, experience was disappointing."
+    },
+    {
+      "recommendation_id": "222066382",
+      "voted_up": false,
+      "playtime_hours": 16.4,
+      "votes_up": 25,
+      "timestamp": "2026-03-30",
+      "language": "english",
+      "text": "It's a good game with a decent story but there's something about the loop of gameplay mechanics that deters me from wanting to play more. It's the resource-hungry ratio of raw materials needed vs processed materials produced. It's the extremely limited inventory space with some objects/mats requiring 4 slots. It's the fact that there is absolutely no stacking in this game and each material/item takes up 1-4 slots. It's that we have to craft each item 1 by 1 waiting for the fabricator to finish its animations. It's that there is no inventory/storage QoL; we must manually withdraw or deposit each item 1 by 1. It's the constant need to manually catch fish until the mid-late game where we can se"
+    },
+    {
+      "recommendation_id": "217636335",
+      "voted_up": false,
+      "playtime_hours": 46.5,
+      "votes_up": 7,
+      "timestamp": "2026-02-05",
+      "language": "english",
+      "text": "You made an absolutely pointless update, destroyed all the hard work of modders, and fail to provide backup versions of your previous games on steam. Heck even Valheim devs give you the option to go back a years worth of updates, while with subnautica there is only one and experimental on steam. Forcing players to basically dance around a campfire with bongos to try and get it manually set to another version with steam id, third party sites and more. It is easier to pirate your games on a version people need compared to actually buying it, worst company I've seen do this on steam. Provide more versions. If you want to play this game with mods, pirate it on a version you want, devs are too gr"
+    },
+    {
+      "recommendation_id": "217799864",
+      "voted_up": false,
+      "playtime_hours": 70.4,
+      "votes_up": 3,
+      "timestamp": "2026-02-07",
+      "language": "english",
+      "text": "This game has a very frustrating, old, and known bug. If you encounter this bug, the game will play like normal, but without any resources or fish. I encountered this bug after I installed this game on a new computer, when my old one had bit the dust. Worked fine on the old computer, but not on the new one, even after uninstalling/reinstalling the games, clearing all game cache, running the file integrity scan, and checking the forums for solutions. I can no longer find any mention of this bug on YouTube. They used to be a few that provided walkthroughs on how to fix this, but I cannot find them now. When working properly, this is an awesome game and a way to relieve stress after a hard day "
+    },
+    {
+      "recommendation_id": "229491292",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 1,
+      "timestamp": "2026-07-03",
+      "language": "english",
+      "text": "I cannot understand how people like this game. The fact that this game has been so successful shows how dire the market is"
+    },
+    {
+      "recommendation_id": "219939703",
+      "voted_up": false,
+      "playtime_hours": 43.0,
+      "votes_up": 9,
+      "timestamp": "2026-03-06",
+      "language": "english",
+      "text": "The game itself is pretty good gameplay wise, and the game is creative, BUT THE GAME IS SO FUCKING BUGGY. The new owners need to quit jerking off and actually work on their games. This game is buggy as shit, fish clip through walls, items disappear, my gamemode keeps changing, and my save got fucking wiped. LIKE FIX YOUR FUCKING GAME!"
+    },
+    {
+      "recommendation_id": "226061923",
+      "voted_up": false,
+      "playtime_hours": 29.0,
+      "votes_up": 6,
+      "timestamp": "2026-05-21",
+      "language": "english",
+      "text": "I found the game grindy and very frustrating. It felt like working rather than playing a game. I rage-completed it but I didn't enjoy it. I understand why people love the game. I was lured into it as I was searching for something that could scratch my Outer Wilds itch. I even saw many people who don't like crafting and survival games say the loved it. So I thought it was a no-brainer for me (despite not liking crafting and survival). Well, I was frustrated throughout the game. It really marred the early game experience which was really cool with some amazing early dives. But then comes the resource gathering. The never ending resource gathering. And the inventory management. I swear I spent "
+    },
+    {
+      "recommendation_id": "220849198",
+      "voted_up": false,
+      "playtime_hours": 47.3,
+      "votes_up": 2,
+      "timestamp": "2026-03-16",
+      "language": "english",
+      "text": "Keep trying to play this game and the game KEEPS breaking. The story broke at a certain point and I didn't realize it until i entered the [spoiler] Containment Facility with the Sea Emperor, and it was T-Posing.[/spoiler] (Terminals and key items were just missing.) Basically made it to where i had to either Re-Start or use console commands. Fish would also just phase through walls and terrain. I've attempted to play this a couple times now and it just keeps breaking. Not sure what to do other than accept that i'm out $30."
+    },
+    {
+      "recommendation_id": "221459652",
+      "voted_up": false,
+      "playtime_hours": 12.0,
+      "votes_up": 5,
+      "timestamp": "2026-03-23",
+      "language": "english",
+      "text": "On the one hand, the game is clearly well made. The graphics, animations, and models are great. The layout of the world clearly had thought put into it. On the other hand, it's a game where there is no major driving force or challenge presented to the player. If you like to build underwater bases you'll like this game. If you're looking for engaging combat that follows quests, loot, and plot you'll be like me: immensely bored. I kept waiting for the next cool thing to happen, but it's predicated on me to read quest logs and scour half the ocean to find some technology I swam past, so it would be hours of tedious hunting between anything interesting happening."
+    },
+    {
+      "recommendation_id": "213536932",
+      "voted_up": false,
+      "playtime_hours": 180.3,
+      "votes_up": 4,
+      "timestamp": "2025-12-18",
+      "language": "english",
+      "text": "the game ive installed about 5 different times, on 3 different pcs, over the course of about 7 years, and everytime it breaks on me, it is bull, and i hate it, i lost a near 100 hour save file the first time, lost about a 60 hour save file the second time, the third time the temple inside was nothing but invisible no matter what i did, and everytime since then, the draw distance gets fricked up on me, so there goes 2 hours, even modding it the draw distance sucks, and i dont mean the regular draw distance, the first time the draw distance got screwed, it had nothing and i mean nothing past about 20 feet load in, and now the longer i play the game just doesnt want to load everything correctly"
+    },
+    {
+      "recommendation_id": "236983818",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 2,
+      "timestamp": "2026-10-05",
+      "language": "english",
+      "text": "[[Issues with VR]] I bought this game to play it with VR as it explicitely says \"compatible with VR\"... But sorry, playing with the headset on with mouse and keyboard does not mean it is compatible at all. I can't use the VR controllers, so what's the point exactly? I have tried following several tutorials on how to do this with mods, and no one worked (I have been trying for almost 4 hours to make it work). Fairly disappointed with this right now, I guess I'll play it without VR."
+    },
+    {
+      "recommendation_id": "240393803",
+      "voted_up": false,
+      "playtime_hours": 3.7,
+      "votes_up": 2,
+      "timestamp": "2026-11-17",
+      "language": "english",
+      "text": "The game has no direction unless you analyze 100 different voicelines mid game and has unneccesarry amounts of travelling at times you are playing back and forth sim 1/10 playthrough experience it is at least pretty"
+    },
+    {
+      "recommendation_id": "236605197",
+      "voted_up": false,
+      "playtime_hours": 53.5,
+      "votes_up": 0,
+      "timestamp": "2026-10-01",
+      "language": "english",
+      "text": "An original underwater game, but, but, but… Addictive ? : Having to constantly make sure you have enough food, water, and oxygen really takes away from the fun of the game and doesn’t make it any harder—it just makes it nerve-wracking. Yeah, I know you can play with that feature turned off, but that’s like splashing around in your bathtub. Immersive ? : Well, it's a kind of survival game, but the progression feels disjointed, and you spend just as much time coming back up to the surface to breathe as you do figuring out what to do next. A survival game with no weapons to defend yourself—it's fun at first. What a weird idea, though! If you love farming just for the sake of farming, then this "
+    },
+    {
+      "recommendation_id": "234726588",
+      "voted_up": false,
+      "playtime_hours": 80.8,
+      "votes_up": 0,
+      "timestamp": "2026-09-07",
+      "language": "english",
+      "text": "So bad. Not more than a swimming simulator. 8 years game, full of bugs."
+    },
+    {
+      "recommendation_id": "234403179",
+      "voted_up": false,
+      "playtime_hours": 22.5,
+      "votes_up": 1,
+      "timestamp": "2026-09-03",
+      "language": "english",
+      "text": "Came back from school turned on my pc started subnautica and what i see a corupted save file entered it and saw all of my stuff was wiped seamoth prawnsuit and my base with a lot of materials tried to backup older save file with steamcloud not work tried to find shadow copies if windows created no copies My suggestion DO NOT BUY THE GAME IF YOU ARE NOT WILLING TO LOSE A SAVE FILE THAT U GRINDED DURING UR NIGHTS i mean yeah game is fun and stuff but why tf did it put my savefile creation date at 1/1/2015 and deleate all my proggres in game"
+    },
+    {
+      "recommendation_id": "230248192",
+      "voted_up": false,
+      "playtime_hours": 101.8,
+      "votes_up": 0,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "As an enjoyer of the survival, base-building genre, the game itself is a blast, but the inability to run the game without crashing every 20 minutes is absolutely horrendous. Most of my time was spent AFK in the main menu, and the rest of the time was spent catching up to where I last crashed at. It's my first time and I wanted to play on hardcore, but without the ability to consistently save it's an absolute nightmare. I will not be playing more of Subnautica and I will not be playing or buying Subnautica 2. Googling \"Why does subnautica\" with the first two autofill results showing \"keep crashing\" and \"2 keep crashing\" is my sign."
+    },
+    {
+      "recommendation_id": "243495696",
+      "voted_up": false,
+      "playtime_hours": 23.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "I love building And at some point, after building a lot, you just have to swim out several hundreds of meters just for the Scanner Room to load the resources that you need. Very shitty mechanic that ruined the game for me personally, very disappointed Uninstalling and hiding this garbage"
+    },
+    {
+      "recommendation_id": "243324776",
+      "voted_up": false,
+      "playtime_hours": 31.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "IN Videos it seems very cool and fun and when you play it, it is! but the only problem is that after time and you test out things it starts getting BAD its not even that scary or rewards players that play for a long time the only real reason you would download it is to have some quick 5 hour fun and than probably get a new game and regret your decision"
+    },
+    {
+      "recommendation_id": "243103083",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 1,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "I have thalassophobia, and I love \"deep water horror\" as a theme, but honestly this game didn't do it for me... The game just feels a little convoluted in the wrong ways and not awe-inspiring enough... The soundtrack is pretty solid though. If u could get this game for super, super cheap. It could be good. But otherwise, it's not just enough here in 2026 imhumbleo."
+    },
+    {
+      "recommendation_id": "243614761",
+      "voted_up": false,
+      "playtime_hours": 16.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "Cyclops become stuck in terrain at an angle which prevented accessing all of my stuff. Ended my progression."
+    },
+    {
+      "recommendation_id": "242891354",
+      "voted_up": false,
+      "playtime_hours": 55.8,
+      "votes_up": 0,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "These future hippies are dumb. Should have had guns. 6.5/10 Won't recommend because the developers are a bunch of geeks."
+    },
+    {
+      "recommendation_id": "242062832",
+      "voted_up": false,
+      "playtime_hours": 173.1,
+      "votes_up": 1,
+      "timestamp": "2026-11-26",
+      "language": "english",
+      "text": "THESE DEVS FIRED THE OG SOUND DESINGER SIMON CHYLINSKI BECAUSE OF WRONGTHINK! WE SURE CANT BE HAVING ANYONE AROUND WITH DIFFRENT OPINIONS THAN OURS, THAT WOULD RUIN OUR LITTLE PERSONAL ECOCHAMBER. ALSO NO WEAPONS, BECAUSE MUH POLITICS!!!!"
+    },
+    {
+      "recommendation_id": "243151286",
+      "voted_up": false,
+      "playtime_hours": 24.6,
+      "votes_up": 0,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "SON LAS PUTAS MAS GRANDES DEL MUNDO OJALA SE MUERAN TODOS HIJOS DE REMIL PUTAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "recommendation_id": "240504263",
+      "voted_up": false,
+      "playtime_hours": 15.8,
+      "votes_up": 2,
+      "timestamp": "2026-11-18",
+      "language": "english",
+      "text": "Very repetitive and boring after a while."
+    },
+    {
+      "recommendation_id": "243704927",
+      "voted_up": false,
+      "playtime_hours": 4.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-13",
+      "language": "english",
+      "text": "Very cool idea with another boring night/day system"
+    },
+    {
+      "recommendation_id": "242838608",
+      "voted_up": false,
+      "playtime_hours": 2.8,
+      "votes_up": 1,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "a bit overrated"
+    },
+    {
+      "recommendation_id": "242823472",
+      "voted_up": false,
+      "playtime_hours": 22.0,
+      "votes_up": 1,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "I just"
+    },
+    {
+      "recommendation_id": "228946780",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 4,
+      "timestamp": "2026-06-27",
+      "language": "english",
+      "text": "Let me be clear: I RECOMMEND PLAYING THIS GAME!!!! Maybe you won't have this issue I've had. However, I'm leaving a negative review because for some reason, after the first hour or so of gameplay, it suddenly hard crashed my entire PC. And, after that initial crash, the game now constantly hangs every 5 minutes. Unfortunately, this renders the game completely unplayable to me :( I do not know what is causing this and I do not know if it's on the game's end or on AMD's, since I've tried every fix I could find and it still produces that hang. And no, my PC ran it perfectly fine before the hard crash. This game isn't that hard to run. Completely devastated..."
+    },
+    {
+      "recommendation_id": "225970714",
+      "voted_up": false,
+      "playtime_hours": 2.8,
+      "votes_up": 5,
+      "timestamp": "2026-05-20",
+      "language": "english",
+      "text": "I love the genre, but this one is missing the mark for me.. just seemed like too much punish, and that was even with hunger/thirst turned off.. I can only imagine the tedium of including that also. The game leans heavily into the survival/exploration side... in the sense your meant to go around and click/interact/scan every thing you see in the hope that it unlocks something that will allow you to progress further.. no instruction just go dive, click stuff, hope, dont die, repeat. The problem is you are doing this while managing an inventory where 'nothing' stacks.. so you swim back and forth and back and forth.. even your ship inventory is full too... all the time constantly battling your o"
+    },
+    {
+      "recommendation_id": "225923922",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 8,
+      "timestamp": "2026-05-19",
+      "language": "english",
+      "text": "My fingers are not on the pulse of the gaming community. This is a chore simulator, I would go back to retail if I wanted to deliver boxes of stuff back and forth between walls. Someone explain the appeal of walking back and forth between directed goals?"
+    },
+    {
+      "recommendation_id": "223341930",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 9,
+      "timestamp": "2026-04-16",
+      "language": "english",
+      "text": "I had great expectations but the game didn't click for me... After an hour I feel I achieved nothing, I feel lost and I don't know where to go or what to do. I randomly swim around, hoping to find something useful, but there is either nothing, or I have no space in the inventory, or I cannot craft anything useful from the things I have... I feel bored and annoyed and I don't feel like playing again. Shame, I know many people like this game and I'm sure it gets better later, but I kinda lost all the interest at this point..."
+    },
+    {
+      "recommendation_id": "238739428",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 1,
+      "timestamp": "2026-10-28",
+      "language": "english",
+      "text": "Usually I'm a sucker for open world survival craft games, but this one just didn't hit the spot. Somehow this felt more bland than No Mans Sky at launch, and I actually didn't even mind NMS at launch as much as others did! I don't know, maybe I didn't give it a fighting chance, having played less than 2 hours, but I just couldn't get into it fast enough to want to keep the game."
+    },
+    {
+      "recommendation_id": "225861345",
+      "voted_up": false,
+      "playtime_hours": 0.1,
+      "votes_up": 4,
+      "timestamp": "2026-05-18",
+      "language": "english",
+      "text": "POV: You want to play Subnautica in VR but need to download Mods in order to Play it... Why make it VR compatible if it doesnt work without downloading 20 different things just to Play it normally ? Controllers dont work without mods so if u think you can just download and Play in VR from the start I wouldnt recommend"
+    },
+    {
+      "recommendation_id": "225973457",
+      "voted_up": false,
+      "playtime_hours": 2.3,
+      "votes_up": 3,
+      "timestamp": "2026-05-20",
+      "language": "english",
+      "text": "Your EULA makes me sick. Never again. I will never buy anymore of your games and will not be finishing this one. Thank god I got it on sale for a few bucks."
+    },
+    {
+      "recommendation_id": "227516586",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 0,
+      "timestamp": "2026-06-08",
+      "language": "english",
+      "text": "well the game does have vr suport but not fully supported beginner devs i would say tbh u guys made a second game without even finishing the first one u guys are rookie devs and need to get better at programming lmfao it is really fucking sad what a joke for devs lmfao 10/10 not reccomended"
+    },
+    {
+      "recommendation_id": "227320844",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 0,
+      "timestamp": "2026-06-06",
+      "language": "english",
+      "text": "Subnautica was not for me and after about an hour of play I could clearly tell. The visuals were stunning but the gameplay felt dull and lackluster. If you love survival games you may like it but there's a chance you feel as unimpressed as me."
+    },
+    {
+      "recommendation_id": "227224552",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 0,
+      "timestamp": "2026-06-05",
+      "language": "english",
+      "text": "cannot play on macos, this game told me press blank key all the time, cannot play"
+    },
+    {
+      "recommendation_id": "227128050",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 0,
+      "timestamp": "2026-06-04",
+      "language": "english",
+      "text": "Picked up this game because I heard it worked well in vr, but I have not been able to get it to work well at all."
+    },
+    {
+      "recommendation_id": "226253445",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 0,
+      "timestamp": "2026-05-23",
+      "language": "english",
+      "text": "This game WILL give your OLED tv/monitor burn-in, since there are NO options to give the HUD a transparency filter or off. \"Goggles mode\" takes the hud away, but now adds a different vector for burn-in with the goggles when in the water. Makes couch playing impossible, unless you like watching movies with this game's assets onscreen or have a bunch of tv/monitors to swap out."
+    },
+    {
+      "recommendation_id": "229342825",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 2,
+      "timestamp": "2026-07-01",
+      "language": "english",
+      "text": "This game is so boring, all you do is explore search, build tools and nothing else"
+    },
+    {
+      "recommendation_id": "225887643",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 3,
+      "timestamp": "2026-05-19",
+      "language": "english",
+      "text": "Any game that has me looking for a basic resource for over an hour to no avail. at the start of the game is a big L."
+    },
+    {
+      "recommendation_id": "222621214",
+      "voted_up": false,
+      "playtime_hours": 2.6,
+      "votes_up": 1,
+      "timestamp": "2026-04-05",
+      "language": "english",
+      "text": "The FitnessGram™ Pacer Test is a multistage aerobic capacity test that progressively gets more difficult as it continues. The 20 meter pacer test will begin in 30 seconds. Line up at the start. The running speed starts slowly, but gets faster each minute after you hear this signal. [beep] A single lap should be completed each time you hear this sound. [ding] Remember to run in a straight line, and run as long as possible. The second time you fail to complete a lap before the sound, your test is over. The test will begin on the word start. On your mark, get ready, start."
+    },
+    {
+      "recommendation_id": "239210907",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 1,
+      "timestamp": "2026-11-02",
+      "language": "english",
+      "text": "So boring zero tutorials, you need to watch hours of YouTube videos to get a basic grasp of the game."
+    },
+    {
+      "recommendation_id": "235014629",
+      "voted_up": false,
+      "playtime_hours": 2.4,
+      "votes_up": 0,
+      "timestamp": "2026-09-11",
+      "language": "english",
+      "text": "Like another reviewer said, this game should be called anxiety simulator. Im surprised at all the positive reviews. You can eat and drink till ur full and a few minutes later ur starving and dehydrating again; you get attacked constantly. Some reviewers called this a chill minecraft type game. It isn't."
+    },
+    {
+      "recommendation_id": "222463474",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 1,
+      "timestamp": "2026-04-04",
+      "language": "english",
+      "text": "Amazing--there is no manual to teach us the basic mechanics of playing the game or even how to interpret the different UI elements of the interface. In just trying random actions, nothing is explained or obvious. Given the rating of this game, I expected better from the developers. I regret buying this one."
+    },
+    {
+      "recommendation_id": "213984047",
+      "voted_up": false,
+      "playtime_hours": 0.1,
+      "votes_up": 0,
+      "timestamp": "2025-12-23",
+      "language": "english",
+      "text": "Can't progress further than the very first scenario as it tells me to press a button to open the data log but the icon or text for said button is missing. I pressed a bunch of keys but nothing. How this got past initial testing I have no idea. I am on a Mac so it may not be an issue for PC but it didn't give me much confidence in the developer."
+    },
+    {
+      "recommendation_id": "221687399",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 0,
+      "timestamp": "2026-03-25",
+      "language": "english",
+      "text": "Game claims to be VR supported but is in fact not, the whole reason why I bought this game"
+    },
+    {
+      "recommendation_id": "226262097",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 0,
+      "timestamp": "2026-05-23",
+      "language": "english",
+      "text": "this game is so bad i could only get in like an hour of gamplay before it black out my screen No Signal Detected. Them it changed my whole desktop its redicuolus had to rest my computer twice"
+    },
+    {
+      "recommendation_id": "237754582",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 0,
+      "timestamp": "2026-10-15",
+      "language": "english",
+      "text": "It's a grinding and crafting shit underwater simulator. You just explore to find random fish that look ugly and are probably inbred."
+    },
+    {
+      "recommendation_id": "218122500",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 2,
+      "timestamp": "2026-02-12",
+      "language": "english",
+      "text": "This \"game\" is garbage. You start and have no idea what to do. Yeah, repair the radio. Seems simple enough right? Nope, the stuff you need to make a \"repair tool\" is impossible to find and the game offers no help at all. I'm not going to waste my time on this. I really hope they grant me a refund even though I bough this 3 years ago, because I'm never going to play it."
+    },
+    {
+      "recommendation_id": "223423271",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 2,
+      "timestamp": "2026-04-17",
+      "language": "english",
+      "text": "The game lists VR support and full controller support, but controls simply don't work in VR. Wasted hours debugging this and checking steam forums to no avail."
+    },
+    {
+      "recommendation_id": "226515964",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 0,
+      "timestamp": "2026-05-27",
+      "language": "english",
+      "text": "Tbh, I know this game got amazing reviews and a lot of them too, but I just don't get this game at all. People say that it has a great story. What story??? You're plopped into a world that is just the ocean. You swim at a snail's pace and run out of oxygen in under a minute trying to gather resources so that you can even just live. Pointless game. I couldn't give it any more than 1 hour of my time."
+    },
+    {
+      "recommendation_id": "222205465",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 0,
+      "timestamp": "2026-03-31",
+      "language": "english",
+      "text": "I would only suggest buying this game if you actually know how to beat the campaign if you are not that great at campaigns I wouldn't suggest this game"
+    },
+    {
+      "recommendation_id": "229533476",
+      "voted_up": false,
+      "playtime_hours": 16.7,
+      "votes_up": 0,
+      "timestamp": "2026-07-03",
+      "language": "english",
+      "text": "thought i would like it more than i did, the first 10 hours were fun progressing the story getting new upgrades but after it it got really slow and boring at times"
+    },
+    {
+      "recommendation_id": "229266794",
+      "voted_up": false,
+      "playtime_hours": 8.1,
+      "votes_up": 1,
+      "timestamp": "2026-06-30",
+      "language": "english",
+      "text": "no auto save feature, here's an explanation, got into my seamoth from the hanger thing, dropped down, hit a cluster of the purple mushrooms, they exploded or something, and it froze my game completely. making me have to restart it, loosing 4 of the 8 hours of playtime i have on this game"
+    },
+    {
+      "recommendation_id": "229153988",
+      "voted_up": false,
+      "playtime_hours": 10.0,
+      "votes_up": 0,
+      "timestamp": "2026-06-29",
+      "language": "english",
+      "text": "Sehr nervig, dass man alle Blaupausen suchen muss. Ich kann mir nicht vorstellen, dass irgendjemand das ohne die Hilfe von außenstehenden Foren oder Wiki-Einträgen spielt. Die Zeit, die man zum Finden aller Rezepte braucht, ist im Vergleich zum \"tatsächlichen\" Spiel total lächerlich. Macht lieber ein anständiges Spiel und spart euch das Padding ..."
+    },
+    {
+      "recommendation_id": "227689763",
+      "voted_up": false,
+      "playtime_hours": 14.6,
+      "votes_up": 0,
+      "timestamp": "2026-06-11",
+      "language": "english",
+      "text": "I wanted to like this more than I did. I really enjoyed both versions of Ark and Satisfactory but this game is far to scripted for me. In addition, I didn't care for the way the controls were set up or how the tech tree was laid out. Just wasn't my thing. I'm about 15 hours in and that's a pretty good sample and I just feel like I'm wasting time, unlike the other survival games."
+    },
+    {
+      "recommendation_id": "225590149",
+      "voted_up": false,
+      "playtime_hours": 6.4,
+      "votes_up": 0,
+      "timestamp": "2026-05-15",
+      "language": "english",
+      "text": "wow. im speechless. this game is... well, was good, but something changed, and because of it i dislike the game what happened? when you start the game you have the expectations, you have the atmosphere, you have the WATER... it all brokes after second time you join. you quickly realise all you seen was your imagination, and the game itself - boring as hell. dont buy this game if you dont want to mess with mods launcher just to get molecular amount of fun"
+    },
+    {
+      "recommendation_id": "238642290",
+      "voted_up": false,
+      "playtime_hours": 11.0,
+      "votes_up": 6,
+      "timestamp": "2026-10-26",
+      "language": "english",
+      "text": "\"Let's ask them to buy subnautica 2 everytime they open the game, and make the cursor default on \"buy now\" instead of close!\" Ok well gfys, I wanted to play subnautica 2, but not until I beat 1, now ill let you keep the 7 dollars i paid for 1, and never buy 2. Good work."
+    },
+    {
+      "recommendation_id": "234798840",
+      "voted_up": false,
+      "playtime_hours": 9.9,
+      "votes_up": 2,
+      "timestamp": "2026-09-08",
+      "language": "english",
+      "text": "there is so much grinding in this game. the game fails to tell you what you have to do, you kinda just have to figure out stuff on your own and hope you arent waisting time building stuff you dont need yet. finding the recepie pieces is so painful and it just takes forever. dont even think of going somewhere or anywhere at all without any equiment . but before you can get the equiment you need to find the recepie pieces. which again requieres diffrent equiment. then you need to use the recepies to make more things to unlock more recepies and its an endless cycle. and worst of all you dont even know you need those upgrades for the upgrades for the upgrades until you look it up online. would o"
+    },
+    {
+      "recommendation_id": "226367248",
+      "voted_up": false,
+      "playtime_hours": 5.5,
+      "votes_up": 1,
+      "timestamp": "2026-05-25",
+      "language": "english",
+      "text": "This is a lovely game but with my memory issues and having to go up to breathe I can never find where I was before I had to reach the air, It's too frustrating for my old ADHD brain. I love to watch others play the game but after a few hours of playing I found it just way too hard. With it simplified I'm overwhelmed with everything being unlocked."
+    },
+    {
+      "recommendation_id": "226280236",
+      "voted_up": false,
+      "playtime_hours": 15.4,
+      "votes_up": 1,
+      "timestamp": "2026-05-24",
+      "language": "english",
+      "text": "I really love playing Subnautica but the game is just so buggy sometimes. I can't do half the things I want to do for no good reason. I can't build a prawn suit even though i have all the resources and stuff unlocked. Game crashes when I am at 100 FPS. I randomly teleport into the void from my lifepod. I just wish it was fixed up abit."
+    },
+    {
+      "recommendation_id": "218342244",
+      "voted_up": false,
+      "playtime_hours": 18.0,
+      "votes_up": 8,
+      "timestamp": "2026-02-15",
+      "language": "english",
+      "text": "Played for 7 hours today, power flickered, lost everything since theres no autosave. Fuck this game"
+    },
+    {
+      "recommendation_id": "226823237",
+      "voted_up": false,
+      "playtime_hours": 11.1,
+      "votes_up": 0,
+      "timestamp": "2026-05-31",
+      "language": "english",
+      "text": "i like the game and all but feels way to easy first time meeting the colecter livathan shit my pants every other time it was so easy could out swim it so easy just make it harder aka more leviathans please ovr pretty mid trust me i no lie"
+    },
+    {
+      "recommendation_id": "220960444",
+      "voted_up": false,
+      "playtime_hours": 14.3,
+      "votes_up": 3,
+      "timestamp": "2026-03-18",
+      "language": "english",
+      "text": "The first half of the game was interesting, but it just becomes an endless grind to collect the same resources over and over again with fewer and fewer things to do."
+    },
+    {
+      "recommendation_id": "230778928",
+      "voted_up": false,
+      "playtime_hours": 4.4,
+      "votes_up": 3,
+      "timestamp": "2026-07-18",
+      "language": "english",
+      "text": "Honestly not a great game. A bigger inventory would probably be the best change to make this game a little more playable. It just was painful to play, and the health and water upkeep is also a pain (AGAIN due to inventory space). You literally cant stock up on anything. You can build storage in a base, but going back and forth to the base is way too cumbersome."
+    },
+    {
+      "recommendation_id": "225936381",
+      "voted_up": false,
+      "playtime_hours": 3.3,
+      "votes_up": 3,
+      "timestamp": "2026-05-19",
+      "language": "english",
+      "text": "Nach 3 Stunden kann ich die Erfahrung in dem Spiel so zusammenfassen: irgendwo hin schwimmen, zeug sammeln, zurück zur rettungskapsel, zeug einlagern, wieder irgendwo hin schwimmen. so richtig vorran komme ich irgendwie nicht und ein richtige leitung habe ich auch nicht erfahren. finde es echt bisschen langweilig dafür, dass andere so begeistert davon sind"
+    },
+    {
+      "recommendation_id": "240104686",
+      "voted_up": false,
+      "playtime_hours": 5.3,
+      "votes_up": 3,
+      "timestamp": "2026-11-13",
+      "language": "english",
+      "text": "Unfortunately, the story is simply not interesting enough to keep me engaged, and the early game is so slow that it really becomes tedious to even play, let alone try to actually progress. A game can be slow and still be good if executed properly and if the mechanics are good enough to stand on their own or if the slow nature of the progression complements the story. Here, though, neither is true. Before I continue, I want to note that the visuals have a distinct style, the sound design is superb, and the atmosphere is done really well, but these are bogged down by everything else I'm going to touch on below. After waking up in your lifepod, you're basically given no directions on where to g"
+    },
+    {
+      "recommendation_id": "225627717",
+      "voted_up": false,
+      "playtime_hours": 8.7,
+      "votes_up": 5,
+      "timestamp": "2026-05-16",
+      "language": "english",
+      "text": "Game has icons that pop up periodically that look like a floppy disc, a classic autosave icon. The game has no fucking autosave, and I just crashed and lost 6 hours of progress, so I quit."
+    },
+    {
+      "recommendation_id": "237730288",
+      "voted_up": false,
+      "playtime_hours": 5.5,
+      "votes_up": 1,
+      "timestamp": "2026-10-14",
+      "language": "english",
+      "text": "TLDR: Needs Autosave. This game expects people to clip though walls occasionally, so they added an unstuck feature. But somehow the developers also didn't expect the game to need autosave, in case the game crashes. Which does and will happen even now. It was a frustrating experience in the one time it happened to me, and I expected better."
+    },
+    {
+      "recommendation_id": "234738834",
+      "voted_up": false,
+      "playtime_hours": 3.8,
+      "votes_up": 1,
+      "timestamp": "2026-09-07",
+      "language": "english",
+      "text": "Biased I guess because I don't generally like crafting games. Thought the exploration would counterbalance that because I love cave/diving stuff. It was just too slow to get stuff built, and felt like I was fighting against storage space early game (I made 3 chests as well which filled up quick) I just don't find managing resources in limited storage spaces all that fun. Diving initially was really cool, but once I saw the surrounding spots I got kind of bored... I'm sure I missed spooky and interesting places and caves later in the game, but the amount of work to do to get there doesn't really feel worth it."
+    },
+    {
+      "recommendation_id": "232665630",
+      "voted_up": false,
+      "playtime_hours": 5.3,
+      "votes_up": 2,
+      "timestamp": "2026-08-12",
+      "language": "english",
+      "text": "It is a nice game, it makes me want to play, however, when you are out to explore, it is kind of boring getting back to your base. it is too frustrating to swim endlessly and just have to go back."
+    },
+    {
+      "recommendation_id": "226382568",
+      "voted_up": false,
+      "playtime_hours": 8.6,
+      "votes_up": 0,
+      "timestamp": "2026-05-25",
+      "language": "english",
+      "text": "The game, as everyone knows, is a great game. That being said, ive got 8 hrs in the game and had to uninstall because there are no resources spawning in the world. it took 8 hrs to get enough to build my base platform. though being killed so many times i lost count. ive uninstalled and im gonna try again. but 8 hrs wasted. just make sure if it seems like the game is overly brutal that you dont just push through because you are destined for failure."
+    },
+    {
+      "recommendation_id": "224042119",
+      "voted_up": false,
+      "playtime_hours": 10.1,
+      "votes_up": 8,
+      "timestamp": "2026-04-25",
+      "language": "english",
+      "text": "The game was originally very realistic. Later, the developers strayed from realism and made the new game even worse. As a result, it’s no longer a realistic survival game, but a mockery of people’s intelligence. There are no creatures—and there never will be—that can bite through steel. And there are no creatures—and there never will be—that cannot be killed."
+    },
+    {
+      "recommendation_id": "239887222",
+      "voted_up": false,
+      "playtime_hours": 5.8,
+      "votes_up": 1,
+      "timestamp": "2026-11-10",
+      "language": "english",
+      "text": "Went into this hoping for some fun, and it was for the first few hours. After the novelty wears off it just turns into a blueprint and resource hunt. The graphics and sound are stellar though."
+    },
+    {
+      "recommendation_id": "226450743",
+      "voted_up": false,
+      "playtime_hours": 9.2,
+      "votes_up": 0,
+      "timestamp": "2026-05-26",
+      "language": "english",
+      "text": "not really fun that you have to search the whole map to get parts for essential stuff to progress the story"
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Subnautica Security Hotfix",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772521971",
+      "snippet": "We have released a hotfix that addresses a security-related concern raised to us by Unity. You can read more about the specific issue here: https://unity.com/security/sept-2025-01/While the update patches out the flaw, Unity has said that, to their knowledge, no one has exploited the issue to date, and no players have been at risk. To help ensure t"
+    },
+    {
+      "source": "steam_news",
+      "title": "Subnautica 2025 Patch",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1807332909744225",
+      "snippet": "We’re excited today to release a new patch for Subnautica! Thanks to some of the incredible development done on the mobile version of Subnautica, we were able to port that work across to other versions of the game. This update will roll out worldwide and might take some time to appear across the globe. Change LogPC & Console Added a pop-up newsfeed"
+    },
+    {
+      "source": "steam_news",
+      "title": "As the legal debate between Subnautica 2's publisher and former studio execs rages, the original game and its spinoff quietly receive small patches and big discounts",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1808061939403080",
+      "snippet": "Subnautica 2 has become one of the year's most talked-about games, albeit for reasons I don't think anybody wanted. A big legal brouhaha has developed in the wake of publisher Krafton abruptly dismissing the entire leadership team of Subnautica 2's developer Unknown Worlds Entertainment... Read more."
+    }
+  ]
+}

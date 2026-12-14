@@ -1,0 +1,1258 @@
+{
+  "appid": 1091500,
+  "name": "Cyberpunk 2077",
+  "achievements_bundle": {
+    "appid": 1091500,
+    "name": "Cyberpunk 2077",
+    "genres": [
+      "RPG"
+    ],
+    "release_date": "9 Dec, 2020",
+    "short_description": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+    "schema_source": "community_fallback",
+    "total_achievements": 57,
+    "achievements": [
+      {
+        "api_name": "TheFool",
+        "display_name": "The Fool",
+        "description": "Become a mercenary.",
+        "percent": 88.5,
+        "hidden": true
+      },
+      {
+        "api_name": "TheLovers",
+        "display_name": "The Lovers",
+        "description": "Steal the Relic.",
+        "percent": 67.1,
+        "hidden": true
+      },
+      {
+        "api_name": "Denied",
+        "display_name": "Right Back At Ya",
+        "description": "Kill or incapacitate an enemy who threw a grenade at you.",
+        "percent": 65.8,
+        "hidden": false
+      },
+      {
+        "api_name": "TheWheelOfFortune",
+        "display_name": "The Wheel of Fortune",
+        "description": "Interrogate Anders Hellman.",
+        "percent": 53.5,
+        "hidden": true
+      },
+      {
+        "api_name": "Roleplayer",
+        "display_name": "Stanislavski's Method",
+        "description": "Use a dialogue option related to V's life path 10 times.",
+        "percent": 50.7,
+        "hidden": false
+      },
+      {
+        "api_name": "TheHermit",
+        "display_name": "The Hermit",
+        "description": "Find Alt Cunningham.",
+        "percent": 50.1,
+        "hidden": true
+      },
+      {
+        "api_name": "TrueSoldier",
+        "display_name": "True Soldier",
+        "description": "Kill or incapacitate 300 enemies using ranged weapons.",
+        "percent": 46.8,
+        "hidden": false
+      },
+      {
+        "api_name": "TheHightPriestess",
+        "display_name": "The High Priestess",
+        "description": "Talk with Hanako Arasaka.",
+        "percent": 44.9,
+        "hidden": true
+      },
+      {
+        "api_name": "Cyberjunkie",
+        "display_name": "Full Body Conversion",
+        "description": "Install at least one implant in each system and body part.",
+        "percent": 43.1,
+        "hidden": false
+      },
+      {
+        "api_name": "MasterRunner",
+        "display_name": "Christmas Tree Attack",
+        "description": "Complete a Breach Protocol with a minimum of 3 daemons uploaded.",
+        "percent": 42.9,
+        "hidden": false
+      },
+      {
+        "api_name": "YouKnowWhoIAm",
+        "display_name": "Legend of The Afterlife",
+        "description": "Reach max Street Cred.",
+        "percent": 41.6,
+        "hidden": false
+      },
+      {
+        "api_name": "QueenOfTheHighway",
+        "display_name": "Life of the Road",
+        "description": "Complete Panam Palmer's storyline.",
+        "percent": 39.6,
+        "hidden": true
+      },
+      {
+        "api_name": "GunKata",
+        "display_name": "Gun Fu",
+        "description": "Kill or incapacitate 3 enemies in quick succession with a revolver or pistol in close combat.",
+        "percent": 38.0,
+        "hidden": false
+      },
+      {
+        "api_name": "TheWorld",
+        "display_name": "The World",
+        "description": "Complete the main storyline.",
+        "percent": 34.6,
+        "hidden": false
+      },
+      {
+        "api_name": "BushidoAndChill",
+        "display_name": "Bushido and Chill",
+        "description": "Watch Bushido X with Rogue.",
+        "percent": 32.3,
+        "hidden": true
+      },
+      {
+        "api_name": "TrueWarrior",
+        "display_name": "True Warrior",
+        "description": "Kill or incapacitate 100 enemies using melee weapons.",
+        "percent": 31.6,
+        "hidden": false
+      },
+      {
+        "api_name": "HandyMan",
+        "display_name": "Master Crafter",
+        "description": "Craft 3 Legendary items.",
+        "percent": 31.4,
+        "hidden": false
+      },
+      {
+        "api_name": "UnderPressure",
+        "display_name": "Judy vs Night City",
+        "description": "Complete Judy Alvarez's storyline.",
+        "percent": 29.2,
+        "hidden": true
+      },
+      {
+        "api_name": "TwoHeadsOneBullet",
+        "display_name": "Two Heads, One Bullet",
+        "description": "Kill or incapacitate 2 enemies with the same sniper rifle shot.",
+        "percent": 26.9,
+        "hidden": false
+      },
+      {
+        "api_name": "MaxPain",
+        "display_name": "The Quick and the Dead",
+        "description": "Kill or incapacitate 50 enemies while time is slowed.",
+        "percent": 26.8,
+        "hidden": false
+      },
+      {
+        "api_name": "FollowingTheRiver",
+        "display_name": "To Protect and Serve",
+        "description": "Complete River Ward's storyline.",
+        "percent": 26.1,
+        "hidden": true
+      },
+      {
+        "api_name": "AllThePresidentsMen",
+        "display_name": "All the President's Men",
+        "description": "Save President Myers.",
+        "percent": 25.7,
+        "hidden": false
+      },
+      {
+        "api_name": "IHateSpider",
+        "display_name": "Arachnophobia",
+        "description": "Defeat the Chimera.",
+        "percent": 25.3,
+        "hidden": true
+      },
+      {
+        "api_name": "IAmMaxTac",
+        "display_name": "I Am The Law",
+        "description": "Complete all Cyberpsycho Sightings.",
+        "percent": 24.2,
+        "hidden": false
+      },
+      {
+        "api_name": "Fortuneteller",
+        "display_name": "The Wandering Fool",
+        "description": "Find all the tarot graffiti for the job Fool on the Hill.",
+        "percent": 20.7,
+        "hidden": false
+      },
+      {
+        "api_name": "Specialist",
+        "display_name": "Ten out of Ten",
+        "description": "Reach the max level in any skill.",
+        "percent": 19.6,
+        "hidden": false
+      },
+      {
+        "api_name": "NeverFadeAway",
+        "display_name": "Breathtaking",
+        "description": "Collect all items that once belonged to Johnny Silverhand.",
+        "percent": 16.7,
+        "hidden": false
+      },
+      {
+        "api_name": "TheSun",
+        "display_name": "The Sun",
+        "description": "Become a legend of the Afterlife.",
+        "percent": 16.6,
+        "hidden": true
+      },
+      {
+        "api_name": "VForVendetta",
+        "display_name": "V for Vendetta",
+        "description": "After reviving with Second Heart, kill or incapacitate the enemy who killed you within 5 seconds.",
+        "percent": 16.4,
+        "hidden": false
+      },
+      {
+        "api_name": "TheStar",
+        "display_name": "The Star",
+        "description": "Leave Night City with the Aldecaldos.",
+        "percent": 16.2,
+        "hidden": true
+      },
+      {
+        "api_name": "BornToBeWild",
+        "display_name": "To Bad Decisions!",
+        "description": "Complete Kerry Eurodyne's storyline.",
+        "percent": 15.6,
+        "hidden": true
+      },
+      {
+        "api_name": "Kingmaker",
+        "display_name": "Spin Doctor",
+        "description": "Complete “Run This Town”.",
+        "percent": 14.2,
+        "hidden": true
+      },
+      {
+        "api_name": "Temperance",
+        "display_name": "Temperance",
+        "description": "Let Johnny Silverhand keep your body.",
+        "percent": 12.4,
+        "hidden": true
+      },
+      {
+        "api_name": "MustBeTheRats",
+        "display_name": "Must Be Rats",
+        "description": "Perform the Distract Enemies quickhack 30 times without drawing attention to yourself.",
+        "percent": 11.7,
+        "hidden": false
+      },
+      {
+        "api_name": "EasyComeEasyGo",
+        "display_name": "Easy Come, Easy Go",
+        "description": "Steal the Arasaka medical truck or deliver 10 vehicles to El Capitan.",
+        "percent": 11.5,
+        "hidden": false
+      },
+      {
+        "api_name": "KingOfTheWands",
+        "display_name": "King of Wands",
+        "description": "Take Songbird to the stars.",
+        "percent": 11.1,
+        "hidden": true
+      },
+      {
+        "api_name": "DirtyWork",
+        "display_name": "Dirty Deeds",
+        "description": "Complete every Gig in Dogtown.",
+        "percent": 9.7,
+        "hidden": false
+      },
+      {
+        "api_name": "TradeUnion",
+        "display_name": "The Jungle",
+        "description": "Complete all gigs and NCPD Scanner Hustles in Santo Domingo.",
+        "percent": 9.6,
+        "hidden": false
+      },
+      {
+        "api_name": "LikeFatherLikeSon",
+        "display_name": "Mean Streets",
+        "description": "Complete all gigs and NCPD Scanner Hustles in Heywood.",
+        "percent": 9.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Gunslinger",
+        "display_name": "Gunslinger",
+        "description": "Shoot an enemy grenade in midair with a revolver.",
+        "percent": 9.0,
+        "hidden": false
+      },
+      {
+        "api_name": "Bladerunner",
+        "display_name": "City Lights",
+        "description": "Complete all gigs and NCPD Scanner Hustles in City Center.",
+        "percent": 8.8,
+        "hidden": false
+      },
+      {
+        "api_name": "GetMeThereScottie",
+        "display_name": "Frequent Flyer",
+        "description": "Find all fast travel dataterms.",
+        "percent": 8.7,
+        "hidden": false
+      },
+      {
+        "api_name": "YipMan",
+        "display_name": "It's Elementary",
+        "description": "Complete all gigs and NCPD Scanner Hustles in Watson.",
+        "percent": 8.6,
+        "hidden": false
+      },
+      {
+        "api_name": "ThisIsPacifica",
+        "display_name": "Greetings from Pacifica!",
+        "description": "Complete all gigs and NCPD Scanner Hustles in Pacifica.",
+        "percent": 7.9,
+        "hidden": false
+      },
+      {
+        "api_name": "LittleTokyo",
+        "display_name": "Little Tokyo",
+        "description": "Complete all gigs and NCPD Scanner Hustles in Westbrook.",
+        "percent": 7.8,
+        "hidden": false
+      },
+      {
+        "api_name": "Gearhead",
+        "display_name": "Autojock",
+        "description": "Buy all vehicles available for purchase.",
+        "percent": 7.7,
+        "hidden": false
+      },
+      {
+        "api_name": "DogtownLaw",
+        "display_name": "The APB is Not Enough",
+        "description": "Become Dogtown's most wanted criminal.",
+        "percent": 7.5,
+        "hidden": false
+      },
+      {
+        "api_name": "RelicMaster",
+        "display_name": "Relic Ruler",
+        "description": "Unlock all Perks in the Relic Perk tree.",
+        "percent": 7.2,
+        "hidden": false
+      },
+      {
+        "api_name": "NoMansLand",
+        "display_name": "The Wasteland",
+        "description": "Complete all gigs and NCPD Scanner Hustles in the Badlands.",
+        "percent": 7.2,
+        "hidden": false
+      },
+      {
+        "api_name": "TheDevil",
+        "display_name": "The Devil",
+        "description": "Help Takemura avenge the death of Saburo Arasaka.",
+        "percent": 7.2,
+        "hidden": true
+      },
+      {
+        "api_name": "ThatIsSoHardForTheKnees",
+        "display_name": "Rough Landing",
+        "description": "While Berserk cyberware is active, perform a Superhero Landing to kill or incapacitate 2 enemies.",
+        "percent": 6.6,
+        "hidden": false
+      },
+      {
+        "api_name": "HydraIsDead",
+        "display_name": "Judgement Day",
+        "description": "Eliminate three bosses from the \"Increased criminal activity\" category.",
+        "percent": 6.5,
+        "hidden": false
+      },
+      {
+        "api_name": "TheTower",
+        "display_name": "The Tower",
+        "description": "Complete \"Things Done Changed\".",
+        "percent": 6.4,
+        "hidden": true
+      },
+      {
+        "api_name": "KingOfTheSwords",
+        "display_name": "King of Swords",
+        "description": "Take Songbird home.",
+        "percent": 6.2,
+        "hidden": true
+      },
+      {
+        "api_name": "KingOfThePentacles",
+        "display_name": "King of Pentacles",
+        "description": "Refuse Songbird's request.",
+        "percent": 5.9,
+        "hidden": true
+      },
+      {
+        "api_name": "NotTheMobile",
+        "display_name": "Daemon In The Shell",
+        "description": "Kill or incapacitate 3 enemies with one \"Detonate Grenade\" quickhack.",
+        "percent": 5.9,
+        "hidden": false
+      },
+      {
+        "api_name": "KingOfTheCups",
+        "display_name": "King of Cups",
+        "description": "Fulfill Songbird's request.",
+        "percent": 5.0,
+        "hidden": true
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "239891444",
+      "voted_up": false,
+      "playtime_hours": 77.3,
+      "votes_up": 1107,
+      "timestamp": "2026-11-10",
+      "language": "english",
+      "text": "[h1]Cyberpunk 2077: A Gorgeous Dystopia with the Intelligence of an Unpeeled Potato[/h1] [b]57/57 Achievements | Very Hard Difficulty | Corpo V | Phantom Liberty Completed[/b] [h1]Spoilers for the main story and Phantom Liberty ahead.[/h1] Before the CDPR fanboys rush into the comments with the usual [i]\"you didn't understand the story\"[/i] or [i]\"Patch 2.0 fixed everything\"[/i], check my profile first. All 57 achievements are done, including Phantom Liberty. I squeezed everything out of this game, and honestly, even in Update 2.5 Cyberpunk 2077 still feels like a gorgeous plastic shell with broken combat balance, brain-dead AI, weird weapon details, and an illusion of freedom that dies the "
+    },
+    {
+      "recommendation_id": "238350913",
+      "voted_up": false,
+      "playtime_hours": 20.1,
+      "votes_up": 37,
+      "timestamp": "2026-10-23",
+      "language": "english",
+      "text": "Really enjoying finally getting into Cyberpunk 2077, however the bugs (presumably introduced in 2.5) that cause freezing or full GPU crashes are frequent enough that now I can no longer load up my save at all. Looking forward to a patch. For now, my game is literally unplayable :p"
+    },
+    {
+      "recommendation_id": "238321479",
+      "voted_up": false,
+      "playtime_hours": 327.1,
+      "votes_up": 72,
+      "timestamp": "2026-10-22",
+      "language": "english",
+      "text": "=Currently Unplayable= (will update this after they fix the game) (an addition to the review has been added below) I enjoy the game and even more so with mods. HOWEVER after the new update the game is completely bricked can't launch the game. Many others also complaining across multiple systems both Windows and Linux, updating drivers, changing proton version or removing mods or even a full purge and reinstall doesn't fix it. The game itself is what is broken. The 2.5 \"Update\" literally just removes the game from a playable state until some patches hopefully fix it. Until it's fixed can't recommend since its literally just wasted storage space currently. The game itself is good so grab it AF"
+    },
+    {
+      "recommendation_id": "239475775",
+      "voted_up": false,
+      "playtime_hours": 93.4,
+      "votes_up": 38,
+      "timestamp": "2026-11-06",
+      "language": "english",
+      "text": "[b]Cyberpunk 2077[/b] has an incredible amount of potential, but I struggle to understand how such an interesting universe can feel so average in its execution. I first tried it in 2020 and disliked almost everything, from the story to the gameplay. Returning several years later, I can recognise the improvements, but many fundamental problems remain. Night City is beautiful, its architecture and visual design are impressive, and the universe has enormous potential. Unfortunately, a beautiful city filled with NPCs does not automatically become a living world. One of my biggest problems is how superficial the world feels. Too many NPCs exist simply to fill the streets. Most stand around doing "
+    },
+    {
+      "recommendation_id": "238304569",
+      "voted_up": false,
+      "playtime_hours": 13.2,
+      "votes_up": 308,
+      "timestamp": "2026-10-22",
+      "language": "english",
+      "text": "New update is broken and I can't even lunch the game."
+    },
+    {
+      "recommendation_id": "239889899",
+      "voted_up": false,
+      "playtime_hours": 195.4,
+      "votes_up": 35,
+      "timestamp": "2026-11-10",
+      "language": "english",
+      "text": "The game is great, looks great, amazing gameplay and incredible story (all 10/10) and every time I play it I'm reminded of why I always quit this game. One of the best features of an open world game is player freedom and side quests. Like with all other open world games, you open your map, you click the side quest or other map objective and you get a little thingy telling you what way to go to get there. Great. In cyberpunk however, after you do this, you get in you car to drive to this side objective > Tracked quest changes back to a main story objective (I'll use the most famous cyberpunk quest in history as an example but this bug isn't limited to this one quest and will occur at every si"
+    },
+    {
+      "recommendation_id": "240347761",
+      "voted_up": false,
+      "playtime_hours": 9.0,
+      "votes_up": 53,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "I feel like I'm playing fallout 4. This game is like a metronome, moving between 'Woah this is a cool idea' and 'This is stupid'. Gunplay feels both responsive and inaccurate, the melee system is both deeper than you think but also just spam left click like it's Skyrim, the driving is too loose and feels awful. Speaking of melee: when an enemy begins their swing, if you don't dodge or block you will get hit. That sounds obvious, but what I mean is; no matter how far our of their range you are when the attack happens, you will get hit. If they wind up and you sprint out of their range, the damage counts because you didn't press the corresponding button. It makes melee reminiscent of how MMO's"
+    },
+    {
+      "recommendation_id": "238577449",
+      "voted_up": false,
+      "playtime_hours": 259.0,
+      "votes_up": 6,
+      "timestamp": "2026-10-25",
+      "language": "english",
+      "text": "Ever since the new update is out the game has become unplayable, neither with or without mods. Absolutely bricked, not even a crash report or system isn't responding. The second you press play on the launcher it Thanos snaps itself into the void and vanishes. Verified the game integrity, reinstalled completely, purged all my mods before and after. CD Project Red, has returned to its roots when it comes to Cyberpunk and have made it unplayable once again."
+    },
+    {
+      "recommendation_id": "238344960",
+      "voted_up": false,
+      "playtime_hours": 42.3,
+      "votes_up": 19,
+      "timestamp": "2026-10-23",
+      "language": "english",
+      "text": "Can't play the newest update. Graphics card isn't good enough, apparently? But it ran the order version perfectly. I didn't ask for this update. Tried rolling back to 2.31 but even that is glitchy af now. Sad because I was REALLY enjoying this game. If this isn't fixed, it will be a gigantic disgrace to the developers imo. And considering how awful the launch apparently was, they don't need the blemish on their reputation. And no, I'm not going in to debt to buy a new graphics card just because the developers messed up badly."
+    },
+    {
+      "recommendation_id": "221689790",
+      "voted_up": false,
+      "playtime_hours": 23.6,
+      "votes_up": 106,
+      "timestamp": "2026-03-25",
+      "language": "english",
+      "text": "This is a tough one to rate. Trying this 5 years after release, with hardware that allows me to experience it in path traced glory on a 4K OLED monitor, I did initially enjoy the novelty of looking at those neons at night and the way light bounces off of of high resolution skin textures. However, the game makes me feel awfully empty, and the world while big, is barren, with very little that can be done in it that isn't a subset of repetitive actions. Combined with the dystopian setting, and the game being pretty big, playing it feels.. lonely for the lack of a better term. I'm a sucker for large open world games and great graphics, so on paper this was supposed to be a win. But I find myself"
+    },
+    {
+      "recommendation_id": "238553898",
+      "voted_up": false,
+      "playtime_hours": 54.1,
+      "votes_up": 16,
+      "timestamp": "2026-10-25",
+      "language": "english",
+      "text": "Wanted to leave a positive review but CDPR never fails to snatch defeat from the jaws of victory. The 2.5 update broke the game. It just won't launch. They got a couple of days before I left a negative review. I'll refund it if it doesn't get fixed in a couple more. Has this been tested at all?"
+    },
+    {
+      "recommendation_id": "232212646",
+      "voted_up": false,
+      "playtime_hours": 89.4,
+      "votes_up": 27,
+      "timestamp": "2026-08-06",
+      "language": "english",
+      "text": "Game is good if you make it quick. Because the more you play, the more flaws and inconsistencies you'll notice. - Still filled with bugs, most of it are physics and visual related( random flares after exiting map view, falling through the map, bosses/enemies stuck in invisible terrain, animation loop, civilian cars randomly blow up when nothing is happening, etc...) while none are game-breaking, it's simply incompetence for a game to have this many bugs considering it been out for more than half a decade, people says it's a lot better now compared to at launch, but it was a hot mess of garbage back then, which is a very low bar to pass. If you are someone who likes to mod your games and stuf"
+    },
+    {
+      "recommendation_id": "238307680",
+      "voted_up": false,
+      "playtime_hours": 12.5,
+      "votes_up": 21,
+      "timestamp": "2026-10-22",
+      "language": "english",
+      "text": "Had no issues playing the game on console. On PC however they're just Nvidia cucks and can't comprehend apparently supporting other GPU manufacturers. They can add DLSS 4.5 and 6x Framegen but can't get an FSR4 toggle in game to work properly. This update has now locked me to FSR2.1 or XeSS 2.0, Entirely removing FSR3 support as well as losing FSR4, I'm not one to be annoyed normally but this is clear favourtism on their part and it's exhausting that studios will continue to implement and support Nvidia despite the fact they have effectively ruined the hobby by inflating prices on all consumer hardware. And apparently that's what CDPR wants to support, making hardware unobtainable and unusab"
+    },
+    {
+      "recommendation_id": "231568086",
+      "voted_up": false,
+      "playtime_hours": 110.6,
+      "votes_up": 13,
+      "timestamp": "2026-07-29",
+      "language": "english",
+      "text": "This game made me realize how much more sophisticated New Vegas is. To elaborate, if I do a quest, there are three outcomes in this game: A) I do it; B) I say no, and it locks me out with no alternative; or C) I say no, but eventually say yes. There's also the reputation system in this game: I do so many gigs and side jobs that my max rep still isn't utilized it's as if I don't do several gigs in a day. The lack of the world treating you like a freak of nature is another diss I can say. I kill 2,000 Maelstrom members; they still attack me on sight which, no shit, but they aren't hesitant, they aren't afraid, and the people around them don't care that I killed in numbers that could be conside"
+    },
+    {
+      "recommendation_id": "240374279",
+      "voted_up": false,
+      "playtime_hours": 92.0,
+      "votes_up": 9,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "After almost 6 years of beta testing since this game's \"release\" I was expecting Cyberbug 2077 to be at least decent, and I turned out to be wrong Within 92 hours of playing this, there hasn't been a single (yes, NOT ONE) game session in which I did not encounter a bug. Granted, the sessions weren't exactly short ones (4-5 hours on average), but I still find it unacceptable. Those bugs aren't gamebreaking (except one), but are annoying and noticeable. The bugs I have encountered include but are not limited to: -Not being able to loot the box/chest/whatever to get an item that is needed to finish an NCPD assault (game's most basic side-quests). Required game restart to fix, happened about 5 t"
+    },
+    {
+      "recommendation_id": "214102015",
+      "voted_up": false,
+      "playtime_hours": 12.3,
+      "votes_up": 72,
+      "timestamp": "2025-12-24",
+      "language": "english",
+      "text": "I really wanted to like Cyberpunk 2077, but I just can’t get into it. Despite its scale and presentation, the game feels shallow at nearly every level. Night City looks impressive at a glance, but it plays like an empty theme park rather than a place people actually live. There’s spectacle everywhere, yet very little sense of routine, history, or everyday life. It’s loud, dense, and busy — but rarely believable. Many of the systems the game presents as important feel undercooked or pointless. Hacking, for example, is framed as a core mechanic, yet it rarely feels meaningful or necessary. Dialogue options are plentiful, but they often amount to cosmetic flavor rather than real choice. I rarel"
+    },
+    {
+      "recommendation_id": "233892946",
+      "voted_up": false,
+      "playtime_hours": 31.1,
+      "votes_up": 5,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "[h3] STILL SEEMS BUGGY AND UNPOLISHED [/h3] I do not like this game it feels kind of boring to play going through the missions and some side missions are unpolished and buggy because one I had to clear out a building of enemies and I was playing on the max difficulty so I had to back up and hid to regain health and I retreated to the side of the building next to a bunch of dumpsters while still standing next to the building I had to clear out and then the mission said failed when I am literally standing beside it and didn't even go far at all I'm right next to it so yeah this game seems to have bad game design and unpolished levels. And the main missions the ones that I got up to are mostly "
+    },
+    {
+      "recommendation_id": "238777689",
+      "voted_up": false,
+      "playtime_hours": 121.9,
+      "votes_up": 3,
+      "timestamp": "2026-10-28",
+      "language": "english",
+      "text": "after the new dlc update it crashes and freezes, constantly,"
+    },
+    {
+      "recommendation_id": "241606820",
+      "voted_up": false,
+      "playtime_hours": 50.8,
+      "votes_up": 13,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "Very disappointed that after all these years, CDPR still haven't fixed the crashing issue for AMD users. And this isn't even related to mods. I have everything installed clean, and the game still crashes. Just imagine you finally getting to Arasaka Tower ready to kick some ass, and then the game throws an error and your PC freezes. I can't even count how many times I've had to restart the game just to finish one simple quest, not to mention losing all my progress since the last checkpoint every time it crashes. The only good thing is that I bought the game on discount, so at least I didn't pay full price for this painful experience. 3/10"
+    },
+    {
+      "recommendation_id": "238317404",
+      "voted_up": false,
+      "playtime_hours": 81.4,
+      "votes_up": 18,
+      "timestamp": "2026-10-22",
+      "language": "english",
+      "text": "I hate this game now. They have made to in such a way where this game cant even allow me to accept their forced disclosure agreement. First they screwed me from using mods with their bs 2.0, now this, I'm done with it. I'm done with this shit game that cant be bothered to work properly."
+    },
+    {
+      "recommendation_id": "242634972",
+      "voted_up": false,
+      "playtime_hours": 33.6,
+      "votes_up": 5,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "game just doesnt start, at first i thought it was an issue with nvidia and the drivers but ive updated them and reinstalled cyperpunk and it still refuses to let me play it."
+    },
+    {
+      "recommendation_id": "238537852",
+      "voted_up": false,
+      "playtime_hours": 506.9,
+      "votes_up": 10,
+      "timestamp": "2026-10-25",
+      "language": "english",
+      "text": "Game is currently broken if this is not fixed soon i want my money back. I bought a working game not a broken one."
+    },
+    {
+      "recommendation_id": "242280833",
+      "voted_up": false,
+      "playtime_hours": 106.3,
+      "votes_up": 6,
+      "timestamp": "2026-11-27",
+      "language": "english",
+      "text": "As a huge fan of the Witcher 3 i really wanted to like this one. I first played through the games main story doing a good amount of side content back when the game came out & it was deeply broken & glitchy. I decided to come back & give the game another chance after phantom liberty & the 2.0 update. Sadly i still think the core issues i have with the game may be too fundamental to fix. Don't get me wrong the high points in this game are some of the best gaming experiences I've ever had. Regularly the graphics, especially in the games dialogue segments or walking through the games many alleyways, blow my socks off. Its so immersive you will often forget you're playing a game for a little whil"
+    },
+    {
+      "recommendation_id": "238422398",
+      "voted_up": false,
+      "playtime_hours": 203.9,
+      "votes_up": 4,
+      "timestamp": "2026-10-24",
+      "language": "english",
+      "text": "It really pains me to have to leave a BAD review for this... I have been playing off and on for years, I've played with and without mods and played the DLC and I love this game so much, it is one of my favorites, the anime was amazing and has made me want to jump back into night city. but the new update for whatever reason has increased the graphics requirements. I updated my drivers to the newest version I can for my graphics card (GTX 1080ti) and the game will not even open anymore. Please update the store page info to show the REAL system requirements so I and likely others with older previously compatible systems can know what needs to be updated to play again. Much love CDPR, out of res"
+    },
+    {
+      "recommendation_id": "238590662",
+      "voted_up": false,
+      "playtime_hours": 52.8,
+      "votes_up": 5,
+      "timestamp": "2026-10-26",
+      "language": "english",
+      "text": "any save with mods before 2.5 is now fucked and i cant do anything it wont open the game only the launcher and i dont want to make a whole new fucking save terrible update cd projekt"
+    },
+    {
+      "recommendation_id": "233147255",
+      "voted_up": false,
+      "playtime_hours": 126.6,
+      "votes_up": 60,
+      "timestamp": "2026-08-18",
+      "language": "english",
+      "text": "How the fuck is this game overwhelmingly positive. How the hell is this shit getting this much praise, i cant fathom. Just to even the score, here is my review. Back in 2020 i tried to play the game but gave up because of the bugs it was often unplayable and also crashed a lot. I tried playing it now, gave up because it is actually just a bad game. V is a pathetic protagonist who cant even keep that role in his/her own story. The protagonist is actually Keanu Reeves, except this is not his story, but he hijacks it anyway, and thank god for it, because I couldnt imagine a blander protagnist than V, who is blander than steamed chicken. The prologue is the best part of the game, hands down, exc"
+    },
+    {
+      "recommendation_id": "238578872",
+      "voted_up": false,
+      "playtime_hours": 181.6,
+      "votes_up": 7,
+      "timestamp": "2026-10-25",
+      "language": "english",
+      "text": "After 6 years game is still dog shit. This new 2.5 update has corrupted my saves from launch and is saying they are modded. I have never installed mods in this game. To top it all off, i bought the dlc and didn't even get a chance to take my character because the game corrupted my saves. Phuck cdpr. To have a game be this janky for this long is unforgiveable."
+    },
+    {
+      "recommendation_id": "232681810",
+      "voted_up": false,
+      "playtime_hours": 5.1,
+      "votes_up": 18,
+      "timestamp": "2026-08-12",
+      "language": "english",
+      "text": "It takes too long to realize, how boring this game is before you can get a refund."
+    },
+    {
+      "recommendation_id": "238345424",
+      "voted_up": false,
+      "playtime_hours": 55.3,
+      "votes_up": 6,
+      "timestamp": "2026-10-23",
+      "language": "english",
+      "text": "after 2.5 update unplayable, among other things, the fucking ADS glitch where you aim in and then aim out and your sens is stuck on the ADS is sens is happening constantly rn, on controller atleast"
+    },
+    {
+      "recommendation_id": "238502476",
+      "voted_up": false,
+      "playtime_hours": 290.7,
+      "votes_up": 26,
+      "timestamp": "2026-10-25",
+      "language": "english",
+      "text": "CDPR ... Why?? Everything was going so well. There was literally PAGES of mods on the Nexus. The player community was spoiled for choice when it came to how they wanted to play, what they wanted to do, and who they wanted to be in Night City. Clothing, looks, cars, guns, hell even companions, and NPCs were all \"dealers choice\" a week ago. You took everything and pissed it away for what? A few pieces of gear and some game mechanics that mods probably already covered anyway? You did all this, without even offering the (Heavy hitter) mod makers an advanced look and the chance to have their code updated and ready for day-one launch. To make matters worse, your \"Beta\" section allows for downgrade"
+    },
+    {
+      "recommendation_id": "240317707",
+      "voted_up": false,
+      "playtime_hours": 252.9,
+      "votes_up": 3,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "EDIT. HOLY FUCKING SHIT THANKS CDPR FINALLY ONCE THE AMD DRIVER SUPPORT AND THE MODS ARE FINALLY UP TO DATE AND WORKING AND 2 MONTHS AFTER A BUGGY UPDATE DO YOU RELEASE ANOTHER BUGGY BROKEN AND SLOPPY HOTFIX HOLY SHIT IM DONE NEVER UPDATING AGAIN THANKS. Stop pushing updates that break the game before the 2.5 update the game ran and played perfectly now it crashes constantly no matter what fix or driver changes I've tried this shit is pathetic. 9800x3d 7900xtx so it's not my hardware."
+    },
+    {
+      "recommendation_id": "241744785",
+      "voted_up": false,
+      "playtime_hours": 64.0,
+      "votes_up": 6,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "I have a very complicated relationship with Cyberpunk 2077. First of all, I want to give credit where it is genuinely deserved: the storytelling in this game is outstanding. The main campaign left a strong impression on me, but Phantom Liberty managed to impress me even more. In fact, I consider its story one of the finest narrative experiences in modern gaming. The writing, characters, atmosphere, and overall presentation are exceptional. CD Projekt RED clearly knows how to tell compelling stories, and this expansion is a perfect example of that. Phantom Liberty itself deserves special recognition. It is an incredibly ambitious and high-quality expansion, and the fact that it is offered as "
+    },
+    {
+      "recommendation_id": "243750350",
+      "voted_up": false,
+      "playtime_hours": 130.9,
+      "votes_up": 2,
+      "timestamp": "2026-12-13",
+      "language": "english",
+      "text": "I really don't recommend this game, its big as an ocean, shallow as a puddle and slow to get anywhere. some stories and missions where ok, but many of them leave you drained because you put in so much effort, just for a miserable ending and loot that's no better than what you already had ten levels ago."
+    },
+    {
+      "recommendation_id": "243736394",
+      "voted_up": false,
+      "playtime_hours": 49.8,
+      "votes_up": 1,
+      "timestamp": "2026-12-13",
+      "language": "english",
+      "text": "It's very pretty, and I enjoyed the RPG mechanics & wandering around Night City. It's a miracle it runs so smoothly on my Mac laptop. Voice acting is top-notch, too. But that's about it. After the first few minutes I muted the music. The quests are linear, there's no karma or loyalty for the various fixers, and your choices do not matter until one or two options near the end. The sexual content is gratuitous, awkward, and unwelcome, and the writing ping-pongs between campy techno-speak & gritty (usually sexual) violence. I'm glad I got this on sale. Not sure I'll finish it, but with that steep sale I feel my money wasn't wasted."
+    },
+    {
+      "recommendation_id": "243216699",
+      "voted_up": false,
+      "playtime_hours": 29.5,
+      "votes_up": 4,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "great game but too many fucking bugs 1. ingame bugs: there are many mission that u cant complete probally 2. lost my save files"
+    },
+    {
+      "recommendation_id": "243572956",
+      "voted_up": false,
+      "playtime_hours": 13.5,
+      "votes_up": 1,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "Well its a game and it was quite the dissapointment. The gameplay just isnt fun and the story was written like it was made by a millenial who got pissy that he couldnt smoke weed in his workplace. I originally beat it when it came out on GOG so ignore the low playtime here..."
+    },
+    {
+      "recommendation_id": "243447257",
+      "voted_up": false,
+      "playtime_hours": 5.0,
+      "votes_up": 1,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "I have tried to play this game 3 different times. Twice on console and once on PC. This game still has weird bugs like it did in the beginning.....just less. After getting to the 2nd main mission quest on pc, i couldn't even boot up the game without crashing."
+    },
+    {
+      "recommendation_id": "243173861",
+      "voted_up": false,
+      "playtime_hours": 379.6,
+      "votes_up": 3,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "i dont recommend this game because the less people that play, the more that judy belongs to me and only me"
+    },
+    {
+      "recommendation_id": "243142549",
+      "voted_up": false,
+      "playtime_hours": 200.2,
+      "votes_up": 1,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "The game is not fixed! I repeat, the game is NOT fixed! We're rapidly approaching 6 year from release date point and despite all this time, multiple large updates and a whole DLC, the game is still a technical dumpster - one that was released on fire and thankfully was extinguished since then, leaving us with burned garbage. I have done 3 playthroughs in this game: one at 1.5, one at 2.0 and I'm towards the end of a third one on patch 2.5. Every one of them, on two different PCs was filled with frankly insane amount of technical problems that range from funny to completely game breaking (tho even the funny ones get tiring when you see them 500th time). Additionally, while I saw less bugs whe"
+    },
+    {
+      "recommendation_id": "240327206",
+      "voted_up": false,
+      "playtime_hours": 984.1,
+      "votes_up": 1,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "2.5 has made the game incredibly unstable combined with longer loading screens. Boo."
+    },
+    {
+      "recommendation_id": "242998627",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 2,
+      "timestamp": "2026-12-03",
+      "language": "english",
+      "text": "very slow and boring. im at 2 hours play. not sure if i should give it another chance as steam will only refund less than 2 hours gameplay."
+    },
+    {
+      "recommendation_id": "242945925",
+      "voted_up": false,
+      "playtime_hours": 29.8,
+      "votes_up": 6,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "*EDIT* Turned off comments because I don't want notifications from the creepy cyberpunk stans who want to jerk off to cybernetic dead girls. XD -------------------------- The game is honestly a 7/10. I don't feel good leaving a downthumb but I also have lots of gripes and will never go back to this game let alone complete it. I am glad I got it on sale. Biggest issue is the heavy reliance on the narrative and the restrictions on who you can kill/what you're *allowed* to do and when and why. It also just doesn't feel worthwhile or impactful to do basically anything. For all the world-building, the world feels 'gated'. Nothing you do matters at all - the game is a conduit for the story narrati"
+    },
+    {
+      "recommendation_id": "242889658",
+      "voted_up": false,
+      "playtime_hours": 5.3,
+      "votes_up": 4,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "The devs seem to have picked all the wrong dialogue options in the making of this game... Some of the least fun combat, gameplay, and exploration I've experienced in a AAA game. Played Dec 2026 and I'd describe it as a buggy hollow mess. Was somewhat fun to laugh at how dead and videogamey every NPC feels. And how games from the early 2000s did gameplay mechanics better than this (shooting, melee, driving, hacking, skill trees, movement). Forced myself to play long enough to repay my debt, cause Viktor deserved it, then was very ready to quit and uninstall. All the poor combat and controls of the Witcher with none of the positives that make the Witcher 3 a top favorite for me."
+    },
+    {
+      "recommendation_id": "242388679",
+      "voted_up": false,
+      "playtime_hours": 88.0,
+      "votes_up": 3,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "The NPC characters and physics are all kind of goofy which ruins the immersion. The map is full of clutter and there is far too much dialogue. The weapons and main characters are mostly very well done The upgrading is over complicated and annoying. Disappointed 😔"
+    },
+    {
+      "recommendation_id": "243230597",
+      "voted_up": false,
+      "playtime_hours": 88.4,
+      "votes_up": 4,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "[h1]An incredible world I don't actually get to live in.[/h1] Night City is one of the most fascinating open-world settings I've ever experienced. It's atmospheric, beautifully realized, and full of interesting characters, competing factions, underground economies, corporate dystopia, and countless little details that make it feel like a world worth exploring. Which makes it all the more frustrating that the game seems so determined not to let me actually live in it. My biggest problem with Cyberpunk 2077 is its insistence on centering the entire experience around Johnny Silverhand. I have absolutely no interest in having Keanu Reeves constantly popping up on my screen, occupying my thoughts"
+    },
+    {
+      "recommendation_id": "240315851",
+      "voted_up": false,
+      "playtime_hours": 24.6,
+      "votes_up": 2,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "While people claim the game has been fixed or improved or whatever else you will still run into issues like saves that corrupt and crash your game with no real way to fix the issue"
+    },
+    {
+      "recommendation_id": "243053776",
+      "voted_up": false,
+      "playtime_hours": 6.6,
+      "votes_up": 6,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "I am writing this comment cause I know that I will cause no harm. Cyberpunk became a legendragy game already, so my review does not really matter. I purchased it only now cause I've suspected that I don't like this type of games. I was right but the game still was underwheliming for me. The dialogue options and story are boring and casual. The settings feels cramped and instead of being stunned by neon beauty I felt nausea and migrane. It looks like overcomplicated yet simple watch dog game."
+    },
+    {
+      "recommendation_id": "241840511",
+      "voted_up": false,
+      "playtime_hours": 21.2,
+      "votes_up": 8,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "This game blows cybernetic donkey dick ten times over and ten times again. Gameplay is a motley fucking assortment of ass-blasting bullshit in every single aspect, from movement to gunplay to hacking. Its like every system in this shitstorm is taking part in the 2077 Violent Wackoff World Championships (VWWC), everything competing against each other to spew out as much septic waste onto your monitor screen as possible. Like a buffet of buffalo diarrhea, you are forced to pick your rancid poison, praying all the while that you die as quickly as possible. Graphics: Remember the famous launch of this pile of shit? Remember how they supposedly fixed it? DUDE I SAW ON REDDIT THAT THEY FIXED THE H"
+    },
+    {
+      "recommendation_id": "243053722",
+      "voted_up": false,
+      "playtime_hours": 11.4,
+      "votes_up": 3,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "its soooo goddamned boring? when does the GAME start? Im in act 2 and its just constant dialog. THIS IS A MOVIE and not a very interesting one."
+    },
+    {
+      "recommendation_id": "240425944",
+      "voted_up": false,
+      "playtime_hours": 152.3,
+      "votes_up": 1,
+      "timestamp": "2026-11-17",
+      "language": "english",
+      "text": "I've completed the game once, enjoyed it. Wanted to test a new build with the 2.5 update. Game doesn't even start."
+    },
+    {
+      "recommendation_id": "243078856",
+      "voted_up": false,
+      "playtime_hours": 44.4,
+      "votes_up": 1,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "Good and bad. *If you ignore side gigs n jobs: Boss fights are tanky beyond belief with hp regen to boot. Even with switching to easy it eats all your ammo. Literally all boss fights are garbage. Maybe I need to do sidejobs and stuff. Upgrade armor etc ya know. But with the income from main quest and little warning, and side questing seems a bit uninteresting. So you are basically broke af, even selling off guns like crazy still broke. And frame-rate hitches for the boss fights when they are supposed to be intensive, then are unstoppable tanks kinda just kills it. Basically, you gotta grind I guess, but not well incentivized to do so. Its kinda catch 22, need good gear for good grinds, need "
+    },
+    {
+      "recommendation_id": "243533270",
+      "voted_up": false,
+      "playtime_hours": 1140.1,
+      "votes_up": 1,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "What was once a fun game to play became more QA. 2.5 wrecked the game, and their attempt at a patch, destroyed it further. As of now it is a vicious rinse-repeat disaster cycle. Their caustic community has caused even further harm, and has been the last straw for many, who are taking their wallets elsewhere."
+    },
+    {
+      "recommendation_id": "242864070",
+      "voted_up": false,
+      "playtime_hours": 6.6,
+      "votes_up": 1,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "when this game came out it was ass and i thought now its better but not rlly in every dialog characters look retarded and they are not looking at you but at your forehead too bad bc they idea is good and anime too but game sucks ass"
+    },
+    {
+      "recommendation_id": "242442066",
+      "voted_up": false,
+      "playtime_hours": 7.7,
+      "votes_up": 3,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "6 years after release and this game is still so janky and buggy. Within 1hr I saw NPC's walking through objects. Within 7 hours I've seen cars falling from the sky. Besides that the gameplay and combat just feels flat. Deus Ex and the Syndicate reboot both achieve what Cyberpunk attempted and to a much better degree."
+    },
+    {
+      "recommendation_id": "240823546",
+      "voted_up": false,
+      "playtime_hours": 210.1,
+      "votes_up": 1,
+      "timestamp": "2026-11-22",
+      "language": "english",
+      "text": "The new quest adds a wonderful game breaking bug that forces you into a soft holocall that you loudly leave every time you initiate combat. Traditional fixes did not work. The in-game phone dev tool (crazy that it even exists) did not work. What is going on here? Isnt this company worth 6.5 BILLION? How ironic. A game about blowing up corpo junk is made by a company that produces corpo junk. (game is mostly fine, chill out choom)"
+    },
+    {
+      "recommendation_id": "238537611",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 2,
+      "timestamp": "2026-10-25",
+      "language": "english",
+      "text": "Game is stuck on \"Help us Make Our Games Better\" Won't let me exit from screen and play the game after new 2.5 Update. Wth."
+    },
+    {
+      "recommendation_id": "243324213",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 1,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "Quit game at the hacking training since it`s impossible to take down the gaurd there and move on. Maybe this game isnt for PC. Pretty annoying..."
+    },
+    {
+      "recommendation_id": "243035074",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 2,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "One of the most boring gaming experiences of my life. After a couple hours, I don't think I've actually done a single thing, except skip an endless stream of slow, incomprehensible dialogue. I was lured in by the discount, and I've never regretted a purchase so quickly."
+    },
+    {
+      "recommendation_id": "243229727",
+      "voted_up": false,
+      "playtime_hours": 2.3,
+      "votes_up": 1,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "Cyberpunk 2077 has the absolute worst first-person controls of any self-declared AAA game I've ever played, period. Controlling your character just fundamentally does not feel good, whether on foot, in melee combat, in a gunfight, hacking stuff, it all feels unresponsive and unsatisfying. No amount of mechanical depth can make up for how gunplay feels awful, quite literally worse than in a Bethesda game, and that's saying something. Nothing can redeem how hand-to-hand combat looks so wacky, I was convinced I didn't do it right or something must have bugged out when I did the tutorial for it. Like, surely that wasn't a heavy punch, I must have done it wrong. Oh, no! That was indeed it! Surely"
+    },
+    {
+      "recommendation_id": "224253219",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 1,
+      "timestamp": "2026-04-28",
+      "language": "english",
+      "text": "So.. day 2.. 52 minutes into the game vanilla.. nadda mods.. nothing...other then the game. Crashed when I attempted to 'Continue', load game... crash, reload.. crash. Start a new game.. eh.. probably not. Am i going to be told to update.. everything.. uninstall.. and reinstall.. this and that.. post an error report.. contact helpdesk..make it a second job. My machine isn't bad.. its baseline.. but tends to gets things done. Definintely no issues out of the box with other vanilla games. Glad i got it on sale.. will check back in 6 months.."
+    },
+    {
+      "recommendation_id": "238356195",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 1,
+      "timestamp": "2026-10-23",
+      "language": "english",
+      "text": "just the worst studio in history, I just bought the ultimate edition yesterday, excited to play, their update launches, had to reinstall the whole game again, apparently full of errors and the game wont even start, cant even refund this horrid game because its been over 3 hours from me just troubleshooting, i got to play for about 10 minutes before it updated, this is genuinely ridiculous, I hope CD projekt red goes bankrupt."
+    },
+    {
+      "recommendation_id": "243250251",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "This game is still way to glitchy to be able to enjoy it fully. (there are issues with walking forward/straight, in the tutorial it does not allow you to tag a guard because of a bug. I have played \"3 hours\" and the game is much too buggy\" to let me anvance further. it's frustrating"
+    },
+    {
+      "recommendation_id": "242940059",
+      "voted_up": false,
+      "playtime_hours": 2.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "the game is okay the story is okay i dont like the guns and like there wow and theres part are boring all you do is just kill or go to some hideout and kill and thats boring"
+    },
+    {
+      "recommendation_id": "242462761",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 0,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "for now dramatically bad/ i can not scroll down agreement. just installed and can not even try this game((("
+    },
+    {
+      "recommendation_id": "241892812",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 0,
+      "timestamp": "2026-11-26",
+      "language": "english",
+      "text": "Waited until November 2026 to buy and play because I thought the game would have fixed their bugs by now. Literally on the SECOND mission I got stuck in a loop at the ripper doctor. Impossible to get out of ! I would say I am disappointed but didn't have time to be disappointed yet, honestly just amused that all the memes still verify to this day. Game looks incredible otherwise, absolutely stunning, just A LOT of visual bugs, NPCs just appearing out of thin air, teleporting and apparently you might get stuck in a loop with no way out !"
+    },
+    {
+      "recommendation_id": "239208125",
+      "voted_up": false,
+      "playtime_hours": 2.9,
+      "votes_up": 0,
+      "timestamp": "2026-11-02",
+      "language": "english",
+      "text": "Game seems good but sins i died in the first 2 hours : when you have to pick up the weird spider dog that walk on walls. Game simply won't allow me to play at all when i press \"continue\" when the radio is yapping. Game just freeze and i get a bug message like \"send report to cd projekt red\" i guess i have to wait a correction patch for bug ? lol Litteraly didn't buyed it when it launched bc of bug, look like things never change ..."
+    },
+    {
+      "recommendation_id": "232626628",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 0,
+      "timestamp": "2026-08-12",
+      "language": "english",
+      "text": "Didn't work for me, the world, the characters, none of it appealed to me. Gave up after 2 hours, I just didn't care about the story or the people I was supposed to care about. It's not the game, its me. May give it another go one day."
+    },
+    {
+      "recommendation_id": "232485961",
+      "voted_up": false,
+      "playtime_hours": 2.3,
+      "votes_up": 0,
+      "timestamp": "2026-08-10",
+      "language": "english",
+      "text": "El juego sigue lleno de fallos, sin ninguna duda digo que te puede presentar mas de 8 fallos graficos, de textura o de npc antes de terminar el tutorial, no recomiendo"
+    },
+    {
+      "recommendation_id": "222080893",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 0,
+      "timestamp": "2026-03-30",
+      "language": "english",
+      "text": "-I have played with mods and launched via mod manager, so the time displayed on Steam is less than the time I actually played.- Fair to note that I went into this game mostly blind, unfamiliar with the original tabletop, or with the team's other games. After a few months of ruminating over it, I've decided to change my review. It's not that the game is bad. It's very well made and knows how to make you feel like you're being emotionally run over by a car, or hit in the chest with a mallet, repeatedly. At one point in the game, you will run into a series of quests. You may, like me, feel increasingly unwell or nauseous as you proceed, and the game will not allow you to save the game at that p"
+    },
+    {
+      "recommendation_id": "214636177",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 1,
+      "timestamp": "2025-12-30",
+      "language": "english",
+      "text": "Not recommended for mental types like mine, but would recommend to other mental types: after having given the game multiple attempts first on a different system and now through steam with some added mods; i am accepting that cyberpunk is not for me. you know the tutorial in the beginning of the game? how annoying and kind of ridiculous it was? yeah, that. I am finally choosing to give up on cyberpunk for the same reason i had given up on Atomic Heart. Both games have some cool characters and stories, and beautiful visuals. They are undeniably cool games in ways. I have a friend who loved both of these games. Not for me though. This review is not a verdict of \"off with its head it is a bad ga"
+    },
+    {
+      "recommendation_id": "214368895",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 0,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "I love this game and it is in my top 20 favorite games but why the fuck does Cross saving not fully work even though it works like a charm in The Wither 3? Like the cross saving works perfectly on The Witcher 3 for me but it doesn't even work on Cyberpunk like it brings one of my saves where I am level 30 but in my current save I am almost level 50."
+    },
+    {
+      "recommendation_id": "213450050",
+      "voted_up": false,
+      "playtime_hours": 1.8,
+      "votes_up": 1,
+      "timestamp": "2025-12-16",
+      "language": "english",
+      "text": "Not really my game. There was so much hype for this game, and the graphics [i]do[/i] look stunning, but the story is not really that interesting in my opinion. I appreciate the effort being put into giving cut-scenes more choices by allowing you to select the response to something another character says, but at the end it feels like whatever choice you made didn't really lead to a different outcome. Sometimes I just want to sit back and enjoy the cut-scene. I can't really describe it, but somehow, even though you are doing [i]more[/i] yourself in a cutscene, it feels very like a scripted scene. The game [i]wants[/i] you to walk to somewhere, only to get more dialog. It's like the game is tel"
+    },
+    {
+      "recommendation_id": "242723608",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 1,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "Not for me, perhaps its aimed at younger audiences (I'm 50) but I love the GTA and RDR series, but not this."
+    },
+    {
+      "recommendation_id": "215373445",
+      "voted_up": false,
+      "playtime_hours": 18.1,
+      "votes_up": 1,
+      "timestamp": "2026-01-07",
+      "language": "english",
+      "text": "Game keeps crashing no mods installed. Already uninstalled and installed the game. Error Cyberpunk flatlined. It started when I died and tried to load the last checkpoint it started to freeze then I uninstalled started to work but can't finished the mission cause as soon as I get out of the elevator game will flatlined P.S if you ever experienced this, help"
+    },
+    {
+      "recommendation_id": "238783762",
+      "voted_up": false,
+      "playtime_hours": 11.8,
+      "votes_up": 3,
+      "timestamp": "2026-10-29",
+      "language": "english",
+      "text": "Game is fun for like 10 minutes until it crashes and is unplayable. Completely vanilla save, updated drivers, etc. and I just lost a 10hr save cause of some crash that everyone is experienced but nobody has fixes for. Don't waste your time like i did for a game that is 50-50 on working or not. At least until they fix the damn game"
+    },
+    {
+      "recommendation_id": "238477429",
+      "voted_up": false,
+      "playtime_hours": 6.0,
+      "votes_up": 4,
+      "timestamp": "2026-10-24",
+      "language": "english",
+      "text": "Broken game even after 6 years. The game refuses to close on Steam when you exit in-game. Textures are clipping through assets. Also horrible performance."
+    },
+    {
+      "recommendation_id": "223001649",
+      "voted_up": false,
+      "playtime_hours": 8.0,
+      "votes_up": 2,
+      "timestamp": "2026-04-11",
+      "language": "english",
+      "text": "fucking trash guns shoot marshmellows and cars dont steer for fucking shit PoS game looks okay..."
+    },
+    {
+      "recommendation_id": "238333014",
+      "voted_up": false,
+      "playtime_hours": 4.1,
+      "votes_up": 1,
+      "timestamp": "2026-10-22",
+      "language": "english",
+      "text": "The double-barrel shotgun is still broken, and after version 2.5, the FPS dropped from 100 to 50, and still Nżidiia tech demo"
+    },
+    {
+      "recommendation_id": "213317410",
+      "voted_up": false,
+      "playtime_hours": 13.6,
+      "votes_up": 5,
+      "timestamp": "2025-12-14",
+      "language": "english",
+      "text": "Graphics and all are good but the gameplay is just full of stuff and not really innovative enough to justify the effort of learning all there is to learn. Just another 3rd person RPG with tons of bugs and eternal dialogue/cutscenes that sometimes drag for up to 20 min."
+    },
+    {
+      "recommendation_id": "243310453",
+      "voted_up": false,
+      "playtime_hours": 5.6,
+      "votes_up": 2,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "Crashes at certain points in the story still, making it impossible to progress. I thought this kind of thing was fixed a while ago but apparently not! Don't waste your money."
+    },
+    {
+      "recommendation_id": "243303032",
+      "voted_up": false,
+      "playtime_hours": 4.3,
+      "votes_up": 1,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "omfg ive played this game for four hours and it was four hours of FUCKING CUTSCENES AND FUCKING GLITCHY ASS CRAP DO NOT BUY THIS BULLSHIT GAME ITS NOT WORTH 17 LET ALONE FUCKING 50"
+    },
+    {
+      "recommendation_id": "213883902",
+      "voted_up": false,
+      "playtime_hours": 10.1,
+      "votes_up": 1,
+      "timestamp": "2025-12-22",
+      "language": "english",
+      "text": "Didn't like it when I bought it when it came out, but decided to at least give it a try. Played too long to get a refund and it never hooked me. Now I decided to redownload it and try again, only to be given a ray tracing error immediately at launch that apparently a lot of other people have encountered. It's supposed to have been patched a ton and is still literally, unironically, unplayable."
+    },
+    {
+      "recommendation_id": "225985594",
+      "voted_up": false,
+      "playtime_hours": 8.0,
+      "votes_up": 4,
+      "timestamp": "2026-05-20",
+      "language": "english",
+      "text": "Boring game. I tried to give it a chance, but the long, meaningless conversations make it painfully boring. I never felt immersed in the world. It does not feel natural; it feels scripted, which I could tolerate, but the dialogue choices are the worst part. They make me feel like I am choosing, while I know none of it actually matters. That completely kills the experience. On an M3 Max, the game is technically playable with FSR and frame generation, but honestly, it is not worth the price I paid for the Apple hardware. A second-hand gaming PC would deliver much better frame rates for far less money."
+    },
+    {
+      "recommendation_id": "243772102",
+      "voted_up": false,
+      "playtime_hours": 4.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-14",
+      "language": "english",
+      "text": "game is incredibly overwhelming as a new player. Too many systems and mechanics and skill trees with cybernetics etc. I was totally lost on how to build my character. You get only 1 reset of your sill points and when i realized that my build was just bad and i could only reset it once with no guarantees that i would like the build i create next, i zoned out. Game might have a good story etc but i am out because cdpr did an incredibly bad job at introducing systems and mechanics to the player"
+    },
+    {
+      "recommendation_id": "243594008",
+      "voted_up": false,
+      "playtime_hours": 9.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "Gave it so many shots, Tried again every few weeks and honestly I don't understand the hype, The world is cool but the game just so stupid. Every mission is boring and feels like never ending tutorial."
+    },
+    {
+      "recommendation_id": "243592398",
+      "voted_up": false,
+      "playtime_hours": 11.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "Mid game at best. Not immersive at all. There's fuck all to do apart from missions."
+    },
+    {
+      "recommendation_id": "243513096",
+      "voted_up": false,
+      "playtime_hours": 8.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "Really got the whole kit and caboodle for motion sickness sufferers, FIRST-PERSON ONLY, verticle map, tight corners, indoor rabbit holes, stairs at every turn, motion camera with every possible movement; even comes with the side kick of rotating minimap and all."
+    },
+    {
+      "recommendation_id": "243489055",
+      "voted_up": false,
+      "playtime_hours": 3.6,
+      "votes_up": 0,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "Sadly, I just can't get into it. Be careful not playing over 2 hours if you want a refund. Also CPU is overheating way more than other games."
+    },
+    {
+      "recommendation_id": "243163282",
+      "voted_up": false,
+      "playtime_hours": 13.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "Muito ruim, os NPC são burros, a customização deixou a desejar. História ruim e enjoativa. NOTA DÓ"
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137123841",
+      "snippet": "s reported by GamesRadar, CD Projekt Red has added 18 modders to Cyberpunk 2077's credits in the game's latest update, 2.51. Cyberpunk 2077 designer Paweł Sasko, who is now associate game director on Cyberpunk's sequel, explained the reasoning behind the inclusions over on X, \"The Everything App.\".. Read more."
+    },
+    {
+      "source": "steam_news",
+      "title": "CD Projekt добавила 18 моддеров в титры Cyberpunk 2077 за вклад в развитие модификаций",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137125593",
+      "snippet": "CD Projekt Red добавила 18 участников сообщества моддеров в титры Cyberpunk 2077. Их имена появились в обновлении 2.51 в знак признания вклада в развитие инструментов, технической основы и документации, которые помогают создавать модификации для игры. Об изменениях рассказал дизайнер Cyberpunk 2077 Павел Саско, который сейчас занимает должность зам"
+    },
+    {
+      "source": "steam_news",
+      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137124241",
+      "snippet": "In a recent interview with Reuters (via GamesIndustry.biz), CD Projekt Red chief financial officer Piotr Nielubowicz shared some details about the studio's immediate plans—for one, it expects to up its headcount from around 1,500 to over 1,800 by the end of 2027. But it's also weighing its options for the future, both as it works on AI-based gamede"
+    },
+    {
+      "source": "wikipedia",
+      "title": "List of video games notable for negative reception",
+      "url": "https://en.wikipedia.org/wiki/List_of_video_games_notable_for_negative_reception",
+      "snippet": "Battlefront II, and Cyberpunk 2077, at their original launch before they were reworked to be improved with content updates through patches. The list mostly"
+    },
+    {
+      "source": "wikipedia",
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "snippet": "July 30, 2022. Isaac, Mike; Browning, Kellen (December 19, 2020). \"Cyberpunk 2077 Was Supposed to Be the Biggest Video Game of the Year. What Happened"
+    }
+  ]
+}

@@ -1,0 +1,1100 @@
+{
+  "appid": 504230,
+  "name": "Celeste",
+  "achievements_bundle": {
+    "appid": 504230,
+    "name": "Celeste",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_date": "25 Jan, 2018",
+    "short_description": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/header.jpg?t=1714089525",
+    "schema_source": "community_fallback",
+    "total_achievements": 32,
+    "achievements": [
+      {
+        "api_name": "CH1",
+        "display_name": "Forsaken",
+        "description": "Complete Chapter 1",
+        "percent": 70.8,
+        "hidden": true
+      },
+      {
+        "api_name": "CASS",
+        "display_name": "Gateway",
+        "description": "Collect a Cassette",
+        "percent": 62.2,
+        "hidden": true
+      },
+      {
+        "api_name": "CH2",
+        "display_name": "Archaeology",
+        "description": "Complete Chapter 2",
+        "percent": 61.7,
+        "hidden": true
+      },
+      {
+        "api_name": "CH3",
+        "display_name": "Checking Out",
+        "description": "Complete Chapter 3",
+        "percent": 50.5,
+        "hidden": true
+      },
+      {
+        "api_name": "STRB1",
+        "display_name": "Strawberry Badge",
+        "description": "Collect 30 Strawberries",
+        "percent": 47.8,
+        "hidden": true
+      },
+      {
+        "api_name": "CH4",
+        "display_name": "Breathe",
+        "description": "Complete Chapter 4",
+        "percent": 43.1,
+        "hidden": true
+      },
+      {
+        "api_name": "CH5",
+        "display_name": "In the Mirror",
+        "description": "Complete Chapter 5",
+        "percent": 38.5,
+        "hidden": true
+      },
+      {
+        "api_name": "CH6",
+        "display_name": "Reflection",
+        "description": "Complete Chapter 6",
+        "percent": 36.6,
+        "hidden": true
+      },
+      {
+        "api_name": "CH7",
+        "display_name": "Celeste",
+        "description": "Climb Celeste Mountain",
+        "percent": 34.6,
+        "hidden": false
+      },
+      {
+        "api_name": "HEART1",
+        "display_name": "Pointless Machines",
+        "description": "Collect the Crystal Heart in Chapter 1",
+        "percent": 28.4,
+        "hidden": true
+      },
+      {
+        "api_name": "STRB2",
+        "display_name": "Strawberry Medal",
+        "description": "Collect 80 Strawberries",
+        "percent": 27.9,
+        "hidden": true
+      },
+      {
+        "api_name": "HEART2",
+        "display_name": "Resurrections",
+        "description": "Collect the Crystal Heart in Chapter 2",
+        "percent": 26.8,
+        "hidden": true
+      },
+      {
+        "api_name": "HEART4",
+        "display_name": "Eye of the Storm",
+        "description": "Collect the Crystal Heart in Chapter 4",
+        "percent": 24.2,
+        "hidden": true
+      },
+      {
+        "api_name": "HEART3",
+        "display_name": "Scattered and Lost",
+        "description": "Collect the Crystal Heart in Chapter 3",
+        "percent": 23.5,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE2",
+        "display_name": "Black Moonrise",
+        "description": "Complete Chapter 2 B-Side",
+        "percent": 23.2,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE1",
+        "display_name": "Sever the Skyline",
+        "description": "Complete Chapter 1 B-Side",
+        "percent": 22.6,
+        "hidden": true
+      },
+      {
+        "api_name": "HEART6",
+        "display_name": "Heavy and Frail",
+        "description": "Collect the Crystal Heart in Chapter 6",
+        "percent": 19.3,
+        "hidden": true
+      },
+      {
+        "api_name": "HEART8",
+        "display_name": "Heart of the Mountain",
+        "description": "Collect the Crystal Heart in Chapter 8",
+        "percent": 19.2,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE3",
+        "display_name": "Good Karma",
+        "description": "Complete Chapter 3 B-Side",
+        "percent": 18.4,
+        "hidden": true
+      },
+      {
+        "api_name": "HEART5",
+        "display_name": "Quiet and Falling",
+        "description": "Collect the Crystal Heart in Chapter 5",
+        "percent": 18.2,
+        "hidden": true
+      },
+      {
+        "api_name": "PICO8",
+        "display_name": "Real Gamer",
+        "description": "Complete Celeste for PICO-8",
+        "percent": 17.8,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE4",
+        "display_name": "Golden Feather",
+        "description": "Complete Chapter 4 B-Side",
+        "percent": 16.2,
+        "hidden": true
+      },
+      {
+        "api_name": "HEART7",
+        "display_name": "Pink Sunrise",
+        "description": "Collect the Crystal Heart in Chapter 7",
+        "percent": 15.8,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE5",
+        "display_name": "Mirror Magic",
+        "description": "Complete Chapter 5 B-Side",
+        "percent": 15.4,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE6",
+        "display_name": "Center of the Earth",
+        "description": "Complete Chapter 6 B-Side",
+        "percent": 14.3,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE7",
+        "display_name": "No More Running",
+        "description": "Complete Chapter 7 B-Side",
+        "percent": 13.8,
+        "hidden": true
+      },
+      {
+        "api_name": "BSIDE8",
+        "display_name": "Say Goodbye",
+        "description": "Complete Chapter 8 B-Side",
+        "percent": 11.5,
+        "hidden": true
+      },
+      {
+        "api_name": "STRB3",
+        "display_name": "Impress Your Friends",
+        "description": "Collect 175 Strawberries",
+        "percent": 10.5,
+        "hidden": true
+      },
+      {
+        "api_name": "FAREWELL",
+        "display_name": "Farewell",
+        "description": "Complete Chapter 9",
+        "percent": 8.9,
+        "hidden": true
+      },
+      {
+        "api_name": "ONEUP",
+        "display_name": "1UP!",
+        "description": "Get a 1UP",
+        "percent": 8.3,
+        "hidden": false
+      },
+      {
+        "api_name": "CSIDES",
+        "display_name": "Thanks For Playing",
+        "description": "Complete all C-Sides",
+        "percent": 8.2,
+        "hidden": true
+      },
+      {
+        "api_name": "WOW",
+        "display_name": "Wow",
+        "description": "Find the moon berry",
+        "percent": 6.7,
+        "hidden": true
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "219087062",
+      "voted_up": false,
+      "playtime_hours": 2.6,
+      "votes_up": 26,
+      "timestamp": "2026-02-24",
+      "language": "english",
+      "text": "I respect what Celeste is trying to do, but it just didn’t land for me. The core gameplay is extremely simple: precise jumps, dashes, and repeated attempts at the same short rooms until you execute perfectly. If that loop is satisfying to you, you’ll probably love this. For me, it felt like doing the same trick over and over for very little payoff. The challenge is real, but the reward is mostly just “you did it,” which isn’t enough to keep me engaged. The collectibles (strawberries) are optional, but going for them absolutely tanks the pacing. You spend long stretches dying repeatedly for items that don’t meaningfully change gameplay or progression. After a while the story fades into the ba"
+    },
+    {
+      "recommendation_id": "238909364",
+      "voted_up": false,
+      "playtime_hours": 15.9,
+      "votes_up": 46,
+      "timestamp": "2026-10-30",
+      "language": "english",
+      "text": "pulling Celeste and Towerfall off the Xbox storefront for the BDS boycott is pure performative nonsense especially when the game is still buyable in the exact region the boycott was supposedly about. so what did you even accomplish?? nothing. you're just hurting regular players congrats i guess"
+    },
+    {
+      "recommendation_id": "225609762",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 10,
+      "timestamp": "2026-05-15",
+      "language": "english",
+      "text": "Its not for me, I don't care for slamming my head into a wall 1000 times trying to hit these precision jumps to get through the level. If you don't like precision platformers its not for you"
+    },
+    {
+      "recommendation_id": "238920245",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 47,
+      "timestamp": "2026-10-30",
+      "language": "english",
+      "text": "Another hypocritical study. They removed the game from Xbox because Microsoft has ties to Israel due to the war. But on Steam, their game is sold in Israel and Russia, a country where thousands of Ukrainian civilians are being massacred during the occupation. Sony also has ties to Israel, but they didn't remove the game from PlayStation. They only removed it from Xbox because it's a platform with low sales, since most people use Game Pass. Hypocrisy."
+    },
+    {
+      "recommendation_id": "238871239",
+      "voted_up": false,
+      "playtime_hours": 12.7,
+      "votes_up": 51,
+      "timestamp": "2026-10-29",
+      "language": "english",
+      "text": "I just found out the Celeste dev's are following House House in their stupid campaign to boycott Microsoft over their ties to Israel. I'm glad Maddy Thorson chose to cosy up to a country that would kill her for being Trans rather than the country where she arguably has more rights than she does in the West. You have no idea how much it pains me to write this review. I love this game, Celeste is one of my all time favourite platformers, it's helped a ton of Trans people come out of their shells and it's got amazing gameplay, music and story. But here's the thing, I never would have discovered this game without trying it on game pass first, but I guess I was in the wrong for doing that huh? Yo"
+    },
+    {
+      "recommendation_id": "238847323",
+      "voted_up": false,
+      "playtime_hours": 50.1,
+      "votes_up": 29,
+      "timestamp": "2026-10-29",
+      "language": "english",
+      "text": "The publishers have backed a movement I heavily disagree with and I believe is racist also a bit of issues in the later part of the game were unfun especiialy the b sides are annoying"
+    },
+    {
+      "recommendation_id": "238951437",
+      "voted_up": false,
+      "playtime_hours": 8.0,
+      "votes_up": 33,
+      "timestamp": "2026-10-30",
+      "language": "english",
+      "text": "obnoxious pretentious story, overrated gameplay, demented evil game devs."
+    },
+    {
+      "recommendation_id": "214383432",
+      "voted_up": false,
+      "playtime_hours": 6.2,
+      "votes_up": 14,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "This game involves trans people getting the ability to double jump, I tested this with a friend and they are in the hospital."
+    },
+    {
+      "recommendation_id": "238981776",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 39,
+      "timestamp": "2026-10-31",
+      "language": "english",
+      "text": "Game dev is a performative activist, getting rid of the game for Xbox players because “Muh Israel” but keeps the game on steam and windows. Also if israel money is bad, why is the game still on Israeli steam/eshop/PSN? i guess the dev is ok taking Russian/ money, who have murdered way more ukranians in their war than israel ever done in gaza? Or the fact the game is ok in Iran or CCP China? with mass human rights violations? i could go on with more country examples but you get my point I’ll be donating the money I wasted on this slop to charity, like feeding starving people in Ukraine. Aka Actual activism"
+    },
+    {
+      "recommendation_id": "214404420",
+      "voted_up": false,
+      "playtime_hours": 2.3,
+      "votes_up": 6,
+      "timestamp": "2025-12-28",
+      "language": "english",
+      "text": "Not my cup of tea. I love the art style but the gameplay is punishing. This is a game you need to spend time building skill in to beat it. It may take you many many deaths to get past one area. It reminds me of Meatboy. The challenge may be enjoyable for some, but as a father with limited time to game it is not how I want to spend my time."
+    },
+    {
+      "recommendation_id": "239162316",
+      "voted_up": false,
+      "playtime_hours": 11.4,
+      "votes_up": 7,
+      "timestamp": "2026-11-02",
+      "language": "english",
+      "text": "its a genuinely good game, despite it being hard. have to leave a bad review because of their BDS boycott against Xbox. Pure performative bs that hurts their credibility of making anything worthwhile"
+    },
+    {
+      "recommendation_id": "239022950",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 21,
+      "timestamp": "2026-10-31",
+      "language": "english",
+      "text": "The devs have recently taken the game off of the Xbox store due to some performative BS. As such I cannot recommend supporting these devs anymore and I will be refunding the game."
+    },
+    {
+      "recommendation_id": "243367662",
+      "voted_up": false,
+      "playtime_hours": 40.6,
+      "votes_up": 1,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "This game claims it is a \"platformer\", but in fact most of the levels in the latter half of the game lack any platforms"
+    },
+    {
+      "recommendation_id": "219333455",
+      "voted_up": false,
+      "playtime_hours": 7.2,
+      "votes_up": 1,
+      "timestamp": "2026-02-27",
+      "language": "english",
+      "text": "super meat boy for troons, levels and movement are decently fun but story and artstyle (both the pixelshit gameplay visuals and actual drawings) are supergay"
+    },
+    {
+      "recommendation_id": "233803271",
+      "voted_up": false,
+      "playtime_hours": 13.7,
+      "votes_up": 4,
+      "timestamp": "2026-08-27",
+      "language": "english",
+      "text": "Don't get me wrong, I absolutely love Celeste. It's an amazing game, I've been a fan of it for a while, and it's one of my favorite games. But I do NOT recommend it to ones who value their life and soul. Celeste has ruined my psyche and day countless times. Whenever I think about Celeste then actually get on, I wonder why I torture myself with this mental strain. My nightmares contain of countless replays of me dying over and over and over in certain sections, replaying and tormenting me. This game haunts me and its very creation torments me daily. I think i would rather succumb multiple medieval tortures over and over again until the end of time, and live in eternal flames and suffering in "
+    },
+    {
+      "recommendation_id": "226993014",
+      "voted_up": false,
+      "playtime_hours": 43.1,
+      "votes_up": 7,
+      "timestamp": "2026-06-02",
+      "language": "english",
+      "text": "Honestly I would recommend this game, If it wasn't for the final chapter. And to preface this, I beat it. I beat farewell. And I also got the wow berry which is an optional extra challenge on top of the farewell chapter, without assist mode, just to prove I'm not just skill issuing this. The difficulty spike is just beyond unreasonable. The final chapter was basically designed to challenge speed runners instead of the average player. Requiring completion of what was previously optional challenges, and learning what used to be a speed run glitch to complete. It's just simply, unfair. Unfair to a degree that no other challenging game that isn't deliberately a rage game or just total slop can b"
+    },
+    {
+      "recommendation_id": "217551723",
+      "voted_up": false,
+      "playtime_hours": 3.6,
+      "votes_up": 8,
+      "timestamp": "2026-02-04",
+      "language": "english",
+      "text": "Whether or not you like this game completely depends upon what you expect out of a platformer. Personally, I expect: Tight controls. Nice environments. Freedom of movement and differing approaches when it comes to completting levels. Celeste has 2/3 of these. Whereas games like Mario or Super Meat Boy can have multiple approaches or variations when it comes to completting levels (thanks to enemies forcing you to change up your path OR movement abilities themselves letting you recover from bad situations) - Celeste simply doesn't...unless you're a speedrunner capable of pulling off some insane inputs. Essentially, each stage in Celeste works like a puzzle. There is going to be ONE way to beat"
+    },
+    {
+      "recommendation_id": "239051719",
+      "voted_up": false,
+      "playtime_hours": 8.5,
+      "votes_up": 18,
+      "timestamp": "2026-10-31",
+      "language": "english",
+      "text": "games okay, not amazing, but this dev? nah. Pulling a game off Xbax over some poltical shit aint it. What the actual fuck does gender and palastine have to do with climbing a god damn mountain and gettin some strawberries?!"
+    },
+    {
+      "recommendation_id": "214700205",
+      "voted_up": false,
+      "playtime_hours": 8.5,
+      "votes_up": 8,
+      "timestamp": "2025-12-31",
+      "language": "english",
+      "text": "this is a really, really good platformer, that's very well designed, with an ok story, but i don't think i've had less fun in a game since i dont even know when"
+    },
+    {
+      "recommendation_id": "234112199",
+      "voted_up": false,
+      "playtime_hours": 2.4,
+      "votes_up": 3,
+      "timestamp": "2026-08-30",
+      "language": "english",
+      "text": "real great game but linux native version is extremely broken and unplayable"
+    },
+    {
+      "recommendation_id": "217709387",
+      "voted_up": false,
+      "playtime_hours": 5.4,
+      "votes_up": 2,
+      "timestamp": "2026-02-06",
+      "language": "english",
+      "text": "It's alright, has some charm and for platforming purists, they may enjoy the challenge of the game, which has fairly basic actions, and minimal margin for error. I think there are better games out there, so only recommend this if you love this style of game and have already tried the rest."
+    },
+    {
+      "recommendation_id": "214717017",
+      "voted_up": false,
+      "playtime_hours": 32.5,
+      "votes_up": 8,
+      "timestamp": "2025-12-31",
+      "language": "english",
+      "text": "Celeste is more interested in being a gimicky mess with core game design that favours sinking tons of time replaying rooms over and over again instead of prioritizing platforming skill/intuition. It also has questionable hitboxes littered everywhere and some of the most awfully designed, borderline un-playtested cycle-based rooms I've ever seen in a platformer, which all culminates into one of the most artificially challenging experiences that doesn't respect your time. Shoutout to the beautiful pixel art, memorable music and story, and fun physics engine, but as great as they all are, they are not enough to save the Celeste from being a truly frustrating game that isn't worthy of your time,"
+    },
+    {
+      "recommendation_id": "243460312",
+      "voted_up": false,
+      "playtime_hours": 22.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "i feel SO evil for disliking this game especially with the amount of hours ive put into it but, GOD. playing this game is actually a form of self harm. the storyline, characters, and music are AWESOME. however. if you are a casual gamer, celeste will GENIUNELY make you think you are an unintelligent stupid imbecile who doesn't know how to play platformers. first half of the game i REALLY ENJOYED :( but now in the 2nd half every death doesnt feel rewarding anymore. im just TIRED. yea ill try to beat chapter 9 but im not nearly having as much fun as i did chapter 1. maybe this is legit just a skill issue but learning curve for this game increases EXPONENTIALLY"
+    },
+    {
+      "recommendation_id": "232507971",
+      "voted_up": false,
+      "playtime_hours": 30.9,
+      "votes_up": 0,
+      "timestamp": "2026-08-10",
+      "language": "english",
+      "text": "i mean i liked it, the gameplay and music were good... but 20$ for a 3hr game 2d game? Thats rediculous. I dont like the lore also. but thats my problem ig."
+    },
+    {
+      "recommendation_id": "220583425",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 0,
+      "timestamp": "2026-03-13",
+      "language": "english",
+      "text": "got to be the hardest game in the entire universe. calamity mod with infernum on terraria is easier than this game"
+    },
+    {
+      "recommendation_id": "240992457",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 4,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "Controls are not great. The precision is there, but the charachter's momentum and the control mapping both are really unintuitive to me. Most of the deaths were because the character did something that I did not intend for. Sure I could get better, but I tried for a bit and it really felt like fighting the controls rather than the level. I guess it could be worse, but at this point I can't help but measure it against its reputation, and in that framing it is a huge disappointment."
+    },
+    {
+      "recommendation_id": "220640886",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 5,
+      "timestamp": "2026-03-14",
+      "language": "english",
+      "text": "This is precision platforming distilled almost to its barest essentials. For those who enjoy the genre and don't mind repetition, this is probably a dream come true. But you need a lot of skill or a lot of patience (or both) to really extract what this game has to offer. I also think the game's pacing suffers from the addition of the strawberries. They are optional but psychologically hard to ignore. Also, there is usually no payoff for completing each room. Just another room. They come relentlessly, so you do need to enjoy the mechanics for their own sake. I'm glad some people do! I don't."
+    },
+    {
+      "recommendation_id": "222510746",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 3,
+      "timestamp": "2026-04-04",
+      "language": "english",
+      "text": "So far the game looked good and the music is great. But the game doesn't allow the player to put mouse buttons for the keybinds, you cannot even use the menu with your mouse, forcing you to use only your keyboard to navigate the menu's with fairly odd keybinds. Enter for example, isnt the confirm option, but C is. (This can be changed) I've played many games that recommend the user to use a controller with KB&M with little issue, but those games allowed you to map inputs to your mouse, This game does not. This might be useful to know before getting the game."
+    },
+    {
+      "recommendation_id": "227642356",
+      "voted_up": false,
+      "playtime_hours": 39.0,
+      "votes_up": 5,
+      "timestamp": "2026-06-10",
+      "language": "english",
+      "text": "I am not beating the allegations with this one.. Absolute peak, defenitely recommend. Originally was a positive review, however i did the B sides and now I want to kill myself even more than before! Chapter 9 forcing the player to use speedrunner techniques is even worse lmao"
+    },
+    {
+      "recommendation_id": "215793251",
+      "voted_up": false,
+      "playtime_hours": 54.1,
+      "votes_up": 6,
+      "timestamp": "2026-01-12",
+      "language": "english",
+      "text": "DISCLAIMER TO ALL: If you like to complete your games, THIS IS NOT FOR YOU. at the time of posting this review, the 1st level has a completion rate of 70%, AND THE LAST LEVEL HAS A COMPLETION RATE OF 8.5%.Every single time you think that you've sat and suffered through enough gauntlets of the game demanding PERFECTION and nearly surgical level precision from you, you are simply slapped with a \"nice job. Now here's more level to waste your time on. screw you.\" Mind you, that 8.5% completion rate is INCLUDING assist mode completion, since that still allows you to earn achievements. For reference, the rarest ending in DARK SOULS 3, has a completion rate of 15%, with the main ending being up at "
+    },
+    {
+      "recommendation_id": "240366500",
+      "voted_up": false,
+      "playtime_hours": 30.4,
+      "votes_up": 1,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "a lot to say here but my consensus is that if you are a fast learner and emotionally intelligent celeste is going to hold you back from actually playing and enjoying it that much"
+    },
+    {
+      "recommendation_id": "242934791",
+      "voted_up": false,
+      "playtime_hours": 15.6,
+      "votes_up": 0,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "played 6a for 4 times because the game kept crashing midway, had to restart from autosave point. didnt play a 5th time because i saved and quit at each level so that your bugs wont ruin my progress, maybe it has good game design and a rich story but first of all, make sure your program run properly"
+    },
+    {
+      "recommendation_id": "243588190",
+      "voted_up": false,
+      "playtime_hours": 3.4,
+      "votes_up": 0,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "Everyone likes this game, I don't know what to say, in one hand - great soundtrack, nice visuals, good level design, but in the other hand - really hard to aim with stick, weird save system, if this is definition of hard games - sad to hear, because only input make me feel bad. I will revisit review after I will finish it, but I will start 3rd level again (yes, collectibles will be saved, but I need to spend 5-10 minutes to reach room where I left it). Also - more pixelated Celeste inside Celeste. The same mechanics, but more cubic.... And I almost finished it, decided to continue later - and everything from scratch. Great."
+    },
+    {
+      "recommendation_id": "243150490",
+      "voted_up": false,
+      "playtime_hours": 17.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "this game gets so difficult after chapter 9 that it should have a waning that you should refund it"
+    },
+    {
+      "recommendation_id": "242498315",
+      "voted_up": false,
+      "playtime_hours": 3.6,
+      "votes_up": 4,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "DONT BUY IF KEYBOARD ONLY. the only problem i have with the game is keyboard controls are the grabs. I beat chapter 1 and its b side but its pissing me off. I've mapped grab to left shift key (which i also made into the dash key), and the right control key so i can use my other hand for something. but still i have to teach myself about using my other hand to press a keyboard key. and the mouse isn't even used for anything. not even the menu screen. can't they just fix the bad reviews by making a colorblind mode and making the mouse useful???? let me put the grab and dash key on the mouse so i have an easier time doing the precise inputs without having to think about what my hand is doing. yo"
+    },
+    {
+      "recommendation_id": "240659234",
+      "voted_up": false,
+      "playtime_hours": 10.8,
+      "votes_up": 5,
+      "timestamp": "2026-11-20",
+      "language": "english",
+      "text": "i absolutely HATE whoever made this game. i loathe every single scum who had even the SMALLEST idea, or did the least good impactful thing for this game."
+    },
+    {
+      "recommendation_id": "243397309",
+      "voted_up": false,
+      "playtime_hours": 3.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-09",
+      "language": "english",
+      "text": "Not ok because, at chapter 4 I witness the surprise boss-fight thingy and I raged so so hard It made me throw my controller, f**k this chapter..."
+    },
+    {
+      "recommendation_id": "243462520",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 0,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "i will try it again when I can either use a controller or when I feel like trying to rebind the keys because the default control scheme is ass"
+    },
+    {
+      "recommendation_id": "240534262",
+      "voted_up": false,
+      "playtime_hours": 5.8,
+      "votes_up": 1,
+      "timestamp": "2026-11-18",
+      "language": "english",
+      "text": "This game is terrible. 20$ for 5 minutes of fun. It was such a short game and not worth the price. WHY IS IT RATED SO HIGH. please do not buy this game it SUCKS. STEAM DOES NOT GIVE REFUNDS"
+    },
+    {
+      "recommendation_id": "243441232",
+      "voted_up": false,
+      "playtime_hours": 61.4,
+      "votes_up": 0,
+      "timestamp": "2026-12-09",
+      "language": "english",
+      "text": "This game is pure ragebait but you wont stop playing it"
+    },
+    {
+      "recommendation_id": "242882362",
+      "voted_up": false,
+      "playtime_hours": 3.9,
+      "votes_up": 0,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "this game makes me want to die, ive spent 232 hours on this shit and i cant even finish the fucking game"
+    },
+    {
+      "recommendation_id": "240648413",
+      "voted_up": false,
+      "playtime_hours": 23.9,
+      "votes_up": 2,
+      "timestamp": "2026-11-20",
+      "language": "english",
+      "text": "the game gives you a pep talk at the last screen of the last level"
+    },
+    {
+      "recommendation_id": "243241963",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 2,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "Leaf's first words in black souls have a less pedo friendly message than this game"
+    },
+    {
+      "recommendation_id": "242094986",
+      "voted_up": false,
+      "playtime_hours": 44.2,
+      "votes_up": 0,
+      "timestamp": "2026-11-27",
+      "language": "english",
+      "text": "i lost all my data 40 hours in and i had no backups because this games autosave is terrible"
+    },
+    {
+      "recommendation_id": "241839614",
+      "voted_up": false,
+      "playtime_hours": 59.5,
+      "votes_up": 1,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "F**k level 3b. I want to die, I absolutely f**king hate this game."
+    },
+    {
+      "recommendation_id": "243689995",
+      "voted_up": false,
+      "playtime_hours": 415.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-13",
+      "language": "english",
+      "text": "the game is butt dont buy it"
+    },
+    {
+      "recommendation_id": "242020513",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 0,
+      "timestamp": "2026-11-26",
+      "language": "english",
+      "text": "this game is too good so its bad"
+    },
+    {
+      "recommendation_id": "243355378",
+      "voted_up": false,
+      "playtime_hours": 5.9,
+      "votes_up": 0,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "Chapter 4 B-Side made me pibby glitch"
+    },
+    {
+      "recommendation_id": "243625906",
+      "voted_up": false,
+      "playtime_hours": 15.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "super meat boy bfto's this coal"
+    },
+    {
+      "recommendation_id": "240680675",
+      "voted_up": false,
+      "playtime_hours": 24.9,
+      "votes_up": 0,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "im being forced into playing this send help im stuck on farewell"
+    },
+    {
+      "recommendation_id": "240376309",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 2,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "Bad game btw"
+    },
+    {
+      "recommendation_id": "241615445",
+      "voted_up": false,
+      "playtime_hours": 4.2,
+      "votes_up": 0,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "its poop"
+    },
+    {
+      "recommendation_id": "240832528",
+      "voted_up": false,
+      "playtime_hours": 32.8,
+      "votes_up": 0,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "WORST GAME EVER"
+    },
+    {
+      "recommendation_id": "242987719",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-03",
+      "language": "english",
+      "text": "Fucking trash"
+    },
+    {
+      "recommendation_id": "243003759",
+      "voted_up": false,
+      "playtime_hours": 40.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-03",
+      "language": "english",
+      "text": "tjohejsan hopsan alisamans ida jag sugen på review så de blir reviaew haha, NU KÖR VI! (episkt musik i background) (för er som vil ha episk musik rekomendarar ja efterbralla av jockiboi den är SVIIIIN bja.) kapitel 1: käringjävel ja spawn in (also known as jag vaknar til liv) vid start av stor kule (trodde jag men senare kommer HUGE reviel) och ja gå höger o träfa col kvinna som ja hata för hon är elak mot mi och säga typ f*ck u o at jag inte kan gå up på kule. liksom kule är inte svårt så ja gå för bi o säga \"vänta bara kärringjävel\" o gå mot kule. ja snabbt märka: \"wow, inte kule, detta berg\" och bli mistänksam om jag klara eller inte. \"MEN VI GER DET ETT FÖRSÖK\" säga celeste (tror hon het"
+    },
+    {
+      "recommendation_id": "240905778",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 1,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "i want to kms"
+    },
+    {
+      "recommendation_id": "241939293",
+      "voted_up": false,
+      "playtime_hours": 1.0,
+      "votes_up": 0,
+      "timestamp": "2026-11-26",
+      "language": "english",
+      "text": "butt"
+    },
+    {
+      "recommendation_id": "238561606",
+      "voted_up": false,
+      "playtime_hours": 2.1,
+      "votes_up": 2,
+      "timestamp": "2026-10-25",
+      "language": "english",
+      "text": "Controls on gamepad are pure trash. Diagonals are the worst no matter if I use dpad or stick."
+    },
+    {
+      "recommendation_id": "239127359",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 9,
+      "timestamp": "2026-11-01",
+      "language": "english",
+      "text": "This developer is disgusting! Supports terrorism and BDS, so I'll boycott \"Maddy Makes Games Inc\" because they are basically Nazis. I'll never support this developer again and wish I never purchased this game so long ago or wish that I could get a refund. I say this as someone who is not Jewish or Israeli, and this behaviour is repulsive and should not be supported by anyone with a moral compass and goes by ACTUAL facts!"
+    },
+    {
+      "recommendation_id": "215549686",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 1,
+      "timestamp": "2026-01-09",
+      "language": "english",
+      "text": "The latest version of Celeste, v1.4, does not natively support the PS4 DualSense controller, so I had to use an earlier version (1.2.5.0 OpenGL). On the other hand, the game’s accessibility is absurd; it lets you become invincible using game assist, and that’s because they didn’t know how to properly handle the difficulty system. Maybe I’ll play it again in the future, but for now it’s getting refunded."
+    },
+    {
+      "recommendation_id": "217806893",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 3,
+      "timestamp": "2026-02-07",
+      "language": "english",
+      "text": "Actually a firm No on this one, despite wanting to like it, mainly because 80% of its difficulty comes from the game designers making the control inputs/keys deliberately janky and awkward for arbitrary reasons, rather than from anything else. Remapped the keys, and was abruptly 50+% better. Remapped them again to a controller instead of keyboard, another 50+ % better instantaneously. Too much of the difficulty is just the inputs being overly janky, and Celeste having awkward wall-clinging game mechanics. Coming from a play history of other platformers that do inputs and wall clinging better, particularly the all-time goat of a platformer, N++, I just couldn't get into Celeste at an input me"
+    },
+    {
+      "recommendation_id": "223793063",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 3,
+      "timestamp": "2026-04-21",
+      "language": "english",
+      "text": "[h2] You can't set your keybinds to Mouse Buttons/Default controlls are Counter-Intuitive [/h2] i see why people like it, i reccomend you buying this game and refunding if you cant get along with the controlls"
+    },
+    {
+      "recommendation_id": "235594827",
+      "voted_up": false,
+      "playtime_hours": 1.3,
+      "votes_up": 7,
+      "timestamp": "2026-09-19",
+      "language": "english",
+      "text": "Fun for a bit but demands perfection a little too soon. Recommended if you like a punishing experience; I consider it bad game design."
+    },
+    {
+      "recommendation_id": "216024736",
+      "voted_up": false,
+      "playtime_hours": 2.8,
+      "votes_up": 6,
+      "timestamp": "2026-01-15",
+      "language": "english",
+      "text": "Everyone seems to love this game, but... It's not a causal game. The difficulty ramps up to impossible by the second chapter. Music is great though. I play games for the story. I was told that this game has a story... however, there is essentially no story at this point where I can no longer keep up. The comments about being \"narrative driven\" fall short. I am super happy for everyone who can stick it out until the story shows up using their pro twitch skills, but I have been unable to discover anything beyond: \"She wants to climb a mountain, but has some self-doubt\". I don't have 500 hours to spend on the same 5 screens. Every game mechanic they have added starts out cool and then is botche"
+    },
+    {
+      "recommendation_id": "237892218",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 0,
+      "timestamp": "2026-10-17",
+      "language": "english",
+      "text": "The pixel graphics are just too much of an eyesore to look at. I know it's a style certain people appreciate, but this game made me hide all games tagged with Pixel Graphics in the Steam store."
+    },
+    {
+      "recommendation_id": "214479941",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 4,
+      "timestamp": "2025-12-28",
+      "language": "english",
+      "text": "The game looks fun but the controls are tedious and annoying it makes the game unnecessarily difficult. I also dont like the fact that i have to go into completely different rooms to get strawberrys and run all the way back."
+    },
+    {
+      "recommendation_id": "236836417",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 0,
+      "timestamp": "2026-10-04",
+      "language": "english",
+      "text": "I really wanted to like, but I just couldn't get used to the feel of it. It was too difficult."
+    },
+    {
+      "recommendation_id": "219494263",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 4,
+      "timestamp": "2026-03-01",
+      "language": "english",
+      "text": "I said I would give this game three sessions, since I know it's difficult. Three different sessions, haven't enjoyed a second of this game. Maybe it's overly high expectations, maybe it's a skill issue, but considering I've played a ton of geometry dash platforming, I don't think so. Controls are awkward by default, constantly forget which key does what even after a long time. Gameplay is not intuitive either, sometimes it feels like dashing works entirely differently from one time to the next. One of my biggest pet peeves was the computer mode that I found, I assumed it was mandatory to complete the area, nothing told me otherwise. I wasted an hour on optional content, it destroyed the stor"
+    },
+    {
+      "recommendation_id": "234475395",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 3,
+      "timestamp": "2026-09-04",
+      "language": "english",
+      "text": "Certainly quite unique mechanics, however dashing doesn't sit well with me, I used assist, yet my fingers started hurting in turn. Might be skill issue on my part."
+    },
+    {
+      "recommendation_id": "230672515",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 5,
+      "timestamp": "2026-07-17",
+      "language": "english",
+      "text": "how does a game released in 2018 have such have no mouse support for menu's and also no ps4 / ps5 controller glyph support,"
+    },
+    {
+      "recommendation_id": "229718669",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 3,
+      "timestamp": "2026-07-05",
+      "language": "english",
+      "text": "I wish there was a neutral option on Steam for reviews, but honestly, I cannot see what the hype is about on Celeste. The music and atmosphere is done beautifully, but when you get to the core gameplay and it's mechanics, that's where it falls off hard for me. This game is the first one on Steam that I've requested a refund for because of how little fun I had in chapters 1, 2 and the bit of 3 that I did. Coming from both Hollow Knight games, and surprisingly Deltarune Chapter 5, this does not feel good to control at all. Madeline is very heavy and feels like she falls way too fast, and the reliance on the dash makes platforming unnecessarily difficult. Wall Jumping is something that shouldn'"
+    },
+    {
+      "recommendation_id": "237619725",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 0,
+      "timestamp": "2026-10-13",
+      "language": "english",
+      "text": "my controller is ps4 and it work with every game except this game i really hate it"
+    },
+    {
+      "recommendation_id": "225061100",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 0,
+      "timestamp": "2026-05-08",
+      "language": "english",
+      "text": "torture in a bottle I tried to do a simple jump at the start of the game and it took me 3 hours to get over it and the way you do it is so stupid PS-Don't hurt yourself"
+    },
+    {
+      "recommendation_id": "224150722",
+      "voted_up": false,
+      "playtime_hours": 2.8,
+      "votes_up": 1,
+      "timestamp": "2026-04-26",
+      "language": "english",
+      "text": "level is shit whole game is frustrating. if you like platformers you ll like this game"
+    },
+    {
+      "recommendation_id": "229534271",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 0,
+      "timestamp": "2026-07-03",
+      "language": "english",
+      "text": "well it is a hard game and i can't beat it generally not recommended for those who don't like difficult games and pixel graphics"
+    },
+    {
+      "recommendation_id": "215794273",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 4,
+      "timestamp": "2026-01-12",
+      "language": "english",
+      "text": "game seems fine so far, as a game. But the characters are super annoying. Music is annoying, art that isnt the game itself is bad. Holy millenial writing. You can tell the game is made by the most annoying person in the world. Will see if I recommend when I actually get thru the game, would definitely be better if you can just mod out all the above. Game feels like it may be kinda boring in the long run."
+    },
+    {
+      "recommendation_id": "235503140",
+      "voted_up": false,
+      "playtime_hours": 12.4,
+      "votes_up": 5,
+      "timestamp": "2026-09-18",
+      "language": "english",
+      "text": "My friend challenged me to beat it for $50 I died a thousand times without beating it by the end I had a gun to my left and a broken monitor on my right with several bullet holes then I held the gun up to my head before moving it out of the way before firing another shot into my ceiling. WOULD NOT RECCOMEND SUICIDAL VERY BAD!!"
+    },
+    {
+      "recommendation_id": "238038476",
+      "voted_up": false,
+      "playtime_hours": 16.6,
+      "votes_up": 10,
+      "timestamp": "2026-10-18",
+      "language": "english",
+      "text": "The game is an overrated mess. Controls are very clunky and unpredictable, and this is unacceptable for a pixel perfect platformer. Neither stick nor Dpad are really suited for diagonal precise input, so 50% of the time your diagonal dash will become straight and you die, and vice versa. Also you always have to press or toggle specific button to either hold on walls or drop down, and that messes everything up. No other game has this implemented and for a reason. Game [b] frequently crashes [/b] and autosave does only work in specific locations, so if you forget to Save And Quit after every challenge - all you progress will be lost on crash, and this is not a game were you are fine with losin"
+    },
+    {
+      "recommendation_id": "236755373",
+      "voted_up": false,
+      "playtime_hours": 3.8,
+      "votes_up": 8,
+      "timestamp": "2026-10-03",
+      "language": "english",
+      "text": "this is the only game i've ever felt i needed to leave a negative review. why is this overwhelmingly positive? the whole drive of this game is that it's a difficult platformer with a great story, but the story is extremely slow paced and the game makes you trudge through \"difficult\" platforming that's actually just eyeballs hitting your head hitbox by 1 pixel and is totally luck based making you repeat an entire section. i love story games, and i'm all for platformers. but if a story this mediocre and a gameplay loop that is just \"oh cool gimmick for this level!\" i'm not sitting through it to finish a story that hasn't drawn me in in the FIRST HALF of the game. i tried to give it multiple ch"
+    },
+    {
+      "recommendation_id": "237978448",
+      "voted_up": false,
+      "playtime_hours": 13.2,
+      "votes_up": 3,
+      "timestamp": "2026-10-18",
+      "language": "english",
+      "text": "It's a good game. Just overrated AF. Probably has the worst font for reading dialog. Having to re-do levels because you passed an invisible one-way, thus blocking you from collecting a secret is such a pain in this game. Everything else about the game's pretty solid. I like that one singular white-block Mario-3 reference."
+    },
+    {
+      "recommendation_id": "219895091",
+      "voted_up": false,
+      "playtime_hours": 3.2,
+      "votes_up": 2,
+      "timestamp": "2026-03-05",
+      "language": "english",
+      "text": "While a very cute and interesting platformer, i ultimately simply do not enjoy it. If you are into fairly punishing high precision platformers, you will probably have fun, but for most others i doubt it."
+    },
+    {
+      "recommendation_id": "238737921",
+      "voted_up": false,
+      "playtime_hours": 4.0,
+      "votes_up": 2,
+      "timestamp": "2026-10-28",
+      "language": "english",
+      "text": "I completely understand the appeal of this game but it is so difficult for me as to stop being fun and become a chore. The mechanics are great, amazing responsive controls but it just didn't work for me. I recognize and respect the effort of the game developers, but can't give a positive review. This is a completely subjective review though. I want games like this to succeed."
+    },
+    {
+      "recommendation_id": "238242264",
+      "voted_up": false,
+      "playtime_hours": 7.0,
+      "votes_up": 1,
+      "timestamp": "2026-10-21",
+      "language": "english",
+      "text": "when my game doesn't crash on chapter 6 because it runs out of memory: 10/10 when my game crashes on chapter because it runs out of memory -10/10 i want a refund the evil madeline is too long withouth saves waste of 4.74$"
+    },
+    {
+      "recommendation_id": "239974543",
+      "voted_up": false,
+      "playtime_hours": 13.1,
+      "votes_up": 3,
+      "timestamp": "2026-11-11",
+      "language": "english",
+      "text": "i did not have fun playing this game, its my first time playing this type of game, and it made me realize that i hate it very much, fastest uninstall of my life."
+    },
+    {
+      "recommendation_id": "216123621",
+      "voted_up": false,
+      "playtime_hours": 18.9,
+      "votes_up": 2,
+      "timestamp": "2026-01-17",
+      "language": "english",
+      "text": "I really wanted to like this game, even playing it to completion hoping it would grasp me. Instead each level I was hoping to end sooner The puzzles are challenging, but mainly in platforming way, once you solve the problem it just becomes frustrating. The controls are also a bit clunky. Story is a bit generic On the bright side the art is gorgeous and the music is engaging it's not bad game, just not for me"
+    },
+    {
+      "recommendation_id": "213994883",
+      "voted_up": false,
+      "playtime_hours": 3.1,
+      "votes_up": 8,
+      "timestamp": "2025-12-23",
+      "language": "english",
+      "text": "If you are hardcore into platforming games, this is probably for you, otherwise stay away. I liked Hollow Knight, Symphony of Night, Super Meat Boy, but can't enjoy this. Somehow the controls feel both precise and very limiting. While in Super Meat Boy you could adjust your speed/angle/height of the jump, navigate very easily in mid air here you are very limited. Can only jump in the 8 gamepad directions, which is very annoying if you want to use a stick, as it will just shove you in the closest direction. Dashes are also very quick, so it was a bit difficult to follow where I even was going after dashing. The story isn't interesting to me. Some mental health, some bla bla bla. This is a pla"
+    },
+    {
+      "recommendation_id": "226560731",
+      "voted_up": false,
+      "playtime_hours": 11.7,
+      "votes_up": 0,
+      "timestamp": "2026-05-27",
+      "language": "english",
+      "text": "Not a platformer player Not recommended due to insane hitboxes that sometimes got me to repeat one level 150 times, not a very pleasant experience Yet beautiful music with whimsical story, but gameplay matters"
+    },
+    {
+      "recommendation_id": "235816329",
+      "voted_up": false,
+      "playtime_hours": 3.6,
+      "votes_up": 4,
+      "timestamp": "2026-09-22",
+      "language": "english",
+      "text": "No secondary system (loadout, resource management, combat options) to engage with alongside the movement itself. Ended up feeling too simple and understimulating Many rooms lock you out of backtracking once you commit, which actively fights against wanting to explore or grab everything available before moving on. The permanent, visible death counter undercuts the game's own stated philosophy that dying shouldn't carry weight — if the intent was really \"frictionless, no judgment,\" a trackable, comparable number contradicts that outright The dialogue's vocalization sound became a genuine headache trigger, which killed engagement with the story on top of everything else. The difficulty wasn't s"
+    },
+    {
+      "recommendation_id": "215604979",
+      "voted_up": false,
+      "playtime_hours": 12.6,
+      "votes_up": 2,
+      "timestamp": "2026-01-10",
+      "language": "english",
+      "text": "Clever platforming, but clunky controls make long platforming sequences in later chapters annoying rather than satisfying."
+    },
+    {
+      "recommendation_id": "225946803",
+      "voted_up": false,
+      "playtime_hours": 9.4,
+      "votes_up": 2,
+      "timestamp": "2026-05-19",
+      "language": "english",
+      "text": "Thank God for assist mode otherwise I would have quit this game ages ago. Not sure what the rave reviews are about. Clearly people love pain. Edit: okay, played through with assist mode and the story is pretty cool. But my goodness, it's a lot of work to get through the platforming. If platforming is your thing then go for it but this game is not for me."
+    },
+    {
+      "recommendation_id": "216074531",
+      "voted_up": false,
+      "playtime_hours": 5.8,
+      "votes_up": 8,
+      "timestamp": "2026-01-16",
+      "language": "english",
+      "text": "It started out as an interesting and fun climbing game but quickly devolved into a puzzle platformer with boss battles that go on forever and really annoying mechanics. The story is horrible and is so on the nose with everything that it's just agonizing to read. Game would have been 100x better if no one ever talked and the story was just told visually."
+    },
+    {
+      "recommendation_id": "234167815",
+      "voted_up": false,
+      "playtime_hours": 3.6,
+      "votes_up": 4,
+      "timestamp": "2026-08-31",
+      "language": "english",
+      "text": "the game looks amazing i love the storytelling but using a keyboard is something the devil wont even try"
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Celeste and TowerFall have delisted from Xbox's digital storefronts to support BDS boycott",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1847920302243072",
+      "snippet": "Earlier this month, Big Walk developer House House explained why their co-op puzzle adventure wouldn't be available for sale on Xbox: Microsoft's gaming division is a priority target of the the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, which names the tech giant in general as a pressure target alongside Google, Amazon, and a ho"
+    },
+    {
+      "source": "steam_news",
+      "title": "Celeste and TowerFall have been removed from the Xbox store in a move to \"support the BDS boycott\" against Microsoft",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1847920302236017",
+      "snippet": "It's a good day to love Celeste! Earlier today it was discovered that Celeste had been removed from the Xbox Store while it remained on the PlayStation and Nintendo digital storefronts. Now, as shared by the game's co-creator Maddy Thorson, it's been confirmed that both Celeste and TowerFall were removed from store expressly in support of the BDS c"
+    },
+    {
+      "source": "steam_news",
+      "title": "PC Game Pass takes a fresh blow with eight big losses, including Crusader Kings 3",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1838407329263782",
+      "snippet": "Eight more games will leave PC Game Pass at the end of July, including heavy hitters CK3, Mount and Blade 2, Rain World, and Whiskerwood. Read the full story on PCGamesN: PC Game Pass takes a fresh blow with eight big losses, including Crusader Kings 3"
+    }
+  ]
+}

@@ -1,0 +1,1510 @@
+{
+  "appid": 1623730,
+  "name": "Palworld",
+  "achievements_bundle": {
+    "appid": 1623730,
+    "name": "Palworld",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie",
+      "RPG"
+    ],
+    "release_date": "9 Jul, 2026",
+    "short_description": "Fight, farm, build and work alongside mysterious creatures called &quot;Pals&quot; in this completely new multiplayer, open world survival and crafting game!",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+    "schema_source": "community_fallback",
+    "total_achievements": 75,
+    "achievements": [
+      {
+        "api_name": "Pal_Achievement_6",
+        "display_name": "Beginning of the Legend",
+        "description": "Caught your first Pal",
+        "percent": 92.5,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_7",
+        "display_name": "Newbie Pal Tamer",
+        "description": "Caught 10 kinds of Pals",
+        "percent": 81.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_8",
+        "display_name": "Intermediate Pal Tamer",
+        "description": "Caught 20 kinds of Pals",
+        "percent": 76.2,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_1",
+        "display_name": "Hillside Sovereign",
+        "description": "Defeated Zoe & Grizzbolt",
+        "percent": 73.0,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_9",
+        "display_name": "Skilled Pal Tamer",
+        "description": "Caught 50 kinds of Pals",
+        "percent": 62.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_2",
+        "display_name": "Forest Sovereign",
+        "description": "Defeated Lily & Lyleen",
+        "percent": 51.1,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_10",
+        "display_name": "Seasoned Pal Tamer",
+        "description": "Caught 90 kinds of Pals",
+        "percent": 45.2,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_40",
+        "display_name": "Freshman Surveyor",
+        "description": "Found 10 new areas",
+        "percent": 45.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_17",
+        "display_name": "Inhuman Act",
+        "description": "Caught a Human",
+        "percent": 41.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_4",
+        "display_name": "Volcano Sovereign",
+        "description": "Defeated Axel & Orserk",
+        "percent": 40.2,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_55",
+        "display_name": "Rookie Pal Slayer",
+        "description": "Obtained 5 Pal Bounty Tokens",
+        "percent": 39.4,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_3",
+        "display_name": "Desert Sovereign",
+        "description": "Defeated Marcus & Faleris",
+        "percent": 36.0,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_41",
+        "display_name": "Junior Surveyor",
+        "description": "Found 30 new areas",
+        "percent": 35.7,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_5",
+        "display_name": "Astral Sovereign",
+        "description": "Defeated Victor & Shadowbeak",
+        "percent": 32.0,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_27",
+        "display_name": "Conqueror of the Sea",
+        "description": "Seized the Oil Rig",
+        "percent": 29.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_52",
+        "display_name": "Successful Infiltration",
+        "description": "Cleared 1 enemy faction base",
+        "percent": 29.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_56",
+        "display_name": "Alpha Pal Slayer",
+        "description": "Obtained 20 Pal Bounty Tokens",
+        "percent": 28.1,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_30",
+        "display_name": "Iron Heart",
+        "description": "Crafted 10,000 ingots",
+        "percent": 27.8,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_43",
+        "display_name": "Predator Hunter",
+        "description": "Defeated a Predator Pal",
+        "percent": 27.5,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_18",
+        "display_name": "Legendary Celestial Dragon",
+        "description": "Caught a Jetragon",
+        "percent": 27.4,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_21",
+        "display_name": "Legendary Steed of Ice",
+        "description": "Caught a Frostallion",
+        "percent": 25.6,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_13",
+        "display_name": "Blossom Sovereign",
+        "description": "Defeated Saya & Selyne",
+        "percent": 25.3,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_11",
+        "display_name": "Twilight Siren",
+        "description": "Defeated a summoned Bellanoir",
+        "percent": 24.8,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_42",
+        "display_name": "Senior Surveyor",
+        "description": "Found 70 new areas",
+        "percent": 23.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_35",
+        "display_name": "Pal Labor Student",
+        "description": "Completed 10 Pal Labor Research projects",
+        "percent": 23.5,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_38",
+        "display_name": "Novice Pal Dispatcher",
+        "description": "Undertook 10 Pal Expeditions",
+        "percent": 23.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_15",
+        "display_name": "Exceptional Pal Tamer",
+        "description": "Caught 140 kinds of Pals",
+        "percent": 23.0,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_19",
+        "display_name": "Holy Knight of Legend",
+        "description": "Caught a Paladius",
+        "percent": 22.2,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_20",
+        "display_name": "Dark Knight of Legend",
+        "description": "Caught a Necromus",
+        "percent": 22.0,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_32",
+        "display_name": "Feybreak Sovereign",
+        "description": "Defeated Bjorn & Bastigor",
+        "percent": 20.8,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_24",
+        "display_name": "All for One",
+        "description": "Maximized the rank of a Pal",
+        "percent": 20.7,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_51",
+        "display_name": "Best Friends Forever",
+        "description": "Reached Trust level 10 with a Pal",
+        "percent": 18.8,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_16",
+        "display_name": "Overhunting",
+        "description": "Caught 1000 Pals",
+        "percent": 18.0,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_12",
+        "display_name": "Eclipsed Siren",
+        "description": "Defeated a summoned Bellanoir Libero",
+        "percent": 17.4,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_39",
+        "display_name": "Elite Pal Dispatcher",
+        "description": "Undertook 20 Pal Expeditions",
+        "percent": 16.9,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_72",
+        "display_name": "Sunreach Sovereign",
+        "description": "Defeated Auri & Shaolong",
+        "percent": 16.3,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_73",
+        "display_name": "Legendary Ocean King",
+        "description": "Caught a Panthalus",
+        "percent": 16.0,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_45",
+        "display_name": "Novice Angler",
+        "description": "Reeled in 10 Pals",
+        "percent": 16.0,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_69",
+        "display_name": "Meddling With Mutation",
+        "description": "Mutated a Pal for the first time",
+        "percent": 15.9,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_74",
+        "display_name": "To the World Tree",
+        "description": "Set foot within the World Tree",
+        "percent": 15.7,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_48",
+        "display_name": "Lunker Hunter",
+        "description": "Reeled in 1 Lunker",
+        "percent": 15.5,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_36",
+        "display_name": "Pal Labor Researcher",
+        "description": "Completed 30 Pal Labor Research projects",
+        "percent": 14.8,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_29",
+        "display_name": "Sphere Craftsman",
+        "description": "Crafted 2,000 spheres",
+        "percent": 14.3,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_14",
+        "display_name": "Incarnation of the Eternal Flame",
+        "description": "Defeated a summoned Blazamut Ryu",
+        "percent": 14.0,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_25",
+        "display_name": "Voice of Resentment",
+        "description": "Maximized the rank of 5 Pals",
+        "percent": 13.8,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_49",
+        "display_name": "Silver Champ",
+        "description": "Reached Silver Rank in the Arena",
+        "percent": 12.3,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_26",
+        "display_name": "Senior Adventurer",
+        "description": "Cleared 20 dungeons",
+        "percent": 11.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_75",
+        "display_name": "Savior of Palpagos",
+        "description": "Defeated Astralym",
+        "percent": 11.1,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_23",
+        "display_name": "Palpagos Guru",
+        "description": "Obtained 50 Lifmunk Effigies",
+        "percent": 11.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_54",
+        "display_name": "A Nose for Treasure",
+        "description": "Found 5 treasures with Treasure Maps",
+        "percent": 10.3,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_31",
+        "display_name": "Blood and Iron",
+        "description": "Crafted 20,000 ammo",
+        "percent": 10.3,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_46",
+        "display_name": "Seasoned Angler",
+        "description": "Reeled in 30 Pals",
+        "percent": 10.0,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_70",
+        "display_name": "Hidden Potential",
+        "description": "Awakened a Pal for the first time",
+        "percent": 8.8,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_33",
+        "display_name": "Invader from Space",
+        "description": "Defeated a summoned Xenolord",
+        "percent": 8.7,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_37",
+        "display_name": "Pal Labor Professor",
+        "description": "Completed 70 Pal Labor Research projects",
+        "percent": 7.4,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_44",
+        "display_name": "No-Fly Zone",
+        "description": "Defeated Attack Chopper",
+        "percent": 7.1,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_47",
+        "display_name": "Veteran Angler",
+        "description": "Reeled in 50 Pals",
+        "percent": 7.0,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_53",
+        "display_name": "Unstoppable Streak",
+        "description": "Cleared 10 enemy faction bases",
+        "percent": 6.4,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_57",
+        "display_name": "King of Salvation",
+        "description": "Defeated a summoned Hartalis",
+        "percent": 6.1,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_34",
+        "display_name": "Palpagos Guardian",
+        "description": "Obtained 100 Lifmunk Effigies",
+        "percent": 5.5,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_28",
+        "display_name": "Champion of the Palpagos Islands",
+        "description": "Defeated 6 tower bosses in Hard Mode",
+        "percent": 4.0,
+        "hidden": true
+      },
+      {
+        "api_name": "Pal_Achievement_67",
+        "display_name": "Island Traveler",
+        "description": "Obtained 4 Relaxaurus Effigies",
+        "percent": 3.8,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_66",
+        "display_name": "Forest Traveler",
+        "description": "Obtained 4 Lunaris Effigies",
+        "percent": 3.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_65",
+        "display_name": "World Tree Guru",
+        "description": "Obtained 20 Cattiva Effigies",
+        "percent": 3.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_64",
+        "display_name": "Sunreach Guru",
+        "description": "Obtained 20 Depresso Effigies",
+        "percent": 2.9,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_68",
+        "display_name": "World Traveler",
+        "description": "Obtained 4 Yakumo Effigies",
+        "percent": 2.2,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_22",
+        "display_name": "Trail of the Castaway",
+        "description": "Obtained 40 Notes",
+        "percent": 2.2,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_62",
+        "display_name": "Sakurajima Guru",
+        "description": "Obtained 20 Herbil Effigies",
+        "percent": 2.1,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_60",
+        "display_name": "Desert Guru",
+        "description": "Obtained 20 Munchill Effigies",
+        "percent": 1.7,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_61",
+        "display_name": "Snowy Mountain Guru",
+        "description": "Obtained 20 Rooby Effigies",
+        "percent": 1.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_59",
+        "display_name": "Volcano Guru",
+        "description": "Obtained 20 Pengullet Effigies",
+        "percent": 1.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_58",
+        "display_name": "Forest Guru",
+        "description": "Obtained 20 Lamball Effigies",
+        "percent": 1.6,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_63",
+        "display_name": "Feybreak Guru",
+        "description": "Obtained 20 Tanzee Effigies",
+        "percent": 1.4,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_50",
+        "display_name": "Arena Champion",
+        "description": "Reached Master Rank in the Arena",
+        "percent": 1.2,
+        "hidden": false
+      },
+      {
+        "api_name": "Pal_Achievement_71",
+        "display_name": "Arena Legend",
+        "description": "Reached legend rank in the arena",
+        "percent": 0.7,
+        "hidden": false
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "231641320",
+      "voted_up": false,
+      "playtime_hours": 48.0,
+      "votes_up": 126,
+      "timestamp": "2026-07-30",
+      "language": "english",
+      "text": "I post a negative review simply to get the attention of the developers if possible. This game is great. But it is heavily held back by one fact. It discourages using unique pals and teams and discourages the use of pals found earlier in the game. I chose to level up one of my favorite pals, Grizzbolt. He is currently 4 stars and fully upgraded in all of his stats. He has higher attack, defense, and health then my legendary pals. Yet he doesn't do nearly as well as a zero star legendary pal who has lower stats. That doesn't make any sense to me. Stats should reflect their overall power level. I feel forced to switch out my team for legendary pals because the game naturally favors them. This t"
+    },
+    {
+      "recommendation_id": "237249444",
+      "voted_up": false,
+      "playtime_hours": 91.8,
+      "votes_up": 45,
+      "timestamp": "2026-10-09",
+      "language": "english",
+      "text": "I will try to be as fair as possible with my review of Palworld. I have put around 93 hours into this game and completed it from start to finish. The reason I am giving this game a Don't Recommend is that I feel it is only about 75% of the way toward being finished and properly polished. If you had asked me during my first 40 hours with this game, I would have said yes, I absolutely recommend it. I genuinely enjoyed my time with Palworld. Catching Pals, exploring the world, building up your base, and unlocking new technology make for a great gameplay loop. There is a reason I put 93 hours into it. However, somewhere around the 50-hour mark, that enjoyment started to wear off, and I found mys"
+    },
+    {
+      "recommendation_id": "213522455",
+      "voted_up": false,
+      "playtime_hours": 195.8,
+      "votes_up": 35,
+      "timestamp": "2025-12-17",
+      "language": "english",
+      "text": "I had a lot of fun with Palworld up to around level 50. Early on, the game is genuinely enjoyable, with a strong sense of discovery, progression, and experimentation that kept me engaged. Exploring the world, catching new Pals, and building up my base felt rewarding and fresh. However, after that point, the experience started to shift. What was once about fun and discovery slowly turned into a game clearly designed for players willing to sink 300+ hours into it just to reach the end unless you resort to cheating. The grind becomes excessive and, in my opinion, unnecessary. Progression slows dramatically, and much of the late-game content feels padded rather than meaningful. That said, Palwor"
+    },
+    {
+      "recommendation_id": "243036365",
+      "voted_up": false,
+      "playtime_hours": 73.2,
+      "votes_up": 26,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "It's just okay, its addictive but very shallow and repetetive, kind of feels like they know very well how to keep a steady dopamine drip on the whole time. Finished the game feeling very unsatisfied. Artificial grinds, weak survival aspects, terrible AI, snooze fest dialogue and more. Cool concept but it lacks creativity, they just kind of took many things from different games and shoved it in the game. The trailer sure did make the game look magical but you get in and after some time you see that its so empty."
+    },
+    {
+      "recommendation_id": "235884424",
+      "voted_up": false,
+      "playtime_hours": 203.2,
+      "votes_up": 35,
+      "timestamp": "2026-09-23",
+      "language": "english",
+      "text": "On a Palworld dedicated server, `bAutoResetGuildNoOnlinePlayers` is `True` and `AutoResetGuildNoOnlinePlayers` is `72` by default. That means if nobody in your guild logs in for 72 hours, the server can delete all your structures and base Pals. Three days. But the bigger issue is not even the length of the timer. For a game built around collecting Pals, building bases, and investing hours into progression, automatically wiping that progress simply because a guild has been inactive makes no sense. People have jobs, travel, emergencies, and lives outside the game. Taking a short break should not put hours of progress at risk. Until this is reconsidered, I cannot recommend the game."
+    },
+    {
+      "recommendation_id": "236959493",
+      "voted_up": false,
+      "playtime_hours": 48.5,
+      "votes_up": 18,
+      "timestamp": "2026-10-05",
+      "language": "english",
+      "text": "It starts out great, but this game suffers from becoming an enormously repetitive grind fest as you go on. If you love that, perfect. If you want a game to respect your time, avoid it."
+    },
+    {
+      "recommendation_id": "233867681",
+      "voted_up": false,
+      "playtime_hours": 34.2,
+      "votes_up": 20,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "Palworld starts out as a genuinely enjoyable experience. The early game feels fresh, creative, and full of energy. The open world is fun to explore, the environments feel alive, and catching new Pals is exciting. The survival mechanics are simple but satisfying, and the base building system gives you a sense of progress without overwhelming you. For a while, the game strikes a perfect balance between exploration, crafting, and discovery. You feel like you are constantly moving forward, unlocking new Pals, expanding your base, and learning new systems. The early hours are easily the strongest part of the game. As you push deeper into the crafting system, the experience begins to change. The m"
+    },
+    {
+      "recommendation_id": "230979337",
+      "voted_up": false,
+      "playtime_hours": 116.7,
+      "votes_up": 78,
+      "timestamp": "2026-07-21",
+      "language": "english",
+      "text": "If Palworld was still in early access, the current level of development would be justified. I'm sure it would be a game of all times if it spent a couple more years in the oven. Sadly, from what I've read, the developer doesn't plan on anything beyond fixing bugs and polishing the game, so I guess it's safe not to expect any massive reworks in the future. My review is an honest compilation of my first impressions of the base game (no mods, Hard difficulty). [h2]Content for the sake of content[/h2] There is a difference between \"an optional mechanic\" and \"unnecessary content bloat\". I'd rather have a game with polished core gameplay than dilute it with every idea it can reach without much con"
+    },
+    {
+      "recommendation_id": "234859758",
+      "voted_up": false,
+      "playtime_hours": 73.1,
+      "votes_up": 18,
+      "timestamp": "2026-09-09",
+      "language": "english",
+      "text": "What if in minecraft each peice of iron gear took 150 iron to make and needed to be crafted on an iron crafting table which also takes 150 iron to make and each ingot needs to be smelted in the new furnace that takes 150 coal to make and each ingot takes 10 minites each to smelt on average because the furnace can just stop smelting if it feels like it Ive just been playing regular pokemon watching turn based combat play out because Im using way worse gear than the game expects me to have even after many hours of grinding and trying to optimize my base The pals and fights and guns are all really cool which is why I have so many hours but Im missing out on a large chunk of the fun which is fig"
+    },
+    {
+      "recommendation_id": "233760981",
+      "voted_up": false,
+      "playtime_hours": 104.8,
+      "votes_up": 25,
+      "timestamp": "2026-08-26",
+      "language": "english",
+      "text": "This is largely a neutral review. So, you saw the youtube videos, the jokes, memes, artwork and so on. Here are the things you wouldn't know by now. * If you played craftopia this is largely the same game. In fact I seemed to even recognize some of the assets. Though most people haven't ever heard of craftopia. * This is not a chill game. It can be very brutal andexhausting. * Base building is not optional. The game strongly forces you to settle down somewhere, and then babysit this tiny piece of land cramming more and more machinery and harvesting more resources for it. * Speaking of which, I played base building (factorio, satisfactory, conan exiles, space engineers, no man's sky, and othe"
+    },
+    {
+      "recommendation_id": "238407841",
+      "voted_up": false,
+      "playtime_hours": 16.1,
+      "votes_up": 22,
+      "timestamp": "2026-10-23",
+      "language": "english",
+      "text": "After relatively positive first impressions, the longer I played the more they faded away. Game is too grindy. Catching pals, getting resources and crafting all feel like tremendously tedious tasks. You will especially feel it after leveling slows to a crawl. And don't get me started on crafting itself. The resources needed are ridiculous. To make a single handgun you need 62 ingots. 62! Managing pals is a pain. Pals themselves have awful pathfinding - don't build their beds or food baskets in the interiors because they will get stuck in the doors unless they're really small. Glitches related to pathfinding are plenty. But probably the biggest issue is the exploration. For a game that puts s"
+    },
+    {
+      "recommendation_id": "228402887",
+      "voted_up": false,
+      "playtime_hours": 13.4,
+      "votes_up": 103,
+      "timestamp": "2026-06-20",
+      "language": "english",
+      "text": "Clunky, messy game. It tries to do a bit of everything to see what sticks and ends up trying to please everyone. I don't understand why it's rated overwhelmingly positive. Maybe it's because it's a \"Pokemon\" or because people like the anti-Nintendo angle. Either way, it feels like a game with no soul. Its the definition of a TikTok game, packed with features and constant stimulation, but with nothing that really stands out or feels memorable. Just a lot of stuff thrown together. And I think it wont change a single bit after the early access. it will be the same game but with more content."
+    },
+    {
+      "recommendation_id": "235203498",
+      "voted_up": false,
+      "playtime_hours": 125.6,
+      "votes_up": 11,
+      "timestamp": "2026-09-13",
+      "language": "english",
+      "text": "i want to like this game, because i did enjoy the majority of it (first 7-ish towers) but after that point the game becomes just a big slog this game expects you to know what to do at every part, how to optimize pals to get work done efficiently, and which resources you should farm at any given point. i've played this game once or twice throughout early access and knowing how work suitabilities/work speeds help things along made my playthrough much better. i have fun making pals that are SUPER good at specific tasks around the base! but once you get in the endgame, you will REGRET never having set up ranches for every type of material ever. constantly running out of materials and either need"
+    },
+    {
+      "recommendation_id": "237958710",
+      "voted_up": false,
+      "playtime_hours": 40.9,
+      "votes_up": 14,
+      "timestamp": "2026-10-17",
+      "language": "english",
+      "text": "I really want to like this game, and it's great for the first 20-30ish hours and then the cracks start to show. Below I will lay out my complaints: *The game gets REALLY grindy as you go on, with no real good way to automate things (you still have to choose what you want to make and the pals will stop working until you do) *The base building system is terrible, if you're like me and love Valheim style building this ain't it *The AI is absolutely atrocious, especially when fighting near a base as buildings, workstations etc just don't exist to the AI and they will endlessly run into walls, float around, glitch through things. Good luck getting your pal to actually fight in these areas as 90% "
+    },
+    {
+      "recommendation_id": "230122350",
+      "voted_up": false,
+      "playtime_hours": 120.6,
+      "votes_up": 127,
+      "timestamp": "2026-07-10",
+      "language": "english",
+      "text": "Doesn't work on non en-US keyboards Keys not bindable in the UI, most of them are hardcoded Input.ini ignored by the game The year is 2026 and somehow all these modern games (looking at you Grounded 1&2) have these issues that were already solved in the 90s by real PC devs Edit: There is a mod to make this game playable for AZERTY and ESDF gamers on Nexusmods"
+    },
+    {
+      "recommendation_id": "230142543",
+      "voted_up": false,
+      "playtime_hours": 4.2,
+      "votes_up": 110,
+      "timestamp": "2026-07-10",
+      "language": "english",
+      "text": "Game severely lacking optimization on AMD GPU's. It is a shame for such a good game, but I shouldn't get 45 FPS in fights with my 9070XT. It feels like playing a game on PS4 with 30FPS. Also UI is still too raw for a 1.0 release. The main issue is the lack of optimization for AMD hardware. I find it utterly disappointing and unbelievable in 2026. I can't recommend this game, unless they bring optimization for AMD GPU's. I will try to continue playing. Edit: I am currently away from my PC, that's why I can't try any of these fixes. But I see all of your comments. Thank you for all the meaningful advices. I am also completely fine with trolling comments, but this review will surely help others"
+    },
+    {
+      "recommendation_id": "230967244",
+      "voted_up": false,
+      "playtime_hours": 54.5,
+      "votes_up": 144,
+      "timestamp": "2026-07-21",
+      "language": "english",
+      "text": "A Brilliant Gameplay Loop Trapped in an \"Asset Soup\" Palworld’s official 1.0 release delivers massive amounts of content, but its severe lack of visual cohesion and heavy reliance on store-bought assets prevent it from feeling like a truly finished product, which is the main reason I decided to buy the game thinking in a more polished experience. The good: Under the hood, Palworld remains an incredibly addictive and well-executed survival and monster-taming hybrid. The 100+ unique Pals, their charming animations, and the progression loop of base-building, resource farming, breeding and automated crafting are genuinely fun. The bad: Despite shedding its Early Access label, the game suffers fr"
+    },
+    {
+      "recommendation_id": "230218029",
+      "voted_up": false,
+      "playtime_hours": 64.1,
+      "votes_up": 117,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "This game offers no challenge and is mostly a time sink. You cant get around battles by being clever, because every one of them is a stat check and bosses have a hard time limit that just kills you. You can tweak your chances with type advantage, but theres no clever strategy, you couldnt pull off a \"beating pokemon emeral when every enemy is level 100\" stuff. Base automation is alluring until you realize that theres a lot of repetitive tasks that you are stuck with always doing. Theres never a factorio style production chain that just spits out the finished product. Also gameplay like, lets capture 64 identical pals to throw into the meatgrinder to make one pals stronger just isnt it. Thats"
+    },
+    {
+      "recommendation_id": "230161509",
+      "voted_up": false,
+      "playtime_hours": 134.6,
+      "votes_up": 245,
+      "timestamp": "2026-07-10",
+      "language": "english",
+      "text": "Disappointing 1.0 Release The devs took a very strange direction with the game. They decided to keep adding tons of content until it became extremely bloated instead of fixing core issues. - The open world still feels dead and empty. - The base building is abysmal. - The movement and animations are janky/unpolished. - The combat mechanics lack any form of depth (the only interesting thing is certain Pals passive abilities) - After 2 years the game is still horribly optimized. Loading screens take forever and graphics are decent at best. - Most of the game is unnecessarily grindy and takes out any kind of \"fun\" there is. This game had a lot of potential. It was pretty fun in early access, but"
+    },
+    {
+      "recommendation_id": "230168254",
+      "voted_up": false,
+      "playtime_hours": 8.6,
+      "votes_up": 76,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "fix the tutorials so that they can detect if you have done something already. I am 3 or 4 steps ahead of the tutorial but because the tutorial is too stupid to know I have done them already I have to redo all the steps just to check its boxes or else it constantly pesters me to do something I already did.... Its been how many years and this still has not been addressed.... If you don't want new people to get pissed off and leave in the first 5 minutes of the game fix this!"
+    },
+    {
+      "recommendation_id": "235161115",
+      "voted_up": false,
+      "playtime_hours": 298.4,
+      "votes_up": 7,
+      "timestamp": "2026-09-13",
+      "language": "english",
+      "text": "This was a really fun game for a while, but there is a glitch that deletes all your pal spheres from your inventory so you cannot catch any pals or proceed in the game. This glitch has made it impossible for me to continue my game and I'm really disappointed. There's been no fix for two years. I know this because the only discussion about it was on an old reddit post from two years ago. They wont fix it so there's no point for me. It was totally worthwhile up until that point. And I know what you're thinking \"that wont happen to me\", but you just never know.. Pros: Fun little game Cons: Glitchy"
+    },
+    {
+      "recommendation_id": "222712122",
+      "voted_up": false,
+      "playtime_hours": 34.5,
+      "votes_up": 66,
+      "timestamp": "2026-04-07",
+      "language": "english",
+      "text": "They're silencing players just for talking about body type A/B aka Male and Female. I'm not a \"body type 2/B.\" I'm a Woman. A Female. Biology isn’t bigotry. Quit censoring people for stating basic reality."
+    },
+    {
+      "recommendation_id": "233922466",
+      "voted_up": false,
+      "playtime_hours": 128.6,
+      "votes_up": 10,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "[h1]90% Achievements Done: A Masterpiece Ruined by Lazy, Disrespectful End-Game Scaling[/h1] I have supported Palworld since day one of Early Access, invested hundreds of hours, and truly love this game. The Sakurajima 1.0 update brought a lot of amazing content and great base automation. But as a dedicated fan who reached the absolute end-game (Level 80) and achieved 100% min-maxing, the final 10% of the game feels like a massive slap in the face to the entire loyal community. [b]The core issue is that the developers chose the laziest way possible to balance the end-game: by artificially erasing player progression.[/b] I spent dozens of hours grandmaster-fishing at the World Tree and grindi"
+    },
+    {
+      "recommendation_id": "230736658",
+      "voted_up": false,
+      "playtime_hours": 50.7,
+      "votes_up": 16,
+      "timestamp": "2026-07-18",
+      "language": "english",
+      "text": "This game is a very depend if you are in to the mid game stall and grind for end-game. TLDR : unless you love the MMO-ish grind you will hate this game after just a several hours. ----------------------------------------------------------------------------------------- The game balance and progression is very much out of whack. it felt like the dev just let his kids sprinkle random thing here and there all over the map. First thing first. The first impression is very confusing. After you done creating a character, you are greeted with a a cutscene showing you opening your eyes after being wash ashore then cut to the starting point inside a castle ruin. no explanation no backstory no. This is"
+    },
+    {
+      "recommendation_id": "230373947",
+      "voted_up": false,
+      "playtime_hours": 75.1,
+      "votes_up": 11,
+      "timestamp": "2026-07-13",
+      "language": "english",
+      "text": "I would like to give this game a positive review but as a support player who values player interaction and synergy, this game falls immensely short. The game ultimately feels like a psudo-multiplayer. Beyond just collecting resources, and adding damage to a party, there is no reason to actually be in a party or guild together. Non the of the skills of the player or pals interact or affect each other, and the objectives don't share. There is this invisible wall that constantly gets in the way of feeling like a true party and not just a ride along like No-Mans-Sky. What do I mean by this? Some examples. Lets say you are freezing, and your buddy has a fire pal out, you get zero benefit standing"
+    },
+    {
+      "recommendation_id": "230840235",
+      "voted_up": false,
+      "playtime_hours": 32.8,
+      "votes_up": 67,
+      "timestamp": "2026-07-19",
+      "language": "english",
+      "text": "I first played Palworld right after it released on Steam in early access. I enjoyed it, but it played, looked and felt like an early access title. Now, more than 2 years later, I came back for the 1.0 release. And it still plays, looks and feels like an early access title... At the same time, I think that Palwold could be an amazing game, if only the devs focused on polishing the current features, instead of adding flashy new mechanics that don't address the core issues of the gameplay loop. It all starts with the lack of in-game information and poor telegraphing. Palworld is a \"wiki always in the background\" type of game. The numerous upgrade systems and tiers of items, paired with a simpli"
+    },
+    {
+      "recommendation_id": "230560762",
+      "voted_up": false,
+      "playtime_hours": 157.7,
+      "votes_up": 5,
+      "timestamp": "2026-07-15",
+      "language": "english",
+      "text": "I got over 150 hours out of Palworld, so there's definitely a lot to enjoy. The world is fun to explore, there's plenty to do, and the progression is satisfying for a long time. Unfortunately, the endgame is where the experience falls apart for me. The biggest issue is base automation. The game encourages you to build multiple automated bases across the map, but in my experience the AI slows down or stops working properly when you're too far away. My ranches and production lines work great while I'm standing there, but as soon as I leave, production drops dramatically. That makes building multiple specialized bases feel largely pointless. The Pal progression also becomes very grind-heavy. To"
+    },
+    {
+      "recommendation_id": "217254332",
+      "voted_up": false,
+      "playtime_hours": 8.9,
+      "votes_up": 6,
+      "timestamp": "2026-01-31",
+      "language": "english",
+      "text": "good game, poor optimization"
+    },
+    {
+      "recommendation_id": "217911696",
+      "voted_up": false,
+      "playtime_hours": 272.0,
+      "votes_up": 20,
+      "timestamp": "2026-02-09",
+      "language": "english",
+      "text": "My friends and I are trying Palworld again after two years. I'm disappointed at the progress that's been made in that time. Sure, there are a lot more things to see, but pals still get stuck trying to get to food in the base and the building system is still very awkward and broken. These are problems that I remember the game having when it was first released. Shrug."
+    },
+    {
+      "recommendation_id": "243612255",
+      "voted_up": false,
+      "playtime_hours": 37.6,
+      "votes_up": 4,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "After 38 hours, I have somewhat mixed feelings about Palworld. If Steam offered a neutral recommendation that's where I would land. The world is genuinely beautiful, exploration is enjoyable and the early game offers a satisfying combination of base building, resource gathering and technological progression. Unfortunately, the game is remarkably wide but not particularly deep. The economy feels poorly balanced, currencies have limited practical value and advanced manufacturing facilities seem completely disproportionate to the actual demand for goods. The missions are painfully uninspired, consisting largely of repetitive capture and kill objectives. The user interface and explanations of fu"
+    },
+    {
+      "recommendation_id": "243147685",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 12,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "While i understand the hype of a better Pokemon game outside of the Nintendo Ecosystem, i honestly wasn't impressed with Palworld. Im not a big Pokemon or Survival games fan, but i do enjoy a good game, and this one felt like a generic survival game mixed with Pokemon, nothing more nothing less, just my feeling about it, people seem to love it and im happy for those that resonate with it, i wished that was me"
+    },
+    {
+      "recommendation_id": "243034050",
+      "voted_up": false,
+      "playtime_hours": 40.5,
+      "votes_up": 7,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "Not a bad game but for me the gameplay is just too repetetive and feels unpolished. Purely personal opinion."
+    },
+    {
+      "recommendation_id": "241768305",
+      "voted_up": false,
+      "playtime_hours": 101.2,
+      "votes_up": 3,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "I gave this game a negative review despite 100hrs in game, so I think I've given it a fair shake! The game loop is simple enough - explore, catch Pals (Pokemon), build a base, research new tech, repeat (with the occasional boss fight). The Pals give extra abilities, work skills or resources to aid your progression. That game play loop can be a bit addictive (filling bars, levelling up, finding new areas) but as I approached the final area and boss, I felt it was all a bit... pointless. The base building is too constrictive and a bit glitchy, the sandbox element is too shallow, and the storyline is near non-existent. The game does lots of things (some of them mixed in a novel way) but it does"
+    },
+    {
+      "recommendation_id": "242946258",
+      "voted_up": false,
+      "playtime_hours": 214.2,
+      "votes_up": 6,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "I played a lot of this game and enjoyed it too -- until the bad things about it grew and grew until they eclipsed all possible enjoyment I could get out of it. I played this game with my son -- so you know it had to be bad for me to eventually resolve to quit the game rather than keep grinding for the smaller and smaller grains of his enjoyment I could mine from it. What makes it terrible is the ENTIRE base/crafting system. It is rigged to suck up all your resources (which is discouraging but not so bad), but it forces you to grind more and more of the same stuff indefinitely to make the later stage items and if crafting was somehow fun I wouldn't mind but (Believe this) crafting is simply h"
+    },
+    {
+      "recommendation_id": "243028063",
+      "voted_up": false,
+      "playtime_hours": 80.5,
+      "votes_up": 8,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "Palworld is not a good game. Addictive, yes -- see the 80 hours I have wasted for proof of that. The developers are talented at keeping a steady dopamine drip feed going at all time, I'll give them that. There plenty of objective things to complain about -- lack of content, copy-pasted areas, terrible AI, etc. -- but the thing that bugs me the most is the sheer lack of originality. I'm not talking just about the overt similarities to Pokemon. Nintendo doesn't hold a patent on the general idea of catching monsters. That said, the fact that you have to go around to 8 [strike]gyms[/strike] towers to collect 8 [strike]gym badges[/strike] key spheres is a bit sus. But even ignoring that, its the "
+    },
+    {
+      "recommendation_id": "240846943",
+      "voted_up": false,
+      "playtime_hours": 60.4,
+      "votes_up": 3,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "I wish I could give this a game a positive review after some fun I had during my playtime, but I just cant recommend anyone playing this game, especially at the price it is currently listed at. You can read everything good about this game in positive reviews. My experience was mostly frustrating. Even after 1.0 the game is very janky and very unoptimized, in no way a game looking like this would not be able to run in 4k even with dlss. This game gets too much praise and people overlook glaring balancing problems, nearing level 50 the game becomes a slog, where you only farm and wait, you can cheat in yourself infinite resources, but that is avoiding the problem and not solving it. At level 5"
+    },
+    {
+      "recommendation_id": "243138195",
+      "voted_up": false,
+      "playtime_hours": 20.2,
+      "votes_up": 2,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "first 10 hrs or so are fun but then the game just becomes boring grind. and theres no support for AMD upscaling"
+    },
+    {
+      "recommendation_id": "243007898",
+      "voted_up": false,
+      "playtime_hours": 69.3,
+      "votes_up": 1,
+      "timestamp": "2026-12-03",
+      "language": "english",
+      "text": "Was fun at first but quickly becomes boring. I tried to like it but it's very casual and not really challenging compared to other games. I don't think it deserve the \"survival\" tag."
+    },
+    {
+      "recommendation_id": "240236612",
+      "voted_up": false,
+      "playtime_hours": 380.6,
+      "votes_up": 0,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "do I enjoy playing this game? yeah. would I recommend it to others? not really. community is FULL of absolute degenerates, and the dev team gleefully perpetuates this environment."
+    },
+    {
+      "recommendation_id": "241962745",
+      "voted_up": false,
+      "playtime_hours": 109.9,
+      "votes_up": 2,
+      "timestamp": "2026-11-26",
+      "language": "english",
+      "text": "Beta and Launch version are basically the same..."
+    },
+    {
+      "recommendation_id": "242730270",
+      "voted_up": false,
+      "playtime_hours": 194.5,
+      "votes_up": 0,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "Genuinely worse than it was in early access. High single-hit damage weapons are still ridiculously OP, while most other weapons are practically useless. Breeding has been nerfed way too much, and reaching max level is now so easy that leveling no longer feels rewarding. Crafting is unnecessarily slow and tedious, and the new ores and mats feel like they were only added to extend playtime. Ancient cores are also way too difficult to farm during the early and mid game until you reach the world tree, making certain upgrades and content not worth pursuing until they're barely relevant anymore. The progression feels completely backwards. Things that should take time and feel rewarding are now too"
+    },
+    {
+      "recommendation_id": "242686852",
+      "voted_up": false,
+      "playtime_hours": 22.9,
+      "votes_up": 0,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "for whatever reason the game doesn't even load up for me now and just crash instantly."
+    },
+    {
+      "recommendation_id": "241799789",
+      "voted_up": false,
+      "playtime_hours": 2.5,
+      "votes_up": 0,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "Played the game with my friend and couldnt really get into it might have just been doing something wrong but it felt really dry and boring"
+    },
+    {
+      "recommendation_id": "240767903",
+      "voted_up": false,
+      "playtime_hours": 93.0,
+      "votes_up": 0,
+      "timestamp": "2026-11-22",
+      "language": "english",
+      "text": "After completing the game and doing a large amount of the end game content, this game is a huge disappointment. The balance is all over the place, some things are super easy and you get over those steps without even having time to actually experience them, then there are things that are so egregiously grindy it's mind boggling. The whole breeding and \"building a late game army\" system is complete garbage that takes hundreds of hours of just waiting around and RNG bs. The vast majority of my game time you can see I have played has been spent afk with the game open waiting for RNG rolls with long cooldowns to happen. About half of the mechanics in this game have for sole purpose of making it m"
+    },
+    {
+      "recommendation_id": "241482303",
+      "voted_up": false,
+      "playtime_hours": 28.4,
+      "votes_up": 1,
+      "timestamp": "2026-11-24",
+      "language": "english",
+      "text": "Not that this a bad game just relentless upgrade system, not sure what the intended gameplay here is. Works like a Pokemon game should have. Palworld beat Pokemon to the punch to literally to what all Pokemon fans ever wanted, a proper 3d open world game catching Pokemon. The violence and missions are definitely not Pokemon though. Would be good if Pokemon ever made their own 3d open world and its scope was a bit more narrowed to the gameplay loop of catching and battling Pokemon."
+    },
+    {
+      "recommendation_id": "240250051",
+      "voted_up": false,
+      "playtime_hours": 13.5,
+      "votes_up": 1,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "played the game for a day without steam work shop mods then got mods was happy for a week now game crashes everytime i try to load a world"
+    },
+    {
+      "recommendation_id": "243272304",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 1,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "Game has very low quality graphics even on literally maximum settings, ux is clunky and it makes you get a pal and do literally nothing with it for even 1h. Not really recommended, just go play Pokemon instead."
+    },
+    {
+      "recommendation_id": "242519855",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 0,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "mid at best. there are way better survival games collecting shit tbh"
+    },
+    {
+      "recommendation_id": "242870827",
+      "voted_up": false,
+      "playtime_hours": 34.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "Over all the game is pretty fun, you can explore an open world, collect pals, build your base. Only downside is that since the terrian is AI made, its very glitchy, i've died for no reason because it just glitches me off the cliff and I die, you walk and when you stop it will move you randomly which gets annoying when your trying to dodge Pal attacks. Game also crashes a lot (or is that just me?), and when I try to log out of the game, my homescreen on my pc is frozen with the mouse from the game and i have to shutdown my pc to get it to work again, the glitches also can hurt your eyes since the terrain blurs as you glitch along. Would reccomend buying when its on sale for cheap, if i had kn"
+    },
+    {
+      "recommendation_id": "240145502",
+      "voted_up": false,
+      "playtime_hours": 116.4,
+      "votes_up": 0,
+      "timestamp": "2026-11-14",
+      "language": "english",
+      "text": "It's fine. I like building a cute base but the furniture and decorations are severely lacking. Just like a Pokemon game it really waits until the end to drop like 15 metric tons of plot on you and then expects you to care. It's pretty rough in some places; sometimes stuff you can mine/harvest is just floating in midair. I've also come across quite a bit of terrain that is just busted and causes you to noclip into the ocean that exists under the island. It's also just idk how to describe it; sexist? All the cute monstery creatures that look like girls are basically the only ones good at crafting while all the big monstrous ones are the only ones good at mining and such. Also every high level "
+    },
+    {
+      "recommendation_id": "243492022",
+      "voted_up": false,
+      "playtime_hours": 34.9,
+      "votes_up": 2,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "Bought the game on Steam but cant play it on mac because there is a separate Version in the App Store and Steam Version not working on Mac. Wont buy this game twice."
+    },
+    {
+      "recommendation_id": "240827311",
+      "voted_up": false,
+      "playtime_hours": 9.1,
+      "votes_up": 3,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "Overrated and very gimmicky. PC players are forcing themselves to \"enjoy\" this because they are so Pokémon deprived."
+    },
+    {
+      "recommendation_id": "240357572",
+      "voted_up": false,
+      "playtime_hours": 24.4,
+      "votes_up": 1,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "Incredibly mid gameplay, base building, combat, artstyle, world design, music , survival mechanics and progression. feels like a mobile game because of the timers on everything empty open world generic art direction soulless"
+    },
+    {
+      "recommendation_id": "243024072",
+      "voted_up": false,
+      "playtime_hours": 201.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "vanilla breeeding takes too long, guild chest is too small for all the items, base worker work priority is not a thing, surgery table has no remove passive function and costs gold coins."
+    },
+    {
+      "recommendation_id": "241661706",
+      "voted_up": false,
+      "playtime_hours": 149.3,
+      "votes_up": 0,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "[i]Steam needs a neutral option.[/i] I need to put a large asterisk here that to explain that this is not my type of game (nor have I finished it). I'd describe it as fake-survival with a pet system. It's fake as you're never going to die from \"natural causes\" like starvation or hypothermia. These happen by your own fault/can easily be fixed. I don't understand the comparison to Pokémon. The only similar thing I see is the art style; simple, colourful designs. The combat is completely different, with Pals having their own autonomy while ‘Mons are fully controlled by the player. Mon’s don’t have pathing programming that likes to randomly bug out by the ground being slightly too high for its l"
+    },
+    {
+      "recommendation_id": "240392892",
+      "voted_up": false,
+      "playtime_hours": 25.0,
+      "votes_up": 1,
+      "timestamp": "2026-11-17",
+      "language": "english",
+      "text": "Looking at all of the reviews had my jaw hitting the floor for 10 minutes straight. I couldve fit a Mack truck in my mouth it was so wide open---this game... is the biggest piece of shit I have ever played. I simply cannot comprehend how ANYONE would enjoy this game! It is janky. It is buggy. If you go into a server with more than 1 person everything is incredibly laggy. Your \"pals\" start clipping and it all looks like shit. Someone said it is JUST like Ark/Rust... that is so insane I don't even know what to say. If I HAD to compare this game to Rust/Ark even though there is zero resemblance aside from the surival genre. Frankly it is insulting. My biggest issue with the game though is the d"
+    },
+    {
+      "recommendation_id": "240331203",
+      "voted_up": false,
+      "playtime_hours": 57.9,
+      "votes_up": 0,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "i hate building computers and buying electric organs"
+    },
+    {
+      "recommendation_id": "243193881",
+      "voted_up": false,
+      "playtime_hours": 8.9,
+      "votes_up": 0,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "Buggy and unfinished. I don't understand the high ratings. It might have the potential if all would work well but not in this state!"
+    },
+    {
+      "recommendation_id": "216749011",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 28,
+      "timestamp": "2026-01-25",
+      "language": "english",
+      "text": "The single-player mode of this game is pointless and becomes boring after 15 minutes. If you're buying it just to play single-player, don't bother; they really haven't put any effort into it."
+    },
+    {
+      "recommendation_id": "232784691",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 3,
+      "timestamp": "2026-08-14",
+      "language": "english",
+      "text": "Let me start by saying this is not a thumbs-down from a technical or bad game perspective, it's purely personal taste. After hearing so much hype from the internet, friends and coworkers and being reassured it wasn't just another generic survival-craft game, I finally decided to give this a go. But the second I loaded in and saw hunger and temperature meters, I knew it was doomed for me. If you're like me and hate the survival-craft genre, you are more than likely going to be in the same boat. It's another hit tree, grab wood, make stick, stick break, repeat game. However, if you liked BOTW and Arceus, you're probably going to go bananas for this. THIS IS NOT A BAD GAME BY ANY MEANS, IT'S A "
+    },
+    {
+      "recommendation_id": "230546315",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 3,
+      "timestamp": "2026-07-15",
+      "language": "english",
+      "text": "What are all these stupid limitations? Base Range is ludicrous small. Why even have a build system when you cant build shit? Why is the default max Pal per base 15? Optimize your shit! I did not even got warm with the game and always was like oh here you need that mod and that mod.. OMFG"
+    },
+    {
+      "recommendation_id": "230237424",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 3,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "The game is fun so far but I cannot give it a positive review as being unable to rebind basic controls like the mouse buttons is a total dealbreaker."
+    },
+    {
+      "recommendation_id": "230946778",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 1,
+      "timestamp": "2026-07-21",
+      "language": "english",
+      "text": "a game devoid of any visual identity! an uninspired unreal engine world with uninspired monster designs that look extremely out of place. if the monsters were textured at all they would fit in great, but this is a pokemon competitor so they wouldnt dare make anything unique!"
+    },
+    {
+      "recommendation_id": "230931889",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 1,
+      "timestamp": "2026-07-20",
+      "language": "english",
+      "text": "game isnt for people who just want the \"pokemon with guns\" part. it is more like BOTW with guns and other games mashed in."
+    },
+    {
+      "recommendation_id": "231267323",
+      "voted_up": false,
+      "playtime_hours": 2.0,
+      "votes_up": 4,
+      "timestamp": "2026-07-25",
+      "language": "english",
+      "text": "\"Pokemon with GUNS and CRAFTING and BOOBS!\" It's janky dogsh*t people are pretending to enjoy, just to spite the lazy idiots at Game Freak who won't stop fumbling. It's basically a protest game."
+    },
+    {
+      "recommendation_id": "231079082",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 1,
+      "timestamp": "2026-07-22",
+      "language": "english",
+      "text": "Persistent pop in (Grass/Terrain) Poor image quality (mostly blurry/flat) Inability to adjust camera speed, poor and unoptimized shadows with flickering. Im running an RTX 3090TI /Ryzen 9 7950X and 32GB of DDR5 6000 RAM Ive tried several fixes but nothing seems to work. The shadow flickering only resolved when I changed quality to low"
+    },
+    {
+      "recommendation_id": "230574356",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 3,
+      "timestamp": "2026-07-16",
+      "language": "english",
+      "text": "I gave this game almost an hour because I wanted to judge it for myself instead of buying into the hype. That was more than enough time to realize this game just isn't for me. To me, it's nothing more than a lazy mashup of **Pokémon** and **ARK**. The gameplay loop is the same thing over and over: run around, beat up creatures, catch them, gather resources, craft, build, rinse and repeat. I was bored before I even hit the one-hour mark. The whole \"Pokémon with guns\" gimmick is what got people talking, but once that wears off, there's really nothing special here. It feels like the developers took ideas from successful games, threw them together, and relied on prettier graphics to make it seem"
+    },
+    {
+      "recommendation_id": "231798820",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 3,
+      "timestamp": "2026-08-01",
+      "language": "english",
+      "text": "Survival crafting slop that gets tediously grindy 10 hours in after all the novelty wears off, lots of store-bought assets cobbled together in the game world making it feel cheap/non-cohesive and dead despite it being a \"fully released game\", lots of weird design decisions such as modelling the base building and organization around hardcore PvP survival games, etc. The only good part of the game are pal animations and their abilities augmenting the game in interesting ways, but for me it's just not enough to keep sticking with the tediousness in the mid game. I played it off-platform for around 50 hours before when the game was still early access. Seeing how the game didn't change much apart"
+    },
+    {
+      "recommendation_id": "231144173",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 2,
+      "timestamp": "2026-07-23",
+      "language": "english",
+      "text": "my puter dont run game too good sorry so i refund but game ai generted thanks"
+    },
+    {
+      "recommendation_id": "231540455",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 1,
+      "timestamp": "2026-07-28",
+      "language": "english",
+      "text": "Absolute garbage for me cause you can't remap controls to certain buttons. I use tilde for sprint and it says i'm not allowed to. Such garbage design."
+    },
+    {
+      "recommendation_id": "230730519",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 2,
+      "timestamp": "2026-07-18",
+      "language": "english",
+      "text": "After playing a bit in early access when this game blew up, and then sinking some time in at 1.0 expecting a good time, I have no idea how this game has overwhelmingly positive reviews. It's a giant pain in the butt grindathon. Maybe it gets good further in but I highly doubt it. And it still feels very janky/unpolished overall outside of the actual incredibly shallow gameplay loop. Go play Satisfactory, or Valheim, or literally anything else."
+    },
+    {
+      "recommendation_id": "223604934",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 1,
+      "timestamp": "2026-04-19",
+      "language": "english",
+      "text": "They lie in the specs for minimum, they just said to me to play on the lowest resolution if I have lag and that's it, a site on google said i have the minimum specs for this game and i really dont, I HAVE THE MINIMUM JUST TO RUN THE GAME NOT PLAY IT AND HAVE FUN, i dont want to play on 640x640 or whatever is the smallest resolution for it to just run on 40 fps and for it to look like im playing garena free fire, like bro wtf, im refunding this"
+    },
+    {
+      "recommendation_id": "238703713",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 1,
+      "timestamp": "2026-10-27",
+      "language": "english",
+      "text": "I have never refunded a game so fast. look, I hate Gamefreak and feel Pokemon has gone downhill too. But that doesn't mean we should jump at the first chance to have something different. The idea behind this is funny. Any fun is locked behind painful amounts of grinding and obnoxious mechanics. It's more of a Fortnite ripoff than Pokemon. It's like a parody of a triple A game done unionically. It's the exact kind of game people play for two weeks or less and forget forever. Be sensible and get any Pokemon fangame that suits your interest. It's a better use of time, and you save twenty dollars."
+    },
+    {
+      "recommendation_id": "237569463",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 1,
+      "timestamp": "2026-10-12",
+      "language": "english",
+      "text": "got the 100% on ps5 never again this game is genuinely horrible and there isnt even impact frames like the trailer showed."
+    },
+    {
+      "recommendation_id": "234746867",
+      "voted_up": false,
+      "playtime_hours": 1.2,
+      "votes_up": 0,
+      "timestamp": "2026-09-08",
+      "language": "english",
+      "text": "Meh...annoying noises from \"pals\" that drove a spike into my 1 nerve. Game play was nothing to write home about but seemed to work ok. I turned the sounds off and very quickly found that it just was not for me. I wanted to like it as my nephew is all in...but for me it was just...meh"
+    },
+    {
+      "recommendation_id": "233995210",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 0,
+      "timestamp": "2026-08-29",
+      "language": "english",
+      "text": "Optimization is so bad, for me it's unplayable."
+    },
+    {
+      "recommendation_id": "233847382",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 0,
+      "timestamp": "2026-08-27",
+      "language": "english",
+      "text": "Really wanna play but whenever I create a world it crashes. I have no mods."
+    },
+    {
+      "recommendation_id": "232548265",
+      "voted_up": false,
+      "playtime_hours": 1.2,
+      "votes_up": 0,
+      "timestamp": "2026-08-11",
+      "language": "english",
+      "text": "PS5 controller support is so broken that it makes the game unplayable"
+    },
+    {
+      "recommendation_id": "231790797",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 0,
+      "timestamp": "2026-08-01",
+      "language": "english",
+      "text": "Okay It can't just be me, does this game feel unoptimized? my game deadass feels unplayable. It takes up my gpu and the yet frames like shit. it says 100+ fps but on my screen it feels like 20 and lower wtf is going on???"
+    },
+    {
+      "recommendation_id": "230184662",
+      "voted_up": false,
+      "playtime_hours": 10.9,
+      "votes_up": 81,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "I bought this game hoping the 1.0 release would improve things, but in my opinion, nothing has really changed. * Character customization is still poor. * Character movement and animations still feel bad. * The UI hasn't improved. * I don't see any meaningful quality-of-life changes. Most of the positive reviews I read seem to be more about attacking Nintendo than actually talking about the game's quality. I wish I could get my money back, but unfortunately, I can't refund it anymore."
+    },
+    {
+      "recommendation_id": "231217330",
+      "voted_up": false,
+      "playtime_hours": 17.4,
+      "votes_up": 6,
+      "timestamp": "2026-07-24",
+      "language": "english",
+      "text": "This game has key-rebinding, but has hard bound keys that you can't rebind, which means it doesn't actually have key-rebinding. In the year 2026."
+    },
+    {
+      "recommendation_id": "230658880",
+      "voted_up": false,
+      "playtime_hours": 3.1,
+      "votes_up": 19,
+      "timestamp": "2026-07-17",
+      "language": "english",
+      "text": "When I booted this game up I was excited to encounter a bunch of cute Pals, befriend them, and explore an open world with my friend. However, I spent about ~3 hours grinding resources so I could capture Pals so my Pals could gather resources for me while I explored and gathered more resources to build farmable blocks so my Pals could gather resources while I explore and capture more Pals so those Pals could gather resources... Not sure the loop is for me, I don't see a fun end goal here. The story is borderline nonexistent, the co-op is more window dressing than anything else: my friend and I didn't share goals. Whatever I did was separate from whatever they did outside of sharing the materi"
+    },
+    {
+      "recommendation_id": "230392332",
+      "voted_up": false,
+      "playtime_hours": 14.4,
+      "votes_up": 8,
+      "timestamp": "2026-07-13",
+      "language": "english",
+      "text": "Baited in with \"legally distinct pokemon with guns\", dropped because of how grindy and micromanage-y it becomes already at around level 30-35 (took me about 14 hours to get there). The game devolves from a fun exploration open world adventure game with neat base building mechanics by utilizing pals to having to micromanage multiple bases instead without providing you with the good enough logistics tools to properly establish or automate that. My interpretation: Need ore? Build another base. Need coal? Build another base. Need sulfur? Build another base. Need breeding? Build another base. Need food for all of those? Build farms and cookers in every base. Need resources moved between them? Con"
+    },
+    {
+      "recommendation_id": "228706057",
+      "voted_up": false,
+      "playtime_hours": 16.8,
+      "votes_up": 15,
+      "timestamp": "2026-06-24",
+      "language": "english",
+      "text": "Its just really bad what can I say, its glitchy, the combat is you standing afk behind a rock, the dungeons might as well just be a boss fight and done and often are, everything feels clunky, the world is empty outside of knock off roomba esc pokemon. It's not doing anything new or special, its not the best at any one thing, it's equally bad at everything it attempts to do. I wouldn't recommend the game at all to anyone. The level of hype this game got is unreal compared to the reality. Everything you do feels like work and a waste of time. Its pure slop at its finest. but hey, its your 20$ waste it as you plz. Its just like a way worse version of ark evolved with pokemon as click bait lol. "
+    },
+    {
+      "recommendation_id": "235220957",
+      "voted_up": false,
+      "playtime_hours": 3.3,
+      "votes_up": 15,
+      "timestamp": "2026-09-13",
+      "language": "english",
+      "text": "I don't get it. Catch pals to farm stuff to catch pals to farm stuff to... Clunky world, movement and fighting... catch pal, that wont get out of my view!!! I got it on sale and I feel like someone owes me money."
+    },
+    {
+      "recommendation_id": "231724100",
+      "voted_up": false,
+      "playtime_hours": 14.4,
+      "votes_up": 4,
+      "timestamp": "2026-07-31",
+      "language": "english",
+      "text": "I'm not sure Palworld is for me. I just wish there was a way to set the review to neutral. I'm not a good fit for games like this. Anything that involves crafting and I find myself doing whatever I can to avoid crafting. I just don't enjoy crafting in games but wanted to try this because it is so popular and everyone really enjoys it. I'm sorry but Palworld isn't for me."
+    },
+    {
+      "recommendation_id": "227998385",
+      "voted_up": false,
+      "playtime_hours": 18.2,
+      "votes_up": 65,
+      "timestamp": "2026-06-15",
+      "language": "english",
+      "text": "I decided to try Palworld out of curiosity, after hearing all the praise for it... and unfortunately I can't seem to see the appeal. At a certain point, around level 20-40, the gameplay feels tedious and uninteresting. The crafting and resource system doesn't seem very intuitive to me, and the pacing seems to grind to a snail's pace. The foundation for something interesting is there, but overall playing just doesn't feel very fun, and comes off more as a list of chores to unlock even more chores. I'm going to give Palworld another shot once the 1.0 update drops, and see if things improve, but as of right now I really can't recommend it."
+    },
+    {
+      "recommendation_id": "230789159",
+      "voted_up": false,
+      "playtime_hours": 7.5,
+      "votes_up": 1,
+      "timestamp": "2026-07-18",
+      "language": "english",
+      "text": "This is a very very basic survival for kids that are head over heels into pokemon. it runs well but the bar is low"
+    },
+    {
+      "recommendation_id": "218671289",
+      "voted_up": false,
+      "playtime_hours": 9.5,
+      "votes_up": 7,
+      "timestamp": "2026-02-19",
+      "language": "english",
+      "text": "Gave it a try due to the hype. After 9 hours, I'm just bored stiff. The game loop is boring and repetitive. I'll come back to it at some point to give it another shot, but for right now, I wouldn't recommend it. For now, just boring."
+    },
+    {
+      "recommendation_id": "230785393",
+      "voted_up": false,
+      "playtime_hours": 10.3,
+      "votes_up": 1,
+      "timestamp": "2026-07-18",
+      "language": "english",
+      "text": "I'm glad people are enjoying this game and pocketpair are fighting against Nintendos aggressive stances. However, I'm not really a fan of the game. It's pretty jank and pretty boring, at least as a solo player."
+    },
+    {
+      "recommendation_id": "232237769",
+      "voted_up": false,
+      "playtime_hours": 18.6,
+      "votes_up": 1,
+      "timestamp": "2026-08-07",
+      "language": "english",
+      "text": "Try as I might, I just can't get into this game. If it were just the exploration I think I'd really like it. Capturing the pals is decent enough. Exploration is great. That aspect, no notes. But the base building, especially the automation via pals, is an exercise in frustration. If this were my first survival/colony sim game I'm sure I'd think it is the bee's knees. But it isn't. First up is the fact that base space is limited and the general consensus is to build specialized bases. Except each base needs food. And, as far as I can tell, there is no way to share inventory between bases so it reduces the player to being a pack mule. The point of automation in survival games is to remove tedi"
+    },
+    {
+      "recommendation_id": "231547229",
+      "voted_up": false,
+      "playtime_hours": 3.7,
+      "votes_up": 1,
+      "timestamp": "2026-07-28",
+      "language": "english",
+      "text": "this game has been tossing my testis left and right for the past 2 days. I've spent 6 hours trying to decode an error for the game. Multiplayer is unavailable to my game, and I've tried everything I can find. I've tested 20 videos and methods, even downloading programs to decode it for me, and yet nothing has changed."
+    },
+    {
+      "recommendation_id": "230508754",
+      "voted_up": false,
+      "playtime_hours": 19.2,
+      "votes_up": 3,
+      "timestamp": "2026-07-15",
+      "language": "english",
+      "text": "After playing the start again I honestly don't see much difference between the state of the game at the start of early access and full release. Animations are still stiff and awkward looking, hands don't connect to surfaces when climbing, mantling and climbing ledges is super janky, collecting materials still involves awkwardly standing waiting for a stamina bar to recharge, awful looking UI, ect, ect. It all adds up to make it still feel like a work in progress. Ideas that worked well elsewhere have been put together without much thought about whether they still make sense here, and that seems to be the theme of this game The game still shows the same unrealised potential it originally did "
+    },
+    {
+      "recommendation_id": "230573430",
+      "voted_up": false,
+      "playtime_hours": 15.4,
+      "votes_up": 3,
+      "timestamp": "2026-07-16",
+      "language": "english",
+      "text": "No auto-crafting even during a 1.0 release. Crafts can require hundreds of specific items that in turn need to be crafted. Makes no sense why you can't set a specific recipe in a specific station to be crafted, and for that- I just can't give a shit about this game. Completely lacking in every form of quality of life, especially for the mixture of genres this is. It is simultaneously the worst colony sim I have ever played, and the worst crafting game I've ever played. Every single moment is a time sink. I have 15 hours in the game and all of it felt like I was just wasting my time. Cannot physically recommend this game less."
+    },
+    {
+      "recommendation_id": "230508949",
+      "voted_up": false,
+      "playtime_hours": 12.2,
+      "votes_up": 4,
+      "timestamp": "2026-07-15",
+      "language": "english",
+      "text": "it's just kind of bad in my opinion because I don't think it does well at being a survival game nor a questing and collection type of game; it's an \"inch deep mile wide\" situation with many features, none of which feel polished enough to me, especially the building which is just too basic for my tastes I feel that the combat is stuttery, the pals standing and staring at you is annoying, and I wish they could use doors and stairs most of all I did not appreciate the music so that's a big fault of the game if you ask me never mind the flickery shadows that are so flickery you have to turn them off entirely (performance is fine though)"
+    },
+    {
+      "recommendation_id": "230260013",
+      "voted_up": false,
+      "playtime_hours": 17.1,
+      "votes_up": 2,
+      "timestamp": "2026-07-12",
+      "language": "english",
+      "text": "Left this until 1.0 thinking it'd get better. Nope. Character creation is still grotesque, and endless jank to still be found. Early access jank and roughness stops being charming when it's still there after the official release."
+    },
+    {
+      "recommendation_id": "232683130",
+      "voted_up": false,
+      "playtime_hours": 3.4,
+      "votes_up": 1,
+      "timestamp": "2026-08-12",
+      "language": "english",
+      "text": "Takes up way too much storage to be worth it. I can't even play the game now due to storage."
+    },
+    {
+      "recommendation_id": "225679364",
+      "voted_up": false,
+      "playtime_hours": 5.0,
+      "votes_up": 9,
+      "timestamp": "2026-05-16",
+      "language": "english",
+      "text": "I tried hard to get into this game based on the 'Overwhelming Positive' reviews but it's just so boring and empty. No thanks."
+    },
+    {
+      "recommendation_id": "231365062",
+      "voted_up": false,
+      "playtime_hours": 20.0,
+      "votes_up": 6,
+      "timestamp": "2026-07-26",
+      "language": "english",
+      "text": "From the POV of someone who isn't really into the whole \"Survival, Early Access, Crafting\" style, I kinda figured i'd check this one out, since reception to it is unusually positive, but ultimately it's just kinda boring? This game's whole schtick is shamelessy ripping off everything they can find. Don't get me wrong, chasing a \"defintely not a Pokemon\"(TM) around with a baseball bat and keeping them as factory slaves in your base is genuinely hilarious for far longer than you might think, but it's simply not enough to carry an entire game of this length. None of the aspects of this game hold up beyond the initial hours (if they manage to do even that) if you compare them to other entries of"
+    },
+    {
+      "recommendation_id": "233145724",
+      "voted_up": false,
+      "playtime_hours": 10.5,
+      "votes_up": 3,
+      "timestamp": "2026-08-18",
+      "language": "english",
+      "text": "I'll preface by saying that I don't think the game's bad, it's just... Not what I was expecting at all. From the reviews and the clips I saw, I expected the game to be a sort of mix between Pokemon (scary) and zelda BOTW or something, but in the end I'd say it's more of a mix between a knockoff pokemon game and ARK survival evolved, but without the cool base building or any of the stakes that make you wanna farm hard to get better defenses and cool buildings. Firstly, I find exploration to be really boring. The only nice parts are seeing the pretty environments when you find a new area, seeing all the cute pals interact with one another along with their designs, stuff like that. But then you"
+    },
+    {
+      "recommendation_id": "230237328",
+      "voted_up": false,
+      "playtime_hours": 6.3,
+      "votes_up": 5,
+      "timestamp": "2026-07-11",
+      "language": "english",
+      "text": "1.0 is a joke. I created a thread in the Palworld forum with legit criticism. They banned me, even though in that forum way before they had me banned I said I was no longer going to harp on it. They still were petty enough to ban me. The reason was for no AMD FSR support even though they released this crap obviously unoptimized because they ported it to current gen consoles which both use AMD APU'S and support a hardware upscaler based on AMD technology such as FSR. Joke company. They can't even make a decent main menu UI for a 1.0 release. The first screen in the game should tell you that they care. Obviously they do not. Also anyone saying they will continue to work on it. It's a 1.0 relea"
+    },
+    {
+      "recommendation_id": "218103237",
+      "voted_up": false,
+      "playtime_hours": 12.5,
+      "votes_up": 4,
+      "timestamp": "2026-02-11",
+      "language": "english",
+      "text": "I was chill with it at first, but I lost interest with the progression, was not a fan of the style of it, though it is a cool concept, it's not as fun as people make it to be. Though I don't support Nintendo trying to nuke this and many other games out of this world, this one ain't bringing much to the table. It's a meme more than anything. 3/10 game."
+    },
+    {
+      "recommendation_id": "231966321",
+      "voted_up": false,
+      "playtime_hours": 18.7,
+      "votes_up": 5,
+      "timestamp": "2026-08-03",
+      "language": "english",
+      "text": "Not sure where the hype comes from because everything is just... bad. [list] [*]The whole game visually is ugly asset slop. [*]The combat is entirely stat based because the dodge doesn't have I-frames and some enemies have target seeking projectiles. [*]The open world exploration was fun at first until I realized it is just a ubislop tower unlocking simulator. Chests are filled with literal junk and the only useful discoveries are like +0.5% movement speed. [*]The base building and crafting is so boring and grindy. If you chose a bad spot then get ready to spend 20 minutes just tearing down all your stuff and building it somewhere else. You're are expected to spend half your time killing Pal"
+    },
+    {
+      "recommendation_id": "232688955",
+      "voted_up": false,
+      "playtime_hours": 8.6,
+      "votes_up": 11,
+      "timestamp": "2026-08-12",
+      "language": "english",
+      "text": "All the buzz around this game had me interested for quite some time, but I didn't pull the trigger to buy it until recently with the shiny new 1.0 update. I kinda knew what to expect, but what I got was something else entirely. This game, for a lack of better words, is one of the most unpolished and boring games I have ever played. 8 hours in, and theres... nothing of value. This game feels like a patchwork of half-baked ideas thrown together and hoping something sticks. And apparently it worked! With \"Overwhelmingly Positive\" reviews at the time of posting this, and I just simply do not understand. Maybe I'm missing something, or it somehow gets better after 100+ hours. But that's not a tim"
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Palworld: Side by Side Arrives December 15!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575831",
+      "snippet": "Pal Tamers!Palworld's upcoming v1.1 update, Side by Side, is coming on December 15!Among the new additions coming with this update, you'll finally be able to recruit the tower bosses as allies!We've released a new update announcement trailer featuring Zoe and some other familiar faces. Check it out below!▼Palworld: Side by Side - Update Announcemen"
+    },
+    {
+      "source": "steam_news",
+      "title": "Palworld Side by Side update launches December 15",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
+      "snippet": "Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026. Read the full article here: https://www.gamingonlinux.com/2026/12/palworld-side-by-side-update-launches-december-15/"
+    },
+    {
+      "source": "steam_news",
+      "title": "Palworld × Dune: Awakening Steam Bundle Is Out Now!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986596",
+      "snippet": "The Palworld × Dune: Awakening Steam Bundle is now available! Explore a world filled with mysterious Pals in Palworld, or fight to survive on the harsh desert planet of Arrakis in Dune: Awakening. With Palworld's v1.1 Side by Side update coming this winter and Dune: Awakening's free Blood and Ice expansion arriving December 1, there's plenty more t"
+    }
+  ]
+}

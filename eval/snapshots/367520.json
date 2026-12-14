@@ -1,0 +1,1371 @@
+{
+  "appid": 367520,
+  "name": "Hollow Knight",
+  "achievements_bundle": {
+    "appid": 367520,
+    "name": "Hollow Knight",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Indie"
+    ],
+    "release_date": "24 Feb, 2017",
+    "short_description": "Forge your own path in Hollow Knight! An epic action adventure through a vast ruined kingdom of insects and heroes. Explore twisting caverns, battle tainted creatures and befriend bizarre bugs, all in a classic, hand-drawn 2D style.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+    "schema_source": "community_fallback",
+    "total_achievements": 63,
+    "achievements": [
+      {
+        "api_name": "CHARMED",
+        "display_name": "Charmed",
+        "description": "Acquire your first Charm",
+        "percent": 76.7,
+        "hidden": false
+      },
+      {
+        "api_name": "FK_DEFEAT",
+        "display_name": "Falsehood",
+        "description": "Defeat the False Knight",
+        "percent": 71.2,
+        "hidden": false
+      },
+      {
+        "api_name": "HORNET_1",
+        "display_name": "Test of Resolve",
+        "description": "Defeat Hornet in Greenpath",
+        "percent": 62.6,
+        "hidden": false
+      },
+      {
+        "api_name": "STAG_STATION_HALF",
+        "display_name": "Connection",
+        "description": "Open half of Hallownest's Stag Stations",
+        "percent": 48.9,
+        "hidden": false
+      },
+      {
+        "api_name": "PROTECTED",
+        "display_name": "Protected",
+        "description": "Acquire 4 Mask Shards",
+        "percent": 47.6,
+        "hidden": false
+      },
+      {
+        "api_name": "SOUL_MASTER_DEFEAT",
+        "display_name": "Illumination",
+        "description": "Defeat the Soul Master",
+        "percent": 46.8,
+        "hidden": false
+      },
+      {
+        "api_name": "MANTIS_LORDS",
+        "display_name": "Respect",
+        "description": "Defeat the Mantis Lords",
+        "percent": 46.4,
+        "hidden": false
+      },
+      {
+        "api_name": "SOULFUL",
+        "display_name": "Soulful",
+        "description": "Acquire 3 Vessel Fragments",
+        "percent": 43.6,
+        "hidden": false
+      },
+      {
+        "api_name": "DUNG_DEFENDER",
+        "display_name": "Honour",
+        "description": "Defeat the Dung Defender",
+        "percent": 42.6,
+        "hidden": false
+      },
+      {
+        "api_name": "BROKEN_VESSEL",
+        "display_name": "Release",
+        "description": "Defeat the Broken Vessel",
+        "percent": 41.7,
+        "hidden": false
+      },
+      {
+        "api_name": "ENCHANTED",
+        "display_name": "Enchanted",
+        "description": "Acquire half of Hallownest's Charms",
+        "percent": 39.7,
+        "hidden": false
+      },
+      {
+        "api_name": "BEAST",
+        "display_name": "Beast",
+        "description": "Destroy Herrah the Beast",
+        "percent": 38.7,
+        "hidden": false
+      },
+      {
+        "api_name": "HORNET_2",
+        "display_name": "Proof of Resolve",
+        "description": "Defeat Hornet in Kingdom's Edge",
+        "percent": 38.5,
+        "hidden": true
+      },
+      {
+        "api_name": "GRUBFRIEND",
+        "display_name": "Grubfriend",
+        "description": "Rescue half of the imprisoned grubs",
+        "percent": 38.3,
+        "hidden": false
+      },
+      {
+        "api_name": "ATTUNEMENT",
+        "display_name": "Attunement",
+        "description": "Collect 600 Essence",
+        "percent": 37.9,
+        "hidden": false
+      },
+      {
+        "api_name": "TEACHER",
+        "display_name": "Teacher",
+        "description": "Destroy Monomon the Teacher",
+        "percent": 37.6,
+        "hidden": false
+      },
+      {
+        "api_name": "COLOSSEUM_1",
+        "display_name": "Warrior",
+        "description": "Complete the Trial of the Warrior",
+        "percent": 37.5,
+        "hidden": false
+      },
+      {
+        "api_name": "WATCHER",
+        "display_name": "Watcher",
+        "description": "Destroy Lurien the Watcher",
+        "percent": 37.4,
+        "hidden": false
+      },
+      {
+        "api_name": "MAP",
+        "display_name": "Cartographer",
+        "description": "Acquire a map of each area",
+        "percent": 36.3,
+        "hidden": false
+      },
+      {
+        "api_name": "COLOSSEUM_2",
+        "display_name": "Conqueror",
+        "description": "Complete the Trial of the Conqueror",
+        "percent": 34.4,
+        "hidden": false
+      },
+      {
+        "api_name": "TRAITOR_LORD",
+        "display_name": "Execution",
+        "description": "Defeat the Traitor Lord",
+        "percent": 33.2,
+        "hidden": false
+      },
+      {
+        "api_name": "STAG_STATION_ALL",
+        "display_name": "Hope",
+        "description": "Open all of Hallownest's Stag Stations and discover the Stag Nest",
+        "percent": 32.9,
+        "hidden": false
+      },
+      {
+        "api_name": "COLLECTOR",
+        "display_name": "Obsession",
+        "description": "Defeat the Collector",
+        "percent": 31.0,
+        "hidden": true
+      },
+      {
+        "api_name": "DREAM_BROKEN_VESSEL",
+        "display_name": "Peace",
+        "description": "Defeat the Lost Kin",
+        "percent": 30.5,
+        "hidden": true
+      },
+      {
+        "api_name": "AWAKENING",
+        "display_name": "Awakening",
+        "description": "Collect 1800 Essence and awaken the Dream Nail",
+        "percent": 30.2,
+        "hidden": false
+      },
+      {
+        "api_name": "ZOTE",
+        "display_name": "Rivalry",
+        "description": "Defeat Zote in the Colosseum of Fools",
+        "percent": 28.7,
+        "hidden": true
+      },
+      {
+        "api_name": "GRIMM",
+        "display_name": "Grand Performance",
+        "description": "Defeat Troupe Leader Grimm",
+        "percent": 26.7,
+        "hidden": true
+      },
+      {
+        "api_name": "DREAM_FK",
+        "display_name": "Strength",
+        "description": "Defeat the Failed Champion",
+        "percent": 26.5,
+        "hidden": true
+      },
+      {
+        "api_name": "METAMORPHOSIS",
+        "display_name": "Metamorphosis",
+        "description": "Rescue all of the imprisoned grubs",
+        "percent": 26.0,
+        "hidden": false
+      },
+      {
+        "api_name": "VOID",
+        "display_name": "Void",
+        "description": "Remember the past and unite the Abyss",
+        "percent": 25.9,
+        "hidden": true
+      },
+      {
+        "api_name": "WORLDSOUL",
+        "display_name": "Worldsoul",
+        "description": "Acquire all Vessel Fragments",
+        "percent": 25.4,
+        "hidden": false
+      },
+      {
+        "api_name": "QUIRREL_EPILOGUE",
+        "display_name": "Witness",
+        "description": "Spend a final moment with Quirrel",
+        "percent": 24.9,
+        "hidden": true
+      },
+      {
+        "api_name": "ENDING_A",
+        "display_name": "The Hollow Knight",
+        "description": "Defeat the Hollow Knight and become the Vessel",
+        "percent": 24.5,
+        "hidden": true
+      },
+      {
+        "api_name": "DREAM_SOUL_MASTER_DEFEAT",
+        "display_name": "Mortality",
+        "description": "Defeat the Soul Tyrant",
+        "percent": 24.1,
+        "hidden": true
+      },
+      {
+        "api_name": "GREY_PRINCE",
+        "display_name": "Dark Romance",
+        "description": "Defeat Grey Prince Zote",
+        "percent": 21.5,
+        "hidden": true
+      },
+      {
+        "api_name": "MOURNER",
+        "display_name": "Solace",
+        "description": "Bring peace to the Grey Mourner",
+        "percent": 21.1,
+        "hidden": false
+      },
+      {
+        "api_name": "COLOSSEUM_3",
+        "display_name": "Fool",
+        "description": "Complete the Trial of the Fool",
+        "percent": 20.5,
+        "hidden": false
+      },
+      {
+        "api_name": "ENDING_C",
+        "display_name": "Dream No More",
+        "description": "Defeat the Radiance and consume the light",
+        "percent": 20.4,
+        "hidden": true
+      },
+      {
+        "api_name": "MASKED",
+        "display_name": "Masked",
+        "description": "Acquire all Mask Shards",
+        "percent": 20.3,
+        "hidden": false
+      },
+      {
+        "api_name": "ASCENSION",
+        "display_name": "Ascension",
+        "description": "Collect 2400 Essence and hear the Seer's final words",
+        "percent": 20.2,
+        "hidden": false
+      },
+      {
+        "api_name": "BLESSED",
+        "display_name": "Blessed",
+        "description": "Acquire all Charms and receive Salubra's blessing",
+        "percent": 20.2,
+        "hidden": false
+      },
+      {
+        "api_name": "COMPLETION",
+        "display_name": "Completion",
+        "description": "Achieve 100% game completion and finish the game",
+        "percent": 19.1,
+        "hidden": false
+      },
+      {
+        "api_name": "ENDING_B",
+        "display_name": "Sealed Siblings",
+        "description": "Defeat the Hollow Knight with Hornet by your side",
+        "percent": 18.9,
+        "hidden": true
+      },
+      {
+        "api_name": "WHITE_DEFENDER",
+        "display_name": "Memory",
+        "description": "Defeat White Defender",
+        "percent": 18.8,
+        "hidden": true
+      },
+      {
+        "api_name": "NAILSMITH_KILL",
+        "display_name": "Purity",
+        "description": "Slay the Nailsmith with the Pure Nail",
+        "percent": 18.6,
+        "hidden": true
+      },
+      {
+        "api_name": "PANTHEON1",
+        "display_name": "Brotherhood",
+        "description": "Complete the Pantheon of the Master",
+        "percent": 17.4,
+        "hidden": true
+      },
+      {
+        "api_name": "PANTHEON2",
+        "display_name": "Inspiration",
+        "description": "Complete the Pantheon of the Painter",
+        "percent": 16.5,
+        "hidden": true
+      },
+      {
+        "api_name": "NIGHTMARE_GRIMM",
+        "display_name": "Ritual",
+        "description": "Defeat the Nightmare King and complete the Ritual",
+        "percent": 16.2,
+        "hidden": true
+      },
+      {
+        "api_name": "PANTHEON3",
+        "display_name": "Focus",
+        "description": "Complete the Pantheon of the Sage",
+        "percent": 12.4,
+        "hidden": true
+      },
+      {
+        "api_name": "NAILSMITH_SPARE",
+        "display_name": "Happy Couple",
+        "description": "Allow the Nailsmith to find a new calling",
+        "percent": 10.2,
+        "hidden": true
+      },
+      {
+        "api_name": "PANTHEON4",
+        "display_name": "Soul & Shade",
+        "description": "Complete the Pantheon of the Knight",
+        "percent": 9.9,
+        "hidden": true
+      },
+      {
+        "api_name": "BANISHMENT",
+        "display_name": "Banishment",
+        "description": "Banish the Grimm Troupe from Hallownest",
+        "percent": 8.2,
+        "hidden": true
+      },
+      {
+        "api_name": "HUNTER_1",
+        "display_name": "Keen Hunter",
+        "description": "Record all of Hallownest's creatures in the Hunter's Journal",
+        "percent": 7.8,
+        "hidden": false
+      },
+      {
+        "api_name": "NEGLECT",
+        "display_name": "Neglect",
+        "description": "Leave Zote to die",
+        "percent": 7.8,
+        "hidden": false
+      },
+      {
+        "api_name": "HUNTER_2",
+        "display_name": "True Hunter",
+        "description": "Receive the Hunter's Mark",
+        "percent": 7.2,
+        "hidden": false
+      },
+      {
+        "api_name": "COMPLETIONGG",
+        "display_name": "Pure Completion",
+        "description": "Achieve 112% game completion and finish the game.",
+        "percent": 7.0,
+        "hidden": false
+      },
+      {
+        "api_name": "MR_MUSHROOM",
+        "display_name": "Passing of the Age",
+        "description": "Aid the Herald in moving on",
+        "percent": 7.0,
+        "hidden": true
+      },
+      {
+        "api_name": "SPEEDRUN_1",
+        "display_name": "Speedrun 1",
+        "description": "Complete the game in under 10 hours",
+        "percent": 6.6,
+        "hidden": false
+      },
+      {
+        "api_name": "SPEED_COMPLETION",
+        "display_name": "Speed Completion",
+        "description": "Achieve 100% game completion and finish the game in under 20 hours",
+        "percent": 5.7,
+        "hidden": false
+      },
+      {
+        "api_name": "SPEEDRUN_2",
+        "display_name": "Speedrun 2",
+        "description": "Complete the game in under 5 hours",
+        "percent": 5.5,
+        "hidden": false
+      },
+      {
+        "api_name": "ENDINGD",
+        "display_name": "Embrace the Void",
+        "description": "Ascend the Pantheon of Hallownest and take your place at its peak",
+        "percent": 5.4,
+        "hidden": true
+      },
+      {
+        "api_name": "STEELSOUL",
+        "display_name": "Steel Soul",
+        "description": "Finish the game in Steel Soul mode",
+        "percent": 4.7,
+        "hidden": false
+      },
+      {
+        "api_name": "STEELSOUL_COMPLETION",
+        "display_name": "Steel Heart",
+        "description": "Achieve 100% game completion and finish the game in Steel Soul mode",
+        "percent": 4.0,
+        "hidden": false
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "216525501",
+      "voted_up": false,
+      "playtime_hours": 107.6,
+      "votes_up": 65,
+      "timestamp": "2026-01-22",
+      "language": "english",
+      "text": "Stop looking at bad reviews and play the game (spoiler-its good)"
+    },
+    {
+      "recommendation_id": "215486783",
+      "voted_up": false,
+      "playtime_hours": 30.4,
+      "votes_up": 32,
+      "timestamp": "2026-01-08",
+      "language": "english",
+      "text": "Hollow Knight is a fantastic indie game. Filled with beautiful and sometimes horrifying environments, astounding soundtrack and combat that is easy to learn but hard to master. BUT, if you are looking for a game to play after work, school to unwind I strongly advise you not to play Hollow Knight. This was my first ever metroidvania/platformer experience and as much as I tried, I did not enjoy it. Before you start awarding this review with \"Jester\" awards I want to acknowledge what is great about this game. Each area is very unique when it comes to enemy types, music, traversal and enviromental hazards. The world of Hallownest is exciting to explore. The story also helps add to the atmosphere"
+    },
+    {
+      "recommendation_id": "219684784",
+      "voted_up": false,
+      "playtime_hours": 14.8,
+      "votes_up": 36,
+      "timestamp": "2026-03-03",
+      "language": "english",
+      "text": "14 hours in, I really tried to give it a fair chance, didn't like it :( So far, most of the gameplay is tedious expoloration, retracking to the same spot, and facing enemies that are tedious instead of difficult. Even the bosses. The game is undoubtably well made, it's just not for me."
+    },
+    {
+      "recommendation_id": "226261771",
+      "voted_up": false,
+      "playtime_hours": 313.8,
+      "votes_up": 11,
+      "timestamp": "2026-05-23",
+      "language": "english",
+      "text": "this game cost a lil too little for the content. . . can i give Team Cherry my money? oh, btw, primal aspids are USELESS and fucking SHIT"
+    },
+    {
+      "recommendation_id": "218266754",
+      "voted_up": false,
+      "playtime_hours": 183.4,
+      "votes_up": 12,
+      "timestamp": "2026-02-14",
+      "language": "english",
+      "text": "I recently beat pantheon 4 which was difficult but the wort part of the game by far have been the primal aspids"
+    },
+    {
+      "recommendation_id": "240294368",
+      "voted_up": false,
+      "playtime_hours": 9.2,
+      "votes_up": 31,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "MYLA FUCKING DIES also stop searching thru negative reviews and buy the fuckass game gng"
+    },
+    {
+      "recommendation_id": "228381278",
+      "voted_up": false,
+      "playtime_hours": 61.1,
+      "votes_up": 24,
+      "timestamp": "2026-06-20",
+      "language": "english",
+      "text": "deepnest!!!!!!! i may be a easily scared loser but deepnest sucks!!!!!! get the game and stop looking at negative reviews"
+    },
+    {
+      "recommendation_id": "240429903",
+      "voted_up": false,
+      "playtime_hours": 52.0,
+      "votes_up": 14,
+      "timestamp": "2026-11-17",
+      "language": "english",
+      "text": "White palace. And the game is to cheap for such a masterpice"
+    },
+    {
+      "recommendation_id": "225374192",
+      "voted_up": false,
+      "playtime_hours": 9.2,
+      "votes_up": 11,
+      "timestamp": "2026-05-13",
+      "language": "english",
+      "text": "I cannot recommend this more highly to anyone comfortable with platforming or who enjoys metroidvanias. I think the majority of people will enjoy the aesthetics, the smooth animations, the challenging enemy patterns, and the rewarding upgrades enough to be able to appreciate the journey and to try until they succeed. However, I cannot recommend the game to the average person. While I enjoyed the parts I played, I struggled (as a casual) to discover where to go, and I definitely struggled against some of the bosses. I have not completed the game and I did enjoy a lot of what I did play. Definitely a skill issue on my part, but it does not change the fact that i would only recommend to people "
+    },
+    {
+      "recommendation_id": "232112202",
+      "voted_up": false,
+      "playtime_hours": 10.5,
+      "votes_up": 6,
+      "timestamp": "2026-08-05",
+      "language": "english",
+      "text": "To be honest, i started my gameplay with the complete wish to like this game, i really did. But unfortunately the game's beautiful atmosphere, music and artstyle was not enough for me to enjoy it. The bosses, at least the ones i fought were actually pretty fun to fight against and they weren't really challenging. BUUUT, the torture u need to go thru to get to these bosses geniunely made me want to kill myself. And the fact that the game has no objectives made it super difficult for me to know where i should progress next which resulted in me taking laps around the whole map for 4 fucking hours in total for absolutely no reason at all. And you could say that that's because i'm a retard and it"
+    },
+    {
+      "recommendation_id": "217616732",
+      "voted_up": false,
+      "playtime_hours": 44.2,
+      "votes_up": 9,
+      "timestamp": "2026-02-05",
+      "language": "english",
+      "text": "I really do like playing this game but I can't for the life of me recommend it to someone that doesn't already like the genre. There are just so many little hiccups and inconveniences that drive newer players mad like the inane walk backs to bosses, flying enemy AI running half a mile away to still hit you, bosses having unreactable jumps to reposition themselves leading to you getting punished, specific points of interest being incredibly out of the way and having a lengthy travel time, etc. The combat, art, platforming, music, story and controls are all incredible and are a majority of why I did want to 100% like this game with no issues, but the fundamental design of this game is just too"
+    },
+    {
+      "recommendation_id": "238616545",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 6,
+      "timestamp": "2026-10-26",
+      "language": "english",
+      "text": "I know this game is widely loved, and I can understand why others like it. It's challenging, the music is nice, the vibe is spooky, and the art is brilliant. But personally, I cannot enjoy this game for the life of me. The gameplay is just, no"
+    },
+    {
+      "recommendation_id": "219583091",
+      "voted_up": false,
+      "playtime_hours": 12.3,
+      "votes_up": 3,
+      "timestamp": "2026-03-01",
+      "language": "english",
+      "text": "i've played for 12 houres and i still don't know what's going on. I don't like the gameplay but that's just my taste. the only reason i contineued was the story but nothing interesting is happening"
+    },
+    {
+      "recommendation_id": "239490640",
+      "voted_up": false,
+      "playtime_hours": 13.7,
+      "votes_up": 14,
+      "timestamp": "2026-11-06",
+      "language": "english",
+      "text": "[b]5.5/10[/b] - I tried, man. I tried. this is my 3rd attempt at this game and I just can't seem to care enough to continue finishing this game. I played every 2D Metroid games, Igavanias (from SotN to Order of Ecclesia) and Will of The Wisps not too long ago. none in those games that I feel so lost of how to progress further like I did in this game. I think the problem I have with this game is, just how big and vast the world is. In other games, when you stuck at someplaces, it doesn't take you too long to go around and find some other way. whereas in this game, you got a lot more area to cover. I get it. backtracking is part of the fun in metroidvanias game but this is just taking it to an"
+    },
+    {
+      "recommendation_id": "215933198",
+      "voted_up": false,
+      "playtime_hours": 7.2,
+      "votes_up": 10,
+      "timestamp": "2026-01-14",
+      "language": "english",
+      "text": "i'm just not really a big fan of all the walking in this game. the exploration aspect itself feels nice. but when i die to the boss and i spawn two cities away cause that's the nearest checkpoint, that doesn't really feel all that great. or when i'm wanting to go to a certain area or location on a map after finishing an objective, and i have to spend 5-10 minutes just getting to that spot i've already been to, that doesn't really feel great either. the bosses are fun. the aesthetics are definitely amazing. the mechanics of this game are top notch as far as game design goes. but there's so much slog in between. it's like watching a really good movie but there's an ad break every few minutes. "
+    },
+    {
+      "recommendation_id": "234404199",
+      "voted_up": false,
+      "playtime_hours": 18.2,
+      "votes_up": 5,
+      "timestamp": "2026-09-03",
+      "language": "english",
+      "text": "game has too many bugs. you got stag beetles, mantises, spiders. its too much to handle"
+    },
+    {
+      "recommendation_id": "235011719",
+      "voted_up": false,
+      "playtime_hours": 12.6,
+      "votes_up": 2,
+      "timestamp": "2026-09-11",
+      "language": "english",
+      "text": "Another one of those games that’s fine if you’re just in it for the scenery and you enjoy going places just for the sake of going there. You’re looking around and clearing rooms but you’re not truly exploring. I love Metroidvanias, I love Souls games and Souls mechanics. This game does neither of those well. The combat is simplistic to the point of boring. I feel like I’m making progress without actually accomplishing much. I’m moving forward, but why? It’s not compelling at all. There’s no hits of dopamine, no mystery, no real reward. Art style, color palette and OST are great. That’s it. I’ll see how long I can stick with it to finish it but right now it feels like I’m wasting my time. We’"
+    },
+    {
+      "recommendation_id": "220697130",
+      "voted_up": false,
+      "playtime_hours": 56.6,
+      "votes_up": 5,
+      "timestamp": "2026-03-14",
+      "language": "english",
+      "text": "Hollow Knight is exceptional. The visuals are fantastic, the backstory and depth of lore. The general playability and size of the environment - all brilliant!! It's one achilles heel, the thing that for me literally ruins the game - are the boss fights. If I have to fight them 20X just to gett he perfect combination of duration and strikes down to pass then I'm just losing interest. And it's the same pattern throughout the game (I have nearly 60 hours in - not a tonne, but not nothing). And yes, sometimes, it could be you have the wrong loadout of charms, some patterns to learn with ech boss. I get that, but it's such a strong pattern THROUGHOUT the game that it really stops me enjoying the "
+    },
+    {
+      "recommendation_id": "222329326",
+      "voted_up": false,
+      "playtime_hours": 2.1,
+      "votes_up": 10,
+      "timestamp": "2026-04-02",
+      "language": "english",
+      "text": "I’ve been playing Hollow Knight for about 2 hours and it still hasn’t really hooked me. I usually play blind because guides kinda ruin the fun, especially for metroidvanias. I’ve beaten a couple bosses, found some charms, but it still feels pretty boring. Also like… why is dash something you have to unlock? That feels so weird. The map doesn’t give me that “wow” , it’s just kinda hard to memorize. Can someone explain when this game actually starts getting fun? I’m kinda losing interest. I don’t even really know what my goal is right now besides just wandering around, killing bosses and mobs, and slowly filling out the map. It feels really repetitive."
+    },
+    {
+      "recommendation_id": "240237782",
+      "voted_up": false,
+      "playtime_hours": 5.6,
+      "votes_up": 16,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "I gave this game soo many chances, but Metroidvania and souls-like games just don't work for me. The art and the soundtracks are beautiful though."
+    },
+    {
+      "recommendation_id": "216038066",
+      "voted_up": false,
+      "playtime_hours": 2.9,
+      "votes_up": 6,
+      "timestamp": "2026-01-15",
+      "language": "english",
+      "text": "I appreciate the game's warm, overall nice atmosphere and creativity of the developers, but Hollow Knight certainly isn't for everyone, and by that I mean the majority of gamers who aren't familiar with platformers. The first few hours of gameplay can be somewhat entertaining, but after a while the game requires you to frequently revisit already discovered areas. It heavily relies on this \"mechanic\". This, at least for me, quickly became boring, especially with you having to parkour your way and/or fight the same enemies to get into certain areas every time you need to comeback there. To understand the complex story you'll propably need to rely on external material, not just the game alone. "
+    },
+    {
+      "recommendation_id": "236461109",
+      "voted_up": false,
+      "playtime_hours": 13.6,
+      "votes_up": 14,
+      "timestamp": "2026-09-29",
+      "language": "english",
+      "text": "I've tried to play this game twice, and I came to conclusion that it's either not for me, or it's lacking in some aspects so much that I can't get over it. I don't have problem with the difficulty, that is set quite nicely, decent challenge without being too hard for more casual players. What I can't stand is the level design and combat and movement in general. The map is just not exciting, long corridors with literally nothing, traversing is monotone, and most importantly save points far away from bosses and kind of everything. It really kills the hype and mood if you need to spend 30 seconds going through the map, either dodging or killing enemies just to get to the boss. The second thing "
+    },
+    {
+      "recommendation_id": "234684727",
+      "voted_up": false,
+      "playtime_hours": 26.2,
+      "votes_up": 8,
+      "timestamp": "2026-09-07",
+      "language": "english",
+      "text": "Looks like a really good game, I really like the platforming, combat, and art style. I originally bought this game for Christmas 2017, unfortunately though this is the game that had me figure out that I just don't really like Metroidvania's. There's not many games out there that I really like watching but NOT actually playing, this is one of them."
+    },
+    {
+      "recommendation_id": "228397043",
+      "voted_up": false,
+      "playtime_hours": 8.4,
+      "votes_up": 6,
+      "timestamp": "2026-06-20",
+      "language": "english",
+      "text": "shiii man icl bought the game and refunded it cuz im ass edit: i rebought the game, im still ass and now i cant refund edit 2: still ass fun game tho"
+    },
+    {
+      "recommendation_id": "232566291",
+      "voted_up": false,
+      "playtime_hours": 53.1,
+      "votes_up": 17,
+      "timestamp": "2026-08-11",
+      "language": "english",
+      "text": "[h3]I liked Hollow Knight and I can't recommend it.[/h3] After more than 50 hours, I think Hollow Knight is not a bad game. I enjoyed exploring Hallownest, discovering new areas, getting stronger, and slowly opening up the map. There is a lot here that deserves the praise this game has received. Unfortunately, by the end I was more frustrated than impressed. I deliberately played without reading anything outside the game because I wanted to discover the world and its story myself. I explored extensively, talked to NPCs, read the texts I found, and tried to understand what had happened to Hallownest. After dozens of hours, I had basically learned that there was a final boss and, for some reas"
+    },
+    {
+      "recommendation_id": "220506838",
+      "voted_up": false,
+      "playtime_hours": 30.4,
+      "votes_up": 18,
+      "timestamp": "2026-03-12",
+      "language": "english",
+      "text": "I'll be honest. This game is made for very specific, almost autistic play styles. The first 20 hours were good, but then it fell flat really fast, as every boss decreases the margin of error significantly. I don’t feel creative when fighting a boss; instead, I feel locked into this “perfect,” fast‑paced style of gameplay that doesn’t allow much room to experiment. I have many examples of this—like bosses auto‑aiming at the player, combined with character delay in jumping, which means you always get hit. You need to die a lot just to learn all the timings, and the devs clearly knew exactly how to punish you. I’ve played Dark Souls, Demon’s Souls, and Elden Ring. Those bosses feel far more rew"
+    },
+    {
+      "recommendation_id": "238486905",
+      "voted_up": false,
+      "playtime_hours": 6.3,
+      "votes_up": 6,
+      "timestamp": "2026-10-24",
+      "language": "english",
+      "text": "I really want to like this game but after playing for hours I just had to ask my self \"Am I even enjoying playing this right now?\". Lets talk about the best parts of the game that I experienced, the atmosphere, music, lore, and bosses are all really well done. I genuinely like the world building while listening to atmosphere and music. However I find that normal enemies are just not appealing and very unfun to fight. You end up killing the same enemies over an over again because they respawn after sometime back to the same spots, they could have made the spawns random atleast. Then there is backtracking, on one side bosses are really fun and mechanically little challeging but if you die have"
+    },
+    {
+      "recommendation_id": "218729587",
+      "voted_up": false,
+      "playtime_hours": 7.5,
+      "votes_up": 9,
+      "timestamp": "2026-02-19",
+      "language": "english",
+      "text": "Чет я не понял эту игру. Скорее не понял почему её так восхваляют. Дал ей 7 часов, но за это время не нашёл ничего, что бы меня в ней удержало. Да, красивый арт-дизайн и неплохая музыка. Ну вроде из плюсов всё. Но всё хорошее в этой игре нивелируют недостатки: -Сюжета нет. Точнее он есть, но в стиле DS, где ничего не понятно и не очень интересно - 80% времени бегаешь без карты, т.к гении на разрабах её обычно дают в конце локации, когда она уже не нужна - чекпоинты очень редкие. Из-за этого дропнул игру собственно. Не понимаю в чем кайф бежать до босса 5 минут, чтобы отлететь от него за минуту. Как будто Бабадзаки добрался до платформеров, чувствуется рука мастера. - Прокачки как таковой нет"
+    },
+    {
+      "recommendation_id": "214894412",
+      "voted_up": false,
+      "playtime_hours": 4.5,
+      "votes_up": 9,
+      "timestamp": "2026-01-02",
+      "language": "english",
+      "text": "Its a very good indie game made by 3 talented people. BUT I highly don't recommend it If your are not a [BIG SHOT] or a TRUE GAMER. If have any mental health, please don't play this game for your own good. and if you don't you about to. The game is very difficult especially bosses or swarms or both It sometimes have BS bench/respawn location which is a huge time waster when you die to a boss and could really way on you mentally.It is easy to miss where and what you need to do or go to progress(for the record i did not get lost in the forgotten crossroad thank your for ASSUMING).I have fun, but hollow knight is the only game made me want to break my controller and consider if i should keep li"
+    },
+    {
+      "recommendation_id": "239675339",
+      "voted_up": false,
+      "playtime_hours": 57.5,
+      "votes_up": 4,
+      "timestamp": "2026-11-08",
+      "language": "english",
+      "text": "Path of pain might just be worse than getting crucified... But the rest of the game is very fun I would recommend this game, but Path of pain is so bad that I would rather tear my own Achilles tendon then play it again. Overall I like this game and I would recommend it."
+    },
+    {
+      "recommendation_id": "240740122",
+      "voted_up": false,
+      "playtime_hours": 29.9,
+      "votes_up": 12,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "This game is not for me not at all, but it does have great art and good lore."
+    },
+    {
+      "recommendation_id": "243743028",
+      "voted_up": false,
+      "playtime_hours": 10.0,
+      "votes_up": 1,
+      "timestamp": "2026-12-13",
+      "language": "english",
+      "text": "Not recommended. The game itself isn't terrible, and I can see why people like the art and world, but it requires massive patience and nerves of steel. It ends up feeling more like a chore than a game. Every single day I played this, it completely ruined my mood definitely wouldn't recommend it unless you genuinely enjoy getting tilted."
+    },
+    {
+      "recommendation_id": "240921931",
+      "voted_up": false,
+      "playtime_hours": 78.9,
+      "votes_up": 6,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "It is probably worth the money in terms of content. My review is negative because the game doesn't really respect the player and their time. The duration is artificially prolonged in so many unnecessary ways. I'd say it's worth to pick it up and play just the main story for however many hours you feel like or maybe some after. I didn't really care about the story all that much, or even the lore. The \"vibe\" is generally nice and that is it for me. The \"optional\" content and achievements are insanely overtuned. Surely not impossible, but just not fun anymore. So yeah, I'd just recommend going at it while it's fun and that's it. It doesn't get much better, only worse in most of the aspects"
+    },
+    {
+      "recommendation_id": "242944206",
+      "voted_up": false,
+      "playtime_hours": 40.3,
+      "votes_up": 4,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "game would've been fun if there were benches by all the difficult boss fights. Unfortunately the game forces you to run a marathon every time you die to a difficult boss which is just awful game design."
+    },
+    {
+      "recommendation_id": "243095606",
+      "voted_up": false,
+      "playtime_hours": 7.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "I have no idea where to go. After playing the game for hours I made it to i dont know which map, it is not even remotely obvious where to go and after spending most of my time in this game trying to find where to go I gave up, never finished it, pretty sure am not even remotely close to the ending of the game, but donnot care at this point."
+    },
+    {
+      "recommendation_id": "240413668",
+      "voted_up": false,
+      "playtime_hours": 31.3,
+      "votes_up": 0,
+      "timestamp": "2026-11-17",
+      "language": "english",
+      "text": "I did not like the controls of this game very much. They felt inconsistent and imprecise. I also thought every bosses where annoying to fight. I never felt satisfied beating any of them. I felt nothing but the relieving of my frustration, and despite there being a lot of frustrations: that still was a barely notable positive sensation. And I do not like the combat and enemy design in general. I do not find it fun. Kept this very brief to stay within the character limit."
+    },
+    {
+      "recommendation_id": "243248920",
+      "voted_up": false,
+      "playtime_hours": 16.1,
+      "votes_up": 1,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "game is good except lost kin boss is so badly designed ruins whole game"
+    },
+    {
+      "recommendation_id": "243040740",
+      "voted_up": false,
+      "playtime_hours": 54.4,
+      "votes_up": 3,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "This game is a waste of time. The only happiness I felt after beating this game was upon the realisation that I would never have to play it again. The main issue for me is that Hollow Knight relies on its 'soulslike' brand too much because thats what makes it marketable. This game attracts alot of people who are just looking for a challenge rather than a good overall gaming experience. As a result of this, the developers have artificially prolonged and bloated this game so much with the long runbacks for boss fights and maps that easily cause you to get lost with no real way of telling the player the next step in their progression. Most of the bosses in Hollow Knight are actually extremely s"
+    },
+    {
+      "recommendation_id": "242799371",
+      "voted_up": false,
+      "playtime_hours": 6.4,
+      "votes_up": 2,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "boring snoozefest, filled with cryptic lore and secret hunting, but if that's your thing then go for it"
+    },
+    {
+      "recommendation_id": "242237921",
+      "voted_up": false,
+      "playtime_hours": 24.4,
+      "votes_up": 0,
+      "timestamp": "2026-11-27",
+      "language": "english",
+      "text": "i fucking hate Metroidvania. FUCK this shity game i will rob every india games and buy all the special editions of AAA games"
+    },
+    {
+      "recommendation_id": "240707735",
+      "voted_up": false,
+      "playtime_hours": 15.8,
+      "votes_up": 1,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "1. Long pointless hallways clearly here for a time grab 2. NUMEROUS back and forth bs that puts Dark souls to shame. 3. Classic shit game made for bitch fans who need the most epic hardest game ever or else its crap. Deflected a spike 1 second to late? Back to the start with ya, oh someone bumped into you? Bye bye health 4. Combat isn't terrible but why the fuck 99% of your mobs attack at a 45 degree angle when I can only swing in 4 directions?! 5. WHERE THE FUCK ARE THE REWARDS?! Beat a boss? who cares move on, nothing notta zip no items, no coins, just a hey we fought nice."
+    },
+    {
+      "recommendation_id": "243448244",
+      "voted_up": false,
+      "playtime_hours": 2.9,
+      "votes_up": 2,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "To easy for a goat like me, should be a little bit harder, aced the game in first time deathless:)"
+    },
+    {
+      "recommendation_id": "243263916",
+      "voted_up": false,
+      "playtime_hours": 70.5,
+      "votes_up": 0,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "This game is definitely a masterpiece. But it has one major flaw, once you have unlocked all the extra masks, vessel fragments, abilities, nail upgrades and nail arts, it becomes impossible to defeat some of the super late game bosses. And the reason i say this is because you just simply cannot gain any more power, once there is a boss that exceeds that power, you just sit at it for hours and hours. I just don't understand what to do at that point, its unimaginably frustrating because its not like you can come back to it later when your stronger, because you are already at your maximum strength. And I guess the only way to beat some of those bosses is to just sit there for hours and try over"
+    },
+    {
+      "recommendation_id": "243259137",
+      "voted_up": false,
+      "playtime_hours": 6.1,
+      "votes_up": 3,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "Gets boring after like 30 minutes of playing and with nothing happening. I would refun it if i could. I still continued after it got boring to see if it gets better but it never did."
+    },
+    {
+      "recommendation_id": "242241403",
+      "voted_up": false,
+      "playtime_hours": 11.8,
+      "votes_up": 1,
+      "timestamp": "2026-11-27",
+      "language": "english",
+      "text": "Got recommended this game by a friend and wow I am really disappointed with this one. A fundamentally tight gameplay loop brought to near ruin by a series of baffling and jarring design decisions. The good - Movement, platforming and combat feel solid... well sort of. - The boss fights are solid and well designed. The Bad - The art style is exceedingly overglazed for this game. Even for a melancholic artstyle, this game is lackluster. In every area the art direction is either one of two things. Either fully comprised of dark washed out color or the exact same but with one le heckin bright color added! How creative! - Artificially gimped progression wherin you need to use \"accessory slots\" ju"
+    },
+    {
+      "recommendation_id": "240605957",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 0,
+      "timestamp": "2026-11-20",
+      "language": "english",
+      "text": "worst game ever. these devs don't know how to make a coherent game at all. maybe instead of taking a million years to make whatever abomination they call silksong is, they should've fixed their game and not drop new players into a labyrinth of ENORMOUS proportions. 0/10 I want my refund, don't check ur fanmail team cherry :)"
+    },
+    {
+      "recommendation_id": "243159769",
+      "voted_up": false,
+      "playtime_hours": 18.1,
+      "votes_up": 3,
+      "timestamp": "2026-12-06",
+      "language": "english",
+      "text": "For a game based around exploration, this game does a shockingly poor job at making it fun. Every environment you come across looks stale and similar, the background and ground is messily overdesigned and unpleasant to look at. This is especially a problem since there is no fast travel in this game making the backtracking in this game abundant and boring. There is also very few save points compared to where you end up exploring, making every run from where you last rested before a death, to where you were exploring run into the same issues. Parts of the map is also unclear in whether you should be able to get past obstacles, come back later once you get another ability, or find another way a"
+    },
+    {
+      "recommendation_id": "240742108",
+      "voted_up": false,
+      "playtime_hours": 296.5,
+      "votes_up": 0,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "i hate this game, this game is the worst thing i have ever laid my eyes upon i twant to be burnt at the stake whenever i play this foul foul game, i was forced to spend all these hours on this game basically torture it was not fun i DO not reccomend"
+    },
+    {
+      "recommendation_id": "240711818",
+      "voted_up": false,
+      "playtime_hours": 18.7,
+      "votes_up": 0,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "Gioco inutilmente difficle. Game play per niente divertente. Belloa lambientazione. Molto meglio ma mille volte proprio ninesols. Sopravalutato"
+    },
+    {
+      "recommendation_id": "243331935",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 1,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "It can be a grate game but my laptop is so bad it unplayble. Celeste and Stardew have run fine so i'm gonna assume this isnt optimised properly but it could be just a bigger game."
+    },
+    {
+      "recommendation_id": "242339307",
+      "voted_up": false,
+      "playtime_hours": 29.2,
+      "votes_up": 0,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "The world is beautifully drawn, but between the way the flat 2D looks of the characters and the noises they made, I felt almost nothing for a single character. Couldn't wait for the game to be over. Seriouslyt overrated game. Even gameplay wise, several QOL issues are there, such as the non-intuitive way the map is displayed. Maybe a good game 10 years ago. In 2026? Skip."
+    },
+    {
+      "recommendation_id": "243675625",
+      "voted_up": false,
+      "playtime_hours": 4.0,
+      "votes_up": 0,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "This game is terrible. It is way too hard (the save points are far too apart from where they should be for this game to actually be enjoyable). Save your money and do not buy this trash."
+    },
+    {
+      "recommendation_id": "243299456",
+      "voted_up": false,
+      "playtime_hours": 4.8,
+      "votes_up": 0,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "Boring. Thought it would be more like ori and the blind forest, but no. I have played 4 hours and still not unlocked any movement tech. It feels like im playing a 2d mario game or jumpking. I tought it would be more about the movement and cool bossfight, but I guess its more about memorizing where you have been and talked to + pathfinding. IDK man. Ultimatly the game is just boring without cool movement tech."
+    },
+    {
+      "recommendation_id": "240834034",
+      "voted_up": false,
+      "playtime_hours": 47.7,
+      "votes_up": 0,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "Beautiful and deeply derivative. It's probably fine."
+    },
+    {
+      "recommendation_id": "243647982",
+      "voted_up": false,
+      "playtime_hours": 33.0,
+      "votes_up": 1,
+      "timestamp": "2026-12-12",
+      "language": "english",
+      "text": "по сути игра стоит 600 рублей но как только вы заходите списывается психика"
+    },
+    {
+      "recommendation_id": "243436302",
+      "voted_up": false,
+      "playtime_hours": 34.7,
+      "votes_up": 0,
+      "timestamp": "2026-12-09",
+      "language": "english",
+      "text": "Hay veces que voy al baño y cago algo que se parece a esto, megamierdón."
+    },
+    {
+      "recommendation_id": "240869537",
+      "voted_up": false,
+      "playtime_hours": 6.5,
+      "votes_up": 0,
+      "timestamp": "2026-11-23",
+      "language": "english",
+      "text": "cool nice pretty beautiful game"
+    },
+    {
+      "recommendation_id": "216231498",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 0,
+      "timestamp": "2026-01-18",
+      "language": "english",
+      "text": "For some reason both my Xbox and SCUF controller don't work well. I will be playing and all of a sudden my character will stop moving and I can't do anything as if the controller shut off. I have gone through properties messing with settings and swapping batteries, plugging and unplugging the controller into my PC and nothing. After about an hour and losing to a boss fight twice because of this I stopped playing. It would be nice to play this game but I might have to try on MnK or on another platform."
+    },
+    {
+      "recommendation_id": "215956262",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 1,
+      "timestamp": "2026-01-14",
+      "language": "english",
+      "text": "I can really see the love and attention that went into this game, I can also see how this game gets its overwhelmingly positive reviews. Sadly Metroidvanias aren't for me cause of my tiktok brain, I can't play games with heavy backtracking. my bad."
+    },
+    {
+      "recommendation_id": "215912253",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 0,
+      "timestamp": "2026-01-13",
+      "language": "english",
+      "text": "Don't think I can even make it an hour of trying this game, I can already tell its not my thing. Lot's of aimless wandering around on top of a useless map/navigation system. I can already see areas of the map I will have to backtrack to at some point. I’m really not trying to invest hundreds of hours like I see some positive reviewers having, or even 50 in a fucking Metroidvania–style platformer. The art is great as well as the soundtrack, but I don't care for the gameplay."
+    },
+    {
+      "recommendation_id": "214747248",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 1,
+      "timestamp": "2025-12-31",
+      "language": "english",
+      "text": "Its not my preferred taste. IT is probably a good game but if you're used to dopamine games like TF2 or CS this isn't really that kind of Game. This is more of a casual game for more focused story purposes. I would really Love to play this more but I just cant seem to gain intrest in it. Overall it really is worth trying out but before you buy it go to a pirated website and play it their and if you enjoy it buy the game (Pirated website Example: Selenite)"
+    },
+    {
+      "recommendation_id": "224306821",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 1,
+      "timestamp": "2026-04-28",
+      "language": "english",
+      "text": "I can't play this game. The mute effect on being hit and the general hit-stop feels like someone is constantly hitting my head. Not in a good way."
+    },
+    {
+      "recommendation_id": "218518523",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 6,
+      "timestamp": "2026-02-17",
+      "language": "english",
+      "text": "very good game, I can see all of the love and effort put into it! metroidvanias are just, simply, not for me."
+    },
+    {
+      "recommendation_id": "217500759",
+      "voted_up": false,
+      "playtime_hours": 1.8,
+      "votes_up": 1,
+      "timestamp": "2026-02-03",
+      "language": "english",
+      "text": "good looking game, but there is absolutely no point of playing it, i mean its cool but if you go in the cave you just walk, walk and walk, you dont go anywhere, you dont have map and its just kinda boring :("
+    },
+    {
+      "recommendation_id": "213358423",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 0,
+      "timestamp": "2025-12-15",
+      "language": "english",
+      "text": "az első 2 óra után unalmas, nagyon overrated és kár volt megvennem"
+    },
+    {
+      "recommendation_id": "221160982",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 6,
+      "timestamp": "2026-03-20",
+      "language": "english",
+      "text": "I think that Hollow Knight is a perfectly round glass ball. In a way, it is satisfying how round it is, but turning it around in your hand you'll soon be bored because there's nothing to it. There's no real texture for your fingers to figure out. No hard or sharp edges that feel satisfying to prod at and wonder how it fits together. It is an overpolished game. Everything in its package is so well polished that it should be amazing but to me it just feels soulless because of it. I don't find the gameplay part of the game interesting. Art style, music, tone, world design, it's all neat. But the actual moment to moment and longterm gameplay is just just an absolute bore to play. If I wanted a m"
+    },
+    {
+      "recommendation_id": "226257091",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 11,
+      "timestamp": "2026-05-23",
+      "language": "english",
+      "text": "Not really my thing unfortunately. It looks great and I fully understand why people like I wish I was one of them. I just wish I could choose my level of difficulty i'm just someone who likes my games on easy mode."
+    },
+    {
+      "recommendation_id": "217130505",
+      "voted_up": false,
+      "playtime_hours": 2.1,
+      "votes_up": 1,
+      "timestamp": "2026-01-30",
+      "language": "english",
+      "text": "There are so many other metroidvanias that I would recommend over this average game. Movement is so slow and clunky with a very restrictive pool of moves and abilities, which is a major sin for this type of genre. The world is gloomy and lacking in details, which might spark your imagination to fill out the gaps, but to me it's just a lazy and barren world. If you are considering playing a metroidvania, please play something like axiom verge, guacamelee, castlevania symphony of the night, castlevania aria of sorrow, touhou luna nights or even the free cave story! There are so many other good games out there, it's such a shame playing a mediocre one that might just about only exceed in sparki"
+    },
+    {
+      "recommendation_id": "217049247",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 2,
+      "timestamp": "2026-01-28",
+      "language": "english",
+      "text": "A true metroidvania with all the backtracking and trying to remember where that weird turn of the map was. Worse, this game has sections that require pixel perfect platforming (especially the white palace). The combat wants to be a souls-like, but the platforming really clashes with the corpse runs. And the dash (which is an unlock after several bosses) does not provide I-frames for dodging. The combat is instead more pixel perfect positioning, far from anything souls-like. I really wanted to like this game, and after a sincere attempt... I hate this game. For hardcore gamers, this might be great, but I have a life, a job, and other hobbies. I don't want a pixel perfect challenge, I want to "
+    },
+    {
+      "recommendation_id": "215669792",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 0,
+      "timestamp": "2026-01-10",
+      "language": "english",
+      "text": "Honestly, I don't get the appeal. Game drops you into a depressing map, there's zero direction about where to go or what to do, I've wandered around for twenty minutes and still have no clue what even the objective is. Without a map, its really just stumbling about a relatively complicated map, without sense of direction. There's a few NPCs who ramble about some cryptic bs, but no help either from them about what even the point is. So yeah, no idea about the rest of the game, but the opening sure is designed atrociously."
+    },
+    {
+      "recommendation_id": "214293630",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 0,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "I didn't understand at all. I just walking around randomly and slaughter mobs. I guess this game not for me."
+    },
+    {
+      "recommendation_id": "214088530",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 0,
+      "timestamp": "2025-12-24",
+      "language": "english",
+      "text": "I bought this game to prepare for Silksong but it wasn't for me. It's a little slow paced for my liking. Despite this, I'm still going to check out Hollow Knight Silksong to see what all the hype was all about. Maybe while it's on sale rn. I'll edit this review after I check the game out. If you're more into fast paced action games like I am, then this one probably isn't for you."
+    },
+    {
+      "recommendation_id": "214037386",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 0,
+      "timestamp": "2025-12-23",
+      "language": "english",
+      "text": "Incredibly overhyped in my opinion. I appreciate the indie grind but this feels generic. The music is okay, the gameplay is okay, the art style is okay. Nothing about this game stands out as anything better than mediocre."
+    },
+    {
+      "recommendation_id": "238432541",
+      "voted_up": false,
+      "playtime_hours": 1.3,
+      "votes_up": 3,
+      "timestamp": "2026-10-24",
+      "language": "english",
+      "text": "5 hours of walking around doing nothing interrupted by genuinely some of the least interesting combat of all time. I tried paying attention to the character dialogue but everyone makes really annoying quirk chungus noises. I should probably mention this game isn't hard at all it's just extremely tedious."
+    },
+    {
+      "recommendation_id": "223894026",
+      "voted_up": false,
+      "playtime_hours": 2.0,
+      "votes_up": 1,
+      "timestamp": "2026-04-23",
+      "language": "english",
+      "text": "[Not A Ragebait] Bought this years ago because of all the hype, but I actually fell asleep playing it. I tried to have fun, but it just wasn't happening. I even bought Silksong with high expectations, hoping it would get me back into this game, but it was incredibly disappointing. If the game wasn't THAT popular, it wouldn't seem so bad, but it's just plain overrated"
+    },
+    {
+      "recommendation_id": "215572080",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 1,
+      "timestamp": "2026-01-09",
+      "language": "english",
+      "text": "overrated game, it's not a big deal, i've been trolling for a long while but this time is serious"
+    },
+    {
+      "recommendation_id": "220606350",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 0,
+      "timestamp": "2026-03-13",
+      "language": "english",
+      "text": "This game is not for me. I have no idea what the objective is, I have no idea how to progress. Waste of an hour"
+    },
+    {
+      "recommendation_id": "216983765",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 2,
+      "timestamp": "2026-01-27",
+      "language": "english",
+      "text": "I'm in the tiny minority here, but incessant hopping, dodging and attacking is not my cup of tea and one hour on this battleground was enough for me (and my right thumb). Note to self: avoid metroidvania games from here on."
+    },
+    {
+      "recommendation_id": "215761943",
+      "voted_up": false,
+      "playtime_hours": 2.6,
+      "votes_up": 1,
+      "timestamp": "2026-01-11",
+      "language": "english",
+      "text": "11/10 !!! Best game ever made... even almost a DECADE Later barely 60% of the playerbase has a main achievement that you get 2 hours in. another thing that i don't get is people complaining about how hard it is... it took them an hour to beat the first boss, two hours of trial and error to beat hornet?! i am too stupid for dark souls, i need 20 attempts to clear trash mobs in elden ring. but i played 2 1/2 hours, dead ass drunk and both the first boss and hornet were super simple two minute fights that i've beaten on the first attempt. extremely overrated, pseudo metroidvania (it's just a platformer with a fucking maze attached to it) 5/10 dropped it after hornet."
+    },
+    {
+      "recommendation_id": "215505865",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 5,
+      "timestamp": "2026-01-08",
+      "language": "english",
+      "text": "Refunded it after an hour. I got interested in Hollow Knight cause boss fights on youtube looked great. And I'm pretty sure there are some fun elements hidden in here. But thats the point: The game purposefully hides everything from you. It does not want you to play its good parts. So instead you spend your time backtracking and getting lost, crossing monochrome rooms which all look the same. This game does not value your time, letting you traverse endless oceans of filler gameplay. Playing something else feels like the better choice here."
+    },
+    {
+      "recommendation_id": "215079090",
+      "voted_up": false,
+      "playtime_hours": 3.0,
+      "votes_up": 1,
+      "timestamp": "2026-01-04",
+      "language": "english",
+      "text": "I know I haven't played a lot but I might not play this again. Combat feels so simple and repetitive. Map is confusing. Feels like this game is super overrated."
+    },
+    {
+      "recommendation_id": "221069570",
+      "voted_up": false,
+      "playtime_hours": 2.6,
+      "votes_up": 1,
+      "timestamp": "2026-03-19",
+      "language": "english",
+      "text": "i baught the game for around 8 bucks and i am very displeased. the game has very little content and is just to hard on some places steel soul mode is just to easy make any damge permanent so it would become a real challange"
+    },
+    {
+      "recommendation_id": "215997395",
+      "voted_up": false,
+      "playtime_hours": 2.0,
+      "votes_up": 1,
+      "timestamp": "2026-01-15",
+      "language": "english",
+      "text": "WASTE OF MONEY, please don't buy this game, it's such a small platformer that is overglazed so please don't waste your money"
+    },
+    {
+      "recommendation_id": "214511324",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 2,
+      "timestamp": "2025-12-29",
+      "language": "english",
+      "text": "- combat is too occlusive, I can't see the enemy after hitting it for a few seconds - the timing for sword swings is a bit awkward - which direction the sword swings when holding multiple keys seems arbitrary - dying is way too punishing. not only do you have to walk back there, but you also have to fight your own ghost, which makes the room harder. what kind of game makes a room harder when you die in it? - nothing about this game makes me want to play it. I haven't been told anything about the story. why should I care? why should I play through the frustration? I haven't been promised anything I want like story - hitboxes aren't super well communicated, how big is that attack actually?"
+    },
+    {
+      "recommendation_id": "224719611",
+      "voted_up": false,
+      "playtime_hours": 13.4,
+      "votes_up": 9,
+      "timestamp": "2026-05-03",
+      "language": "english",
+      "text": "i have not beaten hollow knight, and if we're being honest, i don't really plan on it. the game is fun, it looks nice, and the combat is good. i just really dont like how tedious everything is, and getting around to previous locations is a bore even with fast travel, cause of how hard and annoying it can be to reach them. for these reasons, honestly, i can't recommend it."
+    },
+    {
+      "recommendation_id": "237651551",
+      "voted_up": false,
+      "playtime_hours": 16.1,
+      "votes_up": 18,
+      "timestamp": "2026-10-13",
+      "language": "english",
+      "text": "If you like dying 50 times trying to perfectly time absurd jump puzzles, if you like engaging a boss 50 times until you learn its every move, then this is the game for you"
+    },
+    {
+      "recommendation_id": "224944769",
+      "voted_up": false,
+      "playtime_hours": 13.7,
+      "votes_up": 9,
+      "timestamp": "2026-05-07",
+      "language": "english",
+      "text": "Great boss fights, cool aesthetic, fun platforming. Somewhat challenging, but nothing that takes more than a couple tries to beat. So why am I not recommending? Aimless wandering for hours and hours and hours and hours. No hint as to where to go next, what to do next. And then. You find it! The next area. It will probably have one or two fun platforming challenges and one or two bosses. They're fun, but again, it only takes a couple tries on the bosses, and the platforming challenges can be done in one go. SO, maybe... 5-10 minutes of enjoyable gameplay and then back to tedious wandering? I need a better ratio of fun"
+    },
+    {
+      "recommendation_id": "216663991",
+      "voted_up": false,
+      "playtime_hours": 11.2,
+      "votes_up": 0,
+      "timestamp": "2026-01-24",
+      "language": "english",
+      "text": "I was getting lost o lot but i would say really enjoying this games style, combat and world. The collectibles, are tedious, going to shops that wont sell you items because you dont have enough of another item but also dont tell you anywhere about where to go. What broke it for me was Lost Kin, beating this boss presents you with an option to fight him again, this being in one of the most remote, desolate and annoying to reach areas in the game. After beating Lost Kin on my second try, I'm like, \"Okay, ill do this harder version so i dont have to backtravel here!\" What a mistake. An hour and a half later I'm still fighting this rematch, no difference in moves, just more randomly spawning enem"
+    },
+    {
+      "recommendation_id": "216249451",
+      "voted_up": false,
+      "playtime_hours": 5.1,
+      "votes_up": 0,
+      "timestamp": "2026-01-18",
+      "language": "english",
+      "text": "I see the idea/vision behind the game, but - at the risk of triggering its fans - I think from game design + level design side it is just too amateurishly made, leading to it feeling too unfair (and unfun) to play: - The most obvious is needing to replay such long level segments over and over again (be it from boss fights or from being hit by a spike falling from the ceiling) without giving a reason to do so is nothing but a waste of time - The overall atmosphere and feeling of threat quickly wears off when everything is always too hard. It just turns into an atomsphere of painful slog - People talk about the fun of learning boss attack patterns, but most of them are random and don't show en"
+    },
+    {
+      "recommendation_id": "215432150",
+      "voted_up": false,
+      "playtime_hours": 8.4,
+      "votes_up": 3,
+      "timestamp": "2026-01-07",
+      "language": "english",
+      "text": "I truly tried to enjoy this game. I had heard great things both from my friends and the internet and wanted to see what the hype was about. Over the course of the past few years now, I've made new saves and tried to go in with a positive mindset with this game. And every time it has simply fallen flat. That is the easiest way to describe this game. It falls flat. Feel free to disagree with me but I believe metroidvanias and other styles of games similar to Hollow Knight have four main \"pillars\" they are built upon: exploration, combat, story, and skill progression. I've broken this review down into my problems with all four of these pillars. The movement feels slow and cumbersome even once y"
+    },
+    {
+      "recommendation_id": "235749960",
+      "voted_up": false,
+      "playtime_hours": 5.1,
+      "votes_up": 3,
+      "timestamp": "2026-09-21",
+      "language": "english",
+      "text": "idk i like metroid better. maybe it's just not for me, i feel it lacks a good hook/intro to get me to keep playing past 1st two levels. also 2+ successive deaths forcing you to grind is a huge turnoff."
+    },
+    {
+      "recommendation_id": "217920194",
+      "voted_up": false,
+      "playtime_hours": 4.9,
+      "votes_up": 7,
+      "timestamp": "2026-02-09",
+      "language": "english",
+      "text": "I've tried over and over again to like this game. I really wanted to like this game, I love castlevania but this game is so boring. Sorry. Some people might find more enjoyment then I did but it's just not for me."
+    },
+    {
+      "recommendation_id": "215235761",
+      "voted_up": false,
+      "playtime_hours": 10.4,
+      "votes_up": 6,
+      "timestamp": "2026-01-05",
+      "language": "english",
+      "text": "Game would be great if it wasn't artificially inflated by intentionally dead-ending you constantly with a map system that is next to useless. It's not that it's completely unplayable how it is, but without the use of mapgenie or modding your save file to give you all the map fragments from the start, then you basically just have to aimlessly walk around for a few hours each time you do any meaningful objective in the game. I really don't mind the backtracking to previous areas after you've gained new abilities, but so often you just never find the new abilities because of the map system and you either have to just spend forever looking with very little direction, or you have to go look up wh"
+    },
+    {
+      "recommendation_id": "214897966",
+      "voted_up": false,
+      "playtime_hours": 9.1,
+      "votes_up": 2,
+      "timestamp": "2026-01-02",
+      "language": "english",
+      "text": "I know this game gets a lot of praise for its art and atmosphere, but I have to be the voice of reason for people like me: Do not buy this if you are looking for a way to unwind after a long day at work. I play games to decompress, but Hollow Knight did the exact opposite. The difficulty isn't just \"challenging\"; it feels actively punishing. The \"soul retrieval\" mechanic—where you lose all your currency unless you trek all the way back to where you died—is a miserable experience when you’re already tired. There were several moments where I genuinely wanted to throw my controller at the screen. I’ll be the first to admit it: I sucked at this game. But the game does nothing to help you get bet"
+    },
+    {
+      "recommendation_id": "215600618",
+      "voted_up": false,
+      "playtime_hours": 8.7,
+      "votes_up": 2,
+      "timestamp": "2026-01-09",
+      "language": "english",
+      "text": "shockingly overrated. average game for the most part. I'm sure there's many nice metroidvanias like this, but this emerged for reasons unknown. Some negative reviews are about it's hard and/or frustrating. I can feel some of this because the movement is a bit janky, but it's not a big deal to me. I like challenges, this is not that hard, it's mostly boring. I'm also pretty sure it gets less boring further in the game when you get more abilities etc because these games work like that, but there's better things to do and better games to play instead of getting there. It's the kind of game that bores you for the most part and when you get to the brief fun points your brain retroactively justifi"
+    },
+    {
+      "recommendation_id": "215521340",
+      "voted_up": false,
+      "playtime_hours": 15.9,
+      "votes_up": 1,
+      "timestamp": "2026-01-08",
+      "language": "english",
+      "text": "Awesome visuals & soundtrack. The gamedesign however is not for me. Exploring while the game is being wasteful with my time is a bad combination for me. Others might like it, but running blind into areas where you don't know if you've gotten the mandatory powerups already without a permanent minimap is just annoying."
+    },
+    {
+      "recommendation_id": "215187450",
+      "voted_up": false,
+      "playtime_hours": 5.2,
+      "votes_up": 3,
+      "timestamp": "2026-01-05",
+      "language": "english",
+      "text": "Extremely frustrating design primarily due to extremely long run-backs. Any time you die you are forced to return to the location that you died in order get your money back, so not only do you have to repeat the section in order to continue, you are completely forced to repeat it and don't even have the option to go somewhere else. Dying in a hard game should not punish you with chores. This should be a quick fun game but it has zero respect for your time. I uninstalled it thinking \"I wish Hollow Knight would have let me play it\"."
+    },
+    {
+      "recommendation_id": "216664753",
+      "voted_up": false,
+      "playtime_hours": 17.8,
+      "votes_up": 2,
+      "timestamp": "2026-01-24",
+      "language": "english",
+      "text": "very fun game. 2 issues though, it's HARD and FOG CANYON. I HATE FOG CANYON. FOG CANYON IS HORRIBLE."
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Just in time for Hollow Knight's 9th birthday, Team Cherry rolled out its first update in years, including better support for ultrawide monitors and the Steam Deck screen",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1823825466504062",
+      "snippet": "s reported by GamingOnLinux, Team Cherry delivered its promised ultrawide update to the original Hollow Knight on February 5. The patch is Hollow Knight's first since 2022, and also comes just a few weeks before the ninth anniversary of its launch on February 24. Here are the brief patch notes:.. Read more."
+    },
+    {
+      "source": "steam_news",
+      "title": "Patch Version 1.5.12620 Now Live",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1828441623103525",
+      "snippet": "Patch NotesAdded Traditional Chinese translationFixed low audio volume when navigating the inventory.Fixed alignment for text to not overlap when a wide square key (shift/space/etc) is bound to an action.Fixed overcharmed notches being unintentionally removed in a specific instance.Fixed Radiance's orb attack hitbox lingering slightly longer than i"
+    },
+    {
+      "source": "steam_news",
+      "title": "Hollow Knight gets a patch adding 21:9 & 16:10 resolution support and more",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1823825466499225",
+      "snippet": "Team Cherry have given the original Hollow Knight a fresh coat of paint with a new patch out now to improve various parts of the classic metroidvania. Read the full article here: https://www.gamingonlinux.com/2026/02/hollow-knight-gets-a-patch-adding-21-9-16-10-resolution-support-and-more/"
+    }
+  ]
+}

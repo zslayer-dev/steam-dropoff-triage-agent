@@ -1,0 +1,1150 @@
+{
+  "appid": 1145360,
+  "name": "Hades",
+  "achievements_bundle": {
+    "appid": 1145360,
+    "name": "Hades",
+    "genres": [
+      "Action",
+      "Indie",
+      "RPG"
+    ],
+    "release_date": "17 Sep, 2020",
+    "short_description": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/header.jpg?t=1758127023",
+    "schema_source": "community_fallback",
+    "total_achievements": 49,
+    "achievements": [
+      {
+        "api_name": "AchClearTartarus",
+        "display_name": "Escaped Tartarus",
+        "description": "Clear Tartarus",
+        "percent": 81.7,
+        "hidden": false
+      },
+      {
+        "api_name": "AchClearAsphodel",
+        "display_name": "Escaped Asphodel",
+        "description": "Clear Asphodel",
+        "percent": 72.1,
+        "hidden": false
+      },
+      {
+        "api_name": "AchGreaterCall",
+        "display_name": "Friends in High Places",
+        "description": "Use Greater Call to invoke an Olympian's aid",
+        "percent": 62.1,
+        "hidden": false
+      },
+      {
+        "api_name": "AchUnlockedAllWeapons",
+        "display_name": "Arms Collector",
+        "description": "Unlock each of the Infernal Arms",
+        "percent": 62.1,
+        "hidden": false
+      },
+      {
+        "api_name": "AchClearElysium",
+        "display_name": "Escaped Elysium",
+        "description": "Clear Elysium",
+        "percent": 58.7,
+        "hidden": false
+      },
+      {
+        "api_name": "AchMeetChthonicGods",
+        "display_name": "Chthonic Colleagues",
+        "description": "Fulfill the 'Chthonic Colleagues' Prophecy",
+        "percent": 55.8,
+        "hidden": false
+      },
+      {
+        "api_name": "AchClearAnyRun",
+        "display_name": "Is There No Escape?",
+        "description": "Clear an escape attempt",
+        "percent": 46.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchCrushedThanatos",
+        "display_name": "Death Dealer",
+        "description": "Beat Thanatos by 15 kills or more",
+        "percent": 42.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchSkellyKills",
+        "display_name": "Skelly Slayer",
+        "description": "Slay Skelly 15 times",
+        "percent": 40.2,
+        "hidden": false
+      },
+      {
+        "api_name": "AchWellShopItems",
+        "display_name": "Well Stocked",
+        "description": "Buy 9 'Well of Charon' items in one escape attempt",
+        "percent": 39.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchCerberusPets",
+        "display_name": "Three-Headed Boy",
+        "description": "Pet Cerberus 10 times",
+        "percent": 35.1,
+        "hidden": false
+      },
+      {
+        "api_name": "AchManyBrokerTrades",
+        "display_name": "Day-or-Night Trader",
+        "description": "Trade 20 times with the Wretched Broker",
+        "percent": 34.7,
+        "hidden": false
+      },
+      {
+        "api_name": "AchAccessAdminChamber",
+        "display_name": "Back to Work",
+        "description": "Earn access to and enter the Administrative Chamber",
+        "percent": 34.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchPickedManyBoons",
+        "display_name": "Blessed by the Gods",
+        "description": "Choose 100 different Olympian Boon effects",
+        "percent": 32.9,
+        "hidden": false
+      },
+      {
+        "api_name": "AchMaxedAnyAspect",
+        "display_name": "Blood Bound",
+        "description": "Max any Weapon Aspect",
+        "percent": 31.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchOrpheusSingsAgain",
+        "display_name": "Urge to Sing",
+        "description": "Compel Orpheus to sing again",
+        "percent": 31.4,
+        "hidden": false
+      },
+      {
+        "api_name": "AchForgedBond",
+        "display_name": "Grown Close",
+        "description": "Forge a bond with any character",
+        "percent": 26.2,
+        "hidden": false
+      },
+      {
+        "api_name": "AchFishFromEachBiome",
+        "display_name": "River Denizens",
+        "description": "Catch a fish from each region",
+        "percent": 25.1,
+        "hidden": false
+      },
+      {
+        "api_name": "AchManyCosmetics",
+        "display_name": "Home Makeover",
+        "description": "Pay for 50 jobs from the House Contractor",
+        "percent": 23.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchReachedEnding",
+        "display_name": "The Family Secret",
+        "description": "Complete the main quest in the story",
+        "percent": 23.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchManyQuests",
+        "display_name": "Had to Happen",
+        "description": "Fulfill any 15 Prophecies",
+        "percent": 22.0,
+        "hidden": false
+      },
+      {
+        "api_name": "AchBeatCharon",
+        "display_name": "To Charon's Credit",
+        "description": "Earn a Loyalty Card",
+        "percent": 22.0,
+        "hidden": false
+      },
+      {
+        "api_name": "AchPickedManyHammers",
+        "display_name": "Tools of the Architect",
+        "description": "Choose 50 different Daedalus Hammer enchantments",
+        "percent": 20.2,
+        "hidden": false
+      },
+      {
+        "api_name": "AchFoundSummon",
+        "display_name": "Rare Collectible",
+        "description": "Equip a Chthonic Companion",
+        "percent": 19.9,
+        "hidden": false
+      },
+      {
+        "api_name": "AchWeaponClears",
+        "display_name": "Master of Arms",
+        "description": "Fulfill the 'Master of Arms' Prophecy",
+        "percent": 19.5,
+        "hidden": false
+      },
+      {
+        "api_name": "AchClearRun4thAspect",
+        "display_name": "Weapon of Fate",
+        "description": "Clear an escape attempt with a hidden Weapon Aspect",
+        "percent": 18.8,
+        "hidden": false
+      },
+      {
+        "api_name": "AchFoundKeepsakes",
+        "display_name": "Something From Everyone",
+        "description": "Unlock each standard Keepsake",
+        "percent": 17.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchClearHeatGate",
+        "display_name": "Hold the Onions",
+        "description": "Clear an Infernal Gate without taking damage",
+        "percent": 17.1,
+        "hidden": false
+      },
+      {
+        "api_name": "AchOlympiansCodex",
+        "display_name": "Well Versed",
+        "description": "Fully Unlock the Olympians' Codex entries",
+        "percent": 15.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchAresKills",
+        "display_name": "War-God's Bloodlust",
+        "description": "Fulfill the 'War-God's Bloodlust' Prophecy",
+        "percent": 14.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchSingersReunion",
+        "display_name": "Musician and Muse",
+        "description": "Fulfill the 'Musician and Muse' Prophecy",
+        "percent": 13.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchClearElysiumEM",
+        "display_name": "Champion of Elysium",
+        "description": "Clear Elysium with the 'Extreme Measures' Condition",
+        "percent": 13.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchBuffedPlume",
+        "display_name": "Haste of Hermes",
+        "description": "Get 20% dodge chance with the Lambent Plume",
+        "percent": 12.9,
+        "hidden": false
+      },
+      {
+        "api_name": "AchGreaterCallSpurned",
+        "display_name": "Bad Call",
+        "description": "Use an Olympian's Greater Call against them in a Trial",
+        "percent": 12.7,
+        "hidden": false
+      },
+      {
+        "api_name": "AchBronzeSkellyTrophy",
+        "display_name": "The Useless Trinket",
+        "description": "Earn the first of Skelly's prizes",
+        "percent": 12.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchPurgedLegendBoon",
+        "display_name": "Thanks, But No Thanks",
+        "description": "Purge a Legendary Boon",
+        "percent": 12.0,
+        "hidden": false
+      },
+      {
+        "api_name": "AchEliteAttributeKills",
+        "display_name": "Slashed Benefits",
+        "description": "Fulfill the 'Slashed Benefits' Prophecy",
+        "percent": 11.8,
+        "hidden": false
+      },
+      {
+        "api_name": "AchMirrorAllUnlocked",
+        "display_name": "Nyx's Mirror",
+        "description": "Have at least one rank in each Mirror of Night Talent",
+        "percent": 11.6,
+        "hidden": false
+      },
+      {
+        "api_name": "AchNyxChaosReunion",
+        "display_name": "Night and Darkness",
+        "description": "Fulfill the 'Night and Darkness' Prophecy",
+        "percent": 10.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchSisyphusLiberation",
+        "display_name": "End to Torment",
+        "description": "Fulfill the 'End to Torment' Prophecy",
+        "percent": 9.9,
+        "hidden": false
+      },
+      {
+        "api_name": "ActUnlockedAllAspects",
+        "display_name": "Infernal Arms",
+        "description": "Unlock all Weapon Aspects",
+        "percent": 9.2,
+        "hidden": false
+      },
+      {
+        "api_name": "AchMirrorUpgradeClears",
+        "display_name": "Dark Reflections",
+        "description": "Fulfill the 'Dark Reflections' Prophecy",
+        "percent": 8.9,
+        "hidden": false
+      },
+      {
+        "api_name": "AchReachedEpilogue",
+        "display_name": "One for the Ages",
+        "description": "Reach the epilogue of the story",
+        "percent": 8.4,
+        "hidden": false
+      },
+      {
+        "api_name": "AchMyrmidonReunion",
+        "display_name": "Divided by Death",
+        "description": "Fulfill the 'Divided by Death' Prophecy",
+        "percent": 8.4,
+        "hidden": false
+      },
+      {
+        "api_name": "AchPactUpgradesClears",
+        "display_name": "Harsh Conditions",
+        "description": "Fulfill the 'Harsh Conditions' Prophecy",
+        "percent": 7.7,
+        "hidden": false
+      },
+      {
+        "api_name": "AchBuffedButterfly",
+        "display_name": "Thorn of Thanatos",
+        "description": "Get 30% bonus damage with the Pierced Butterfly",
+        "percent": 7.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchSilverSkellyTrophy",
+        "display_name": "Skelly's Last Lamentations",
+        "description": "Earn the second of Skelly's prizes",
+        "percent": 7.3,
+        "hidden": false
+      },
+      {
+        "api_name": "AchFoundAllSummons",
+        "display_name": "Complete Set",
+        "description": "Earn all Chthonic Companions",
+        "percent": 6.7,
+        "hidden": false
+      },
+      {
+        "api_name": "AchLeveledKeepsakes",
+        "display_name": "Friends Forever",
+        "description": "Max-rank each standard Keepsake",
+        "percent": 5.9,
+        "hidden": false
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "215658914",
+      "voted_up": false,
+      "playtime_hours": 11.6,
+      "votes_up": 15,
+      "timestamp": "2026-01-10",
+      "language": "english",
+      "text": "The graphics, voice acting, and characters are all top notch. The gameplay is good...for a bit. But after making run after run of the same four levels, it quickly lost its appeal for me. Folks who like such things, go for it!"
+    },
+    {
+      "recommendation_id": "214503342",
+      "voted_up": false,
+      "playtime_hours": 25.2,
+      "votes_up": 8,
+      "timestamp": "2025-12-29",
+      "language": "english",
+      "text": "This game is very much a roguelite and not a roguelike. I prefer games like FTL or The Binding of Isaac where every run is a blank slate and the only thing that changes run to run are the items you get and your skill as a player. I really don't know if I'm getting better at Hades as I play it. I've consistently gotten farther in the game and have unlocked quite a bit of stuff, but I feel that's more because the game is spoon-feeding me things like extra lives or bonus health each run. To me it ruins the feeling of progression you feel when you get better at a game because I don't know if I'm getting better or if I'm just grinding out additional resources to make the game easier. Also not a f"
+    },
+    {
+      "recommendation_id": "223066997",
+      "voted_up": false,
+      "playtime_hours": 16.6,
+      "votes_up": 8,
+      "timestamp": "2026-04-12",
+      "language": "english",
+      "text": "Good game, but not for everyone, too repetitive, they are aware of it, but they made the game change with the same enemies and scenarios. Im playing because i cant get a refund, only buy it if you really want to play it, for me it was not worth it."
+    },
+    {
+      "recommendation_id": "224675124",
+      "voted_up": false,
+      "playtime_hours": 32.8,
+      "votes_up": 9,
+      "timestamp": "2026-05-03",
+      "language": "english",
+      "text": "Short version: In theory, Hades offers endless replayability; in practice, it requires it. Long version: I have very mixed feelings about this game, and I hate that I don't like it more than I do. Let's start with the positive. The combat is fantastic and feels amazing. It's snappy and varied and it feels weighty. There's arena hazards, traps, and destructible cover that affects the player as well as enemies, which makes positioning vital and allows for interesting strategies. Bosses are hard at first but when you master them, they become very manageable. The God boon system is compact enough to allow for synergy while still being varied enough to promote experimentation. I also like the art"
+    },
+    {
+      "recommendation_id": "214828926",
+      "voted_up": false,
+      "playtime_hours": 14.4,
+      "votes_up": 10,
+      "timestamp": "2026-01-01",
+      "language": "english",
+      "text": "well here's my hades review after 6ish hours. i don't know how to feel about it. it doesn't really feel like it's a good roguelite. in something like the binding of isaac, you'll pick up your first item and on first glance, it's abysmal dogshit, you're like wtf is this and you'll sulk about it for the next 15 minutes, and then your next item will interact with it in a weird way and you'll be like wtf this is kind of good and then your next item will take it to a new level and through something you couldn't possibly predict, your build is now awesome and unique. while in a different stat based game like diablo, you are mostly looking at how you can stack the most amount of multiplicative modi"
+    },
+    {
+      "recommendation_id": "221595514",
+      "voted_up": false,
+      "playtime_hours": 17.9,
+      "votes_up": 9,
+      "timestamp": "2026-03-24",
+      "language": "english",
+      "text": "writing this after just scraping by heat 20 after 18 hrs of game time First off I don't think hades is a bad game. It's a solid roguelite and the core mechanics are done decently. That being said there's just... nothing that stands out. Weapon varients, attacks, boons(perks) synergizing with one another are just the standard for any roguelike game so I'm not sure why it's being praised so much here. The mechanics are simple and easy to understand but this also makes the gameplay lack depth. Its the standard gameplay loop of attack attack attack dodge, repeat. The story... is uninteresting. I'm a huge greek mythology fan but I feel like the knowledge actually made the story less enjoyable to "
+    },
+    {
+      "recommendation_id": "226377964",
+      "voted_up": false,
+      "playtime_hours": 82.3,
+      "votes_up": 4,
+      "timestamp": "2026-05-25",
+      "language": "english",
+      "text": "I wish Steam had an option to give games stars or something instead the binary \"Would you recommend ...\" Yes / No. For all the positives, this game is way too long if you're interested in the story and getting proper closure (the Epilogue ending) takes forever so at some point is just not worth it. No wonder only 8% of Steam players have gotten this. The game is fun for a while but I miss the times when 30 hours of gameplay was a long game and provided a much deeper and more satisfying story with more meaningful and better written dialogues. Now for the long version of this review. I only started playing this because it's a game based on Greek mythology and I wanted to see what it was about."
+    },
+    {
+      "recommendation_id": "226733376",
+      "voted_up": false,
+      "playtime_hours": 34.1,
+      "votes_up": 9,
+      "timestamp": "2026-05-29",
+      "language": "english",
+      "text": "One of the most overrated games I've played. Incredibly grindy, while I don't find the runs to have enough variation to merit this / maintain engagement. Some incredibly cringy voice acting - Zagreus, Thanatos, Meg. Enjoyed the meta progression but not enough to continue."
+    },
+    {
+      "recommendation_id": "226633656",
+      "voted_up": false,
+      "playtime_hours": 10.2,
+      "votes_up": 3,
+      "timestamp": "2026-05-28",
+      "language": "english",
+      "text": "Too much area damage, beating the game tells you that you didn't actually beaten the game. The easy mod setting starts at 20% and adds 2% after each death. I burned out on this game and after 6 mouth of not touching it, beaten it with cheat engine just to see what ending it has. Don't see much point of grinding it Remembering 10(?) upgrade shops 1 for each god is impossible task for me. Also remembering what each reward is quite difficult also a aloooot of spam from enemies and from player upd: some weird git gut people found this review somehow even tho hades is a story oriented game and not brutal hard so for clarification sake: -In hades 2 you can set initial extra armor given to you by e"
+    },
+    {
+      "recommendation_id": "218469771",
+      "voted_up": false,
+      "playtime_hours": 33.8,
+      "votes_up": 5,
+      "timestamp": "2026-02-16",
+      "language": "english",
+      "text": "start of the game is really amazing but after 20 hours of playing the game offers no new gameplay and you get stuck in a boring loop ."
+    },
+    {
+      "recommendation_id": "215100166",
+      "voted_up": false,
+      "playtime_hours": 2.9,
+      "votes_up": 4,
+      "timestamp": "2026-01-04",
+      "language": "english",
+      "text": "I don't get this game at all, i mean the graphics are stunning the gameplay feels like an infinite loop and feels forcefully repeated but FUN, it's not my cup of tea hence i am avoiding second part, this game should be a lotta fun on a handheld in my opinion"
+    },
+    {
+      "recommendation_id": "228134341",
+      "voted_up": false,
+      "playtime_hours": 2.9,
+      "votes_up": 10,
+      "timestamp": "2026-06-16",
+      "language": "english",
+      "text": "Roguelikes/roguelites: \"Yeah man we got you fam with 50h of content.\" \"How much of that is unique and handcrafted?\" \"About 20% man why?\" I'm exaggerating here, but this kind of padding is why I don't like this genre; it's a way of slapping the content label on something that doesn't even deserve it. And it gets repetitive. Only 2h in and I'm already feeling it."
+    },
+    {
+      "recommendation_id": "223123764",
+      "voted_up": false,
+      "playtime_hours": 22.9,
+      "votes_up": 9,
+      "timestamp": "2026-04-12",
+      "language": "english",
+      "text": "It's insane how much gring is in this game. You grind everything, story, weapons, music, decor. You name it and you can be sure you will grind. It's way too long and repetitive for what it is, every run is the same, the stages, the opponents, almost nothing changes, you just do the same thing over and over again. Writing is aslo poor so I don't really know where the praise for this game comes from."
+    },
+    {
+      "recommendation_id": "217690790",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 16,
+      "timestamp": "2026-02-06",
+      "language": "english",
+      "text": "Boring, overrated and ass, just play binding of isaac."
+    },
+    {
+      "recommendation_id": "220471569",
+      "voted_up": false,
+      "playtime_hours": 129.3,
+      "votes_up": 7,
+      "timestamp": "2026-03-12",
+      "language": "english",
+      "text": "I got this game after loads of people told me it was great, but after 100%ing it, Hades just feels very mid at best. Everything but the gameplay is solid enough that I can see why people would recommend it as a decent game, but the gameplay of Hades is pretty bad imho. This could be due to my personal taste/preference in games, but still, I feel like even if I am setting the bar very low, the gameplay just cannot be described as \"good\" in any way. So main takeaway is that if you have seen enough of the gameplay to know that you will enjoy it, then absolutely buy the game and it will probably become one of your all time favourites, but if you are having doubts about the gameplay, don't get th"
+    },
+    {
+      "recommendation_id": "229139748",
+      "voted_up": false,
+      "playtime_hours": 41.4,
+      "votes_up": 6,
+      "timestamp": "2026-06-29",
+      "language": "english",
+      "text": "Based on my hour count, i think i'm credible enough to review, and honestly it's just so much missed potential. I don't think this game should have been a rogue-like. Hades would have been just fine as a pure dungeon-crawler game with god-like elements, which would have fit much better with the gameplay style that is was trying to go for, in a state which is... kinda bland. Consumambles and upgrades (Taurs Hammers, Boons, Darkness Mirror) feel very stagnant for a rogue-like. They are painfully generic upgrades that act as stat boosts or that slightly changes combat encounters. You don't really need items to progress in Hades, which is kinda drastic, when it's genre's foundations is known for"
+    },
+    {
+      "recommendation_id": "223283166",
+      "voted_up": false,
+      "playtime_hours": 28.8,
+      "votes_up": 3,
+      "timestamp": "2026-04-15",
+      "language": "english",
+      "text": "i came back to the game after not playing for a while and too my surprise my save file had been reset, i had almost completed the game nearly killing the final boss multiple times. then when i returned half the weapons werent unlocked the mirror was almost fully reset and i hadent even escaped asphgodel when i have steam achievements saying i have escaped elysium. the game itself is good but my progress was basically entirely reset"
+    },
+    {
+      "recommendation_id": "218993053",
+      "voted_up": false,
+      "playtime_hours": 18.8,
+      "votes_up": 2,
+      "timestamp": "2026-02-22",
+      "language": "english",
+      "text": "Hades absolutely nails its core elements. The combat feels tight and responsive, the visuals are stunning, and the storytelling is surprisingly rich for a roguelike. Every run feels polished, and the characters and dialogue give the game real personality. That said, after many “almost successful” attempts, I eventually hit a wall. I became so frustrated that I ended up watching the ending on YouTube. That was the moment I realized the game simply doesn’t respect my time. It expects you to repeat the same structure over and over again, and while that’s part of the roguelike formula, it started to feel more exhausting than rewarding. It’s a strange mix of emotions, because fundamentally I love"
+    },
+    {
+      "recommendation_id": "236881790",
+      "voted_up": false,
+      "playtime_hours": 6.4,
+      "votes_up": 6,
+      "timestamp": "2026-10-04",
+      "language": "english",
+      "text": "Gameplay gets boring and repetitive super fast, I wish I would just enjoy it more because all the other aspects of the game seem great, but the gameplay and progression is just so boring to me that I can't bring myself to start another run"
+    },
+    {
+      "recommendation_id": "215752185",
+      "voted_up": false,
+      "playtime_hours": 19.4,
+      "votes_up": 3,
+      "timestamp": "2026-01-11",
+      "language": "english",
+      "text": "good story, looks good, can't be asked to fight the same 20-30 enemies for over 150-200 hours with the only twist being giving them more health or damage. It might be a good game, but i won't stay to find out, even for the ending of the story."
+    },
+    {
+      "recommendation_id": "214043150",
+      "voted_up": false,
+      "playtime_hours": 8.2,
+      "votes_up": 7,
+      "timestamp": "2025-12-24",
+      "language": "english",
+      "text": "Hades is extremely well-crafted, with sharp comedic writing and impressively dynamic dialogue that constantly reacts to your runs, deaths, and choices — that part is genuinely standout. Unfortunately, the roguelike loop and restart-heavy structure never fully clicked for me, and the focus on repeated runs over a sense of forward journey ultimately limited my enjoyment. I respect the craft and polish, but the core loop favors repetition (which I hate - I don't ever want to repeat / go back) and mastery over immersion and exploration, which kept it from being a personal favorite - the first game of 2025 that I have not finished (and I got Hades 2 on sale up next but is now uninstalled as well)"
+    },
+    {
+      "recommendation_id": "242752171",
+      "voted_up": false,
+      "playtime_hours": 6.7,
+      "votes_up": 1,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "Унылый кал. Сори, но выбор во время забега между метой и геймлпеем - это какой-то сюр. Разнообразие усилений богов олимпа мне тоже показалось каким-то скудным, но это вообще не главная проблема боёвки, она просто скучная, порой нечестная, когда на тебя бросают крохотную комнату из 5 активных мобов с бронёй, а ты с ебучим луком, на который тебе не выпало усиление, позволяющее быстро стрелять. Да даже если не с луком - в начале игры, когда у тебя куча всего залочено метой, игра пиздец неоправданно сложная, причём просто цифрами мобов (а, да, тебе даже нормальной возможности эвэйдов не дают, потому в начале у тебя всего 1 дэш, ты их вообще не можешь чейнить))). Единственная причина, которая, ка"
+    },
+    {
+      "recommendation_id": "225083067",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 1,
+      "timestamp": "2026-05-09",
+      "language": "english",
+      "text": "I can play the game normally on Windows using any gamepad. However, when playing on macOS, none of the gamepads are usable, including the Xbox controller recommended by the game. I also hope the game can support all gamepads on macOS, specifically the Fantech Shooter 3 gamepad. if mac can use any game pad i will recomend this to my firend"
+    },
+    {
+      "recommendation_id": "214052152",
+      "voted_up": false,
+      "playtime_hours": 12.8,
+      "votes_up": 16,
+      "timestamp": "2025-12-24",
+      "language": "english",
+      "text": "really fun if you like doing the same thing over and over with no real development."
+    },
+    {
+      "recommendation_id": "216408603",
+      "voted_up": false,
+      "playtime_hours": 38.7,
+      "votes_up": 3,
+      "timestamp": "2026-01-20",
+      "language": "english",
+      "text": "i mean the game is good but it gets to a point where all u want to do is just finish it just to get it over with, i don't like the feeling forced to finish a game u don't feel like playing if u know what i mean"
+    },
+    {
+      "recommendation_id": "215937374",
+      "voted_up": false,
+      "playtime_hours": 42.0,
+      "votes_up": 4,
+      "timestamp": "2026-01-14",
+      "language": "english",
+      "text": "It’s a fucking boring game. All you do is run back and forth, talk to NPCs, exchange one or two lines, then you have to fight your way through just to talk again for another one or two lines. Sometimes you don’t even get to see them again. I don’t know what the hell they’re holding back for. The stages are the same damn stages over and over, just running around the same shit. After the first four hours, I already cleared Hades. The gameplay has nothing new after that, except making enemies stronger or nerfing yourself. As for the skills from each god, it’s basically just changing skins. You’re stuck looping with NPCs who act all aloof, introverted, barely talk, just standing there. It’s anno"
+    },
+    {
+      "recommendation_id": "240686049",
+      "voted_up": false,
+      "playtime_hours": 7.8,
+      "votes_up": 6,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "Yeah. I'm here to say what every other negative rating has said already. Fun at first, then the repetitiveness get tedious. Too much grind and it's not rewarding. You don't feel the grow or that you're getting stronger and unlocking more and more; at least it's not felt enough to make starting from the very beginning each time worth it. Maybe it's not objectively bad, it's just not for everyone, but it is absolutely overrated."
+    },
+    {
+      "recommendation_id": "216529792",
+      "voted_up": false,
+      "playtime_hours": 27.0,
+      "votes_up": 5,
+      "timestamp": "2026-01-22",
+      "language": "english",
+      "text": "\"Did I ever tell you what the definition of insanity is?\" - Vaas The first time I beat this game it was genuinely fun. Then you realize you gotta beat it 9 more times to get the ending and it's a complete snooze after that. Unlike Risk of Rain 2, this game just gets more repetitive each run until you are basically going insane from boredom. There's no depth to combat and hardly any variation to the gameplay. It's not terrible, but it feels like a mobile game."
+    },
+    {
+      "recommendation_id": "225188747",
+      "voted_up": false,
+      "playtime_hours": 6.5,
+      "votes_up": 3,
+      "timestamp": "2026-05-10",
+      "language": "english",
+      "text": "I've just now finished trying a playthrough with every weapon type, so I guess I can leave a review. I thought I would enjoy this game a lot. I have played Diablo 3 at a pretty high level, for probably thousands of hours (so similar gameplay type), and I've beaten Rogue Legacy 1 and 2 (so, similar \"rogue-lite\"-ish loop), and also beaten Dead Cells on ng+1 and maybe +2. Specifically I have even done the huge grind in RL2 to do all of the secret postgame bosses, and have done the same on RL1. But frankly I can only tolerate this game (barely) while I'm also watching a Youtube video in another monitor. It's so bloody boring to sit there and have to grind all the way up to where I was at previou"
+    },
+    {
+      "recommendation_id": "232472721",
+      "voted_up": false,
+      "playtime_hours": 9.7,
+      "votes_up": 10,
+      "timestamp": "2026-08-10",
+      "language": "english",
+      "text": "I'm sorry, I tried, I really did try to like this game, and it is great! Until you try to play it for fun. The gameplay loop is really unrewarding, rather than feeling like I get better or stronger after each run, I just feel demotivated, all because the upgrades are nearly worthless and lose a lot of value later on. Now, one might argue that I'm just supposed to get better. Nothing wrong with that! I don't mind difficult fights. But then why add all those upgrades if the game is clearly more focused on you getting better instead of getting more upgrades? The whole point of these games is that you get as far as possible to get as much currency as possible to get as strong as possible after t"
+    },
+    {
+      "recommendation_id": "243764472",
+      "voted_up": false,
+      "playtime_hours": 9.7,
+      "votes_up": 0,
+      "timestamp": "2026-12-14",
+      "language": "english",
+      "text": "The game is fine and has great player feedback to it, my main problem are the bosses, the game's main focus. The bosses hit very hard near the end of around a 1 hour run, killing you in like two or three hits. And because of how fast the bosses are, it makes learning their patterns extremely frustrating to a new player. This is sort of remedied by the fact that you can get meta-progression so you will [i]eventually[/i] get a successful run, but that's only if you stick with the game enough to do that. (Oh, and it also cranks up numbers on enemies/bosses because it expects you to have meta-progression. Roguelite at it's worst.) With a game as frustrating to learn it's bosses as Hades, it made"
+    },
+    {
+      "recommendation_id": "243700354",
+      "voted_up": false,
+      "playtime_hours": 15.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-13",
+      "language": "english",
+      "text": "Honestly I don't think I want to finish the rest of the game. Not my type of game. Wouldn't recommend it to people who don't like rogue-likes. Music is good and the game is fun. But I get bored."
+    },
+    {
+      "recommendation_id": "242958089",
+      "voted_up": false,
+      "playtime_hours": 2.7,
+      "votes_up": 1,
+      "timestamp": "2026-12-03",
+      "language": "english",
+      "text": "I dont see what all the fuss was about. Finally gave this a go and its super average at best. controls are clunky game is repetative as hell and the enemies are boring in design"
+    },
+    {
+      "recommendation_id": "243534053",
+      "voted_up": false,
+      "playtime_hours": 1.3,
+      "votes_up": 0,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "Really good art, fun voice acting, So much extraneous joy crammed into everything BESIDES, having a fun progression that doesn't feel like a tedious difficulty spike every milestone. It's really not for me. I'm not a Roguelike / lite person, I'm sick of it, I don't want to loop the same long length of gameplay over and over again with no sense of progression until I 'get it right'. I don't think the LITE elements help me because, it's just grinding away to get more of the things, doing the same thing over and over again. The variance doesn't feel like variance. I hate feeling like I need to look at stats and be like, oh this is a great thing to pick. I want to play a fucking game, I feel lik"
+    },
+    {
+      "recommendation_id": "241079096",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 0,
+      "timestamp": "2026-11-24",
+      "language": "english",
+      "text": "Former Epic exclusive. When it comes to mobile, it was released as an iOS exclusive, and available exclusively through Netflix. Due to the nature of subscription based services, it has only been available that way for about one year, until it was removed, and it's currently unavailable anywhere outside of PC and consoles. Obviously when it comes to PC it came to Steam later, after they took the Epic bribe money. They sure are willing to screw their customers if the bribe is high enough."
+    },
+    {
+      "recommendation_id": "242806584",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 0,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "It's fine. It's a very average roguelike. If you like standard hack and slash stuff, and roguelite progression, and tumblr greek pantheon fanfic, this is the exact middle of that venn diagram. If you don't REALLY like those things, this game is not going to convince you. I had seen this game before, thought it looked just OK, but I heard over and over that it was one of the best games ever, so I bought it, and it was just OK. It doesn't run particularly well for how low fidelity the graphics are. The combat is not abnormally satisfying. The writing is almost uncannily empty. The gameplay is exactly what it looks like."
+    },
+    {
+      "recommendation_id": "240392958",
+      "voted_up": false,
+      "playtime_hours": 46.6,
+      "votes_up": 6,
+      "timestamp": "2026-11-17",
+      "language": "english",
+      "text": "probably one of the worst over hyped roguelikes i have every played on this blue marble, the only thing going for it is the voice acting, art work, and story, strip that a way and you have a rotten core with zero potential of even being anything worth while."
+    },
+    {
+      "recommendation_id": "243097303",
+      "voted_up": false,
+      "playtime_hours": 2.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "Super repetitive and quickly boring. Glad I got it very cheap else would've felt like a total rip off"
+    },
+    {
+      "recommendation_id": "243461023",
+      "voted_up": false,
+      "playtime_hours": 12.3,
+      "votes_up": 0,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "It's overrated and not very fun."
+    },
+    {
+      "recommendation_id": "243473620",
+      "voted_up": false,
+      "playtime_hours": 44.3,
+      "votes_up": 0,
+      "timestamp": "2026-12-10",
+      "language": "english",
+      "text": "I don't get the hype. I find this game super boring."
+    },
+    {
+      "recommendation_id": "240718646",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 2,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "This would have been so much better as a metroidvania."
+    },
+    {
+      "recommendation_id": "241103920",
+      "voted_up": false,
+      "playtime_hours": 7.6,
+      "votes_up": 0,
+      "timestamp": "2026-11-24",
+      "language": "english",
+      "text": "Too random and grindy"
+    },
+    {
+      "recommendation_id": "243526758",
+      "voted_up": false,
+      "playtime_hours": 8.2,
+      "votes_up": 1,
+      "timestamp": "2026-12-11",
+      "language": "english",
+      "text": "no thanks,, not any more"
+    },
+    {
+      "recommendation_id": "243034331",
+      "voted_up": false,
+      "playtime_hours": 27.8,
+      "votes_up": 0,
+      "timestamp": "2026-12-04",
+      "language": "english",
+      "text": "Rinse and repeat!"
+    },
+    {
+      "recommendation_id": "243147994",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "don't waste your money"
+    },
+    {
+      "recommendation_id": "241112577",
+      "voted_up": false,
+      "playtime_hours": 33.8,
+      "votes_up": 0,
+      "timestamp": "2026-11-24",
+      "language": "english",
+      "text": "rew"
+    },
+    {
+      "recommendation_id": "215273819",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 1,
+      "timestamp": "2026-01-06",
+      "language": "english",
+      "text": "Screen constantly looks full and makes it hard to see stuff. Upgrades between matches make it hard to know when your better or just played more. Upgrades feel very boring because theres not much of that insane combo feeling."
+    },
+    {
+      "recommendation_id": "222870556",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 2,
+      "timestamp": "2026-04-09",
+      "language": "english",
+      "text": "This is a cool concept, but whoever this game is for, in art, gameplay, or pacing, it's not me. The story feels uninteresting, rooms are repetitive, and combat is mostly single attack spam. I think it's most damning when you look at a game almost identical in format, like Cult of the Lamb, whose combat feels smooth, satisfying, and exciting. Maybe it's partly the art or animations, but I'm just really not a fan. There's a very limited selection of permanent buffs when you complete runs, but because temporary buffs usually aren't impactful enough to make builds, individual runs aren't exciting or unique enough to warrant that buildup. Overall, it just ends up wasting a lot of players' time, f"
+    },
+    {
+      "recommendation_id": "226345578",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 2,
+      "timestamp": "2026-05-24",
+      "language": "english",
+      "text": "Not recommended. I can see the polish, but the core loop does nothing for me. Run through random rooms, mash through combat, die, return, upgrade, repeat. If this is the point, then I find it tedious. I like mastery loops when replaying makes the same authored level cleaner and more cinematic. Clearly not a bad game, but wildly overrated for me. Refunded."
+    },
+    {
+      "recommendation_id": "219950508",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 7,
+      "timestamp": "2026-03-06",
+      "language": "english",
+      "text": "I cant understand the hype around this game, combat is terrible, its repetitive, its not fun at all"
+    },
+    {
+      "recommendation_id": "220600985",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 4,
+      "timestamp": "2026-03-13",
+      "language": "english",
+      "text": "It seems like a fine game, several friends recommended it and really enjoyed it but I just haven't been able to understand why, game play is okay, story feels a bit lacking, wouldn't call it a bad game just can't say I'd recommend it."
+    },
+    {
+      "recommendation_id": "214189298",
+      "voted_up": false,
+      "playtime_hours": 2.6,
+      "votes_up": 1,
+      "timestamp": "2025-12-25",
+      "language": "english",
+      "text": "Its so borring to start from the very beginning over and over again... not my game"
+    },
+    {
+      "recommendation_id": "224529353",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 1,
+      "timestamp": "2026-05-01",
+      "language": "english",
+      "text": "Whilst I think this is the best of the Supergiant games, I still think it is very lacking and not a patch on the best 80s and 90s 2D action games. I'll definitely give it credit for the fact that its combat is fast and satisfying. I wouldn't necessarily call it good, because it has other issues, but in isolation the feel of it is good. And I'll also give it credit for a really cool story and some really cool characters. All the gods that they include here come with a lot of personality, and I really like that aspect of it. But it's a typical grind-to-win modern game. This isn't about skill, this is just about repetitively doing the same mash and dash over and over to you level up enough to p"
+    },
+    {
+      "recommendation_id": "232085967",
+      "voted_up": false,
+      "playtime_hours": 0.7,
+      "votes_up": 1,
+      "timestamp": "2026-08-05",
+      "language": "english",
+      "text": "it just feels like a tedious mobile slasher game with no deeper purpose. every level is the same but with different enemies. i wish i could enjoy playing this but nah."
+    },
+    {
+      "recommendation_id": "224301260",
+      "voted_up": false,
+      "playtime_hours": 1.3,
+      "votes_up": 0,
+      "timestamp": "2026-04-28",
+      "language": "english",
+      "text": "Beautiful artwork, but I didn't find the gameplay loop engaging and sometime the camera gets in the way of the action."
+    },
+    {
+      "recommendation_id": "216130245",
+      "voted_up": false,
+      "playtime_hours": 0.5,
+      "votes_up": 0,
+      "timestamp": "2026-01-17",
+      "language": "english",
+      "text": "I could see why this game is popular but it just didn't click with me. I didn't enjoy the gameplay loop and for some reason it runs very poorly on my rig which is odd because my setup isn't that outdated i've got a 3060, 32gig ram, and an Intel(R) Core(TM) i7-12700F. When there's more than a few enemies on screen and I attack the game lags out, I've updated drivers, reinstalled, and done every type of troubleshooting and it still doesn't run properly. I play much more intensive games without this issue. Game and it's sequel is a refund and pass for me unfortunately I wanted to like this but just didn't"
+    },
+    {
+      "recommendation_id": "221510538",
+      "voted_up": false,
+      "playtime_hours": 0.6,
+      "votes_up": 2,
+      "timestamp": "2026-03-23",
+      "language": "english",
+      "text": "For some this would be a fun game, it has intersting cartoony aesthetics. I don't like hack and slash and found it uninteresting and the dialogue pointless. I did find the creative design a bit weird. The enemies i faced were super generic and it didn't really lean into the greek mythos much so it didn;t seem my cup of tea"
+    },
+    {
+      "recommendation_id": "228027871",
+      "voted_up": false,
+      "playtime_hours": 2.0,
+      "votes_up": 3,
+      "timestamp": "2026-06-15",
+      "language": "english",
+      "text": "I completely understand why people LOVE Hades... it's just not for me. The premise is simple: you replay the stages of hell to escape your father and win your freedom. But the core roguelite loop of repeating the same areas over and over, with slightly shuffled enemies just to unlock tiny fragments of the story? Not my favorite. The story is fine, but I don't have the patience to grind through multiple runs for small story beats. I died about 8 times before clearing my first run, and by that point, I was pretty much done. Gameplay-wise, it's solid enough. You use a variety of weapons, like spears, swords, and shields, to clear out rooms. Clearing a room gives you an award, whether it's gold,"
+    },
+    {
+      "recommendation_id": "223837343",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 2,
+      "timestamp": "2026-04-22",
+      "language": "english",
+      "text": "This game is visual clutter monster and an accessibility nightmare. It is so difficult to track what's happening on screen, in and out of battle. I like the gameplay and completed the game, but absence of visual clarity ruins the experience. The second game is even worse btw"
+    },
+    {
+      "recommendation_id": "221709349",
+      "voted_up": false,
+      "playtime_hours": 2.1,
+      "votes_up": 2,
+      "timestamp": "2026-03-26",
+      "language": "english",
+      "text": "this game gets too much love, its extremely full of itself as far as roguelikes go. When I lose a run in a roguelike, i want to start the next run pretty much instantly, but in this one they expect you to run 15 seconds through a building every time bare minimum, and most of the time theres npc's you gotta talk to too. Its trying to be a story game and a roguelike at the same time and failing at both. far too few weapons to be interesting, and the powers aren't fun to play with either, they're tiny bonuses that don't really stack and don't change things much if at all, and if they do its only to make things worse, like the upgrade for the bow that takes away your charged shot to let you fire"
+    },
+    {
+      "recommendation_id": "222247657",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 0,
+      "timestamp": "2026-04-01",
+      "language": "english",
+      "text": "If you like roguelites or you like the idea of having to replay through the entire game every single time you die, then this will be great for you. The presentation, characters and game play are all absolutely quality. Even though you technically don't lose anything each run, and you get a little stronger each time through upgrades etc, I just couldn't face replaying the same levels over and over just to inch a little further in the overall progression of the game. You'll be replaying the same levels, enemies and bosses. Some people love it and I say fair play to them. This is my first ever roguelite and I heard Hades was good introduction into the genre, and I have to say, this game and gen"
+    },
+    {
+      "recommendation_id": "215413594",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 2,
+      "timestamp": "2026-01-07",
+      "language": "english",
+      "text": "Played for 16 minutes until I could not endure the GOD AWFUL dialogue in this game. Literally anime tier, netflix-ass millenial writing. Aren't these people supposed to be gods or some sh*t? Why do they all talk like people who grew up in California? Maybe there's an interesting game somewhere in here but I can't bro. I've seen better acting on a KSI smash or pass video on YouTube"
+    },
+    {
+      "recommendation_id": "236990848",
+      "voted_up": false,
+      "playtime_hours": 2.2,
+      "votes_up": 0,
+      "timestamp": "2026-10-05",
+      "language": "english",
+      "text": "I really don't get the hype. It's well built, but not that satisfying or deep. I will give it another try when I clear out my back catalogue, but so far I'm disappointed."
+    },
+    {
+      "recommendation_id": "218869703",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 1,
+      "timestamp": "2026-02-21",
+      "language": "english",
+      "text": "The game is clearly well made, with strong visuals and smooth combat. However, I realized that the roguelike structure and constant repetition are simply not my cup of tea. Restarting runs and the style of progression didn’t feel rewarding to me personally. This comes down to personal preference rather than quality. Fans of roguelikes will likely enjoy it, but it wasn’t the right fit for me."
+    },
+    {
+      "recommendation_id": "213822269",
+      "voted_up": false,
+      "playtime_hours": 1.7,
+      "votes_up": 1,
+      "timestamp": "2025-12-21",
+      "language": "english",
+      "text": "Repetitive! Same bosses, same mobs, mostly the same dialogues, and a very boring story. The game doesn't feel rewarding for your endless cycle of the same bullshit."
+    },
+    {
+      "recommendation_id": "235705303",
+      "voted_up": false,
+      "playtime_hours": 0.8,
+      "votes_up": 0,
+      "timestamp": "2026-09-20",
+      "language": "english",
+      "text": "Game looks quite colorful and stunning whoever the gameplay is very repetitive and monotonous. You’ll find yourself dying over and over again I can’t deal with that cuz that’s a buzzkiller for me I want to progress and not to replay one and the same spot time after time"
+    },
+    {
+      "recommendation_id": "234711751",
+      "voted_up": false,
+      "playtime_hours": 0.9,
+      "votes_up": 4,
+      "timestamp": "2026-09-07",
+      "language": "english",
+      "text": "This game is repetitive garbage, extremely boring. There are much better rouglites than this omg, such an overhyped piece of garbage."
+    },
+    {
+      "recommendation_id": "216061521",
+      "voted_up": false,
+      "playtime_hours": 2.9,
+      "votes_up": 1,
+      "timestamp": "2026-01-16",
+      "language": "english",
+      "text": "in all honesty, i would probably give it a thumbs up by a small margin but purely bc of its love its a dislike. Now i enjoyed this game, dont get me wrong. Maybe it's the lackluster story i experienced, or the 5 dollar mobile game ass combat, or maybe i just don't like roguelites. but SOMETHING about this ame doesent sit right. so kill me for giving it a thumbs down, i dont care. it's a decent game. buy it if you like rougulites or its on a deep sale"
+    },
+    {
+      "recommendation_id": "220050524",
+      "voted_up": false,
+      "playtime_hours": 2.1,
+      "votes_up": 0,
+      "timestamp": "2026-03-07",
+      "language": "english",
+      "text": "Who actually enjoys Norse Mythology? Like actually, who enjoys it? Not a complaint, I'd just love to have someone to talk to"
+    },
+    {
+      "recommendation_id": "229051847",
+      "voted_up": false,
+      "playtime_hours": 12.7,
+      "votes_up": 3,
+      "timestamp": "2026-06-28",
+      "language": "english",
+      "text": "Most overrated, boring and repetitive game i have ever played. Unless you want to grind the same 5 locations for hundred of hours without feeling like having not made any progress to complete the game, then do not buy this game. Also the dialogue are soo cringe in a Greek setting with Gods. 0/10"
+    },
+    {
+      "recommendation_id": "234077920",
+      "voted_up": false,
+      "playtime_hours": 17.2,
+      "votes_up": 6,
+      "timestamp": "2026-08-30",
+      "language": "english",
+      "text": "Let me preface by admitting that I'm not a fan of rogue-like games as I find the games' gameplay repetitive and story aspects to be generally weaker than other genre (e.g. RPG). I gave Hades a try since the reviews were glowingly good but unfortunately, it's just not enjoyable experience for me. You will attempt the first 25%-50% progress many many times. Some rogue-like games are forgiving, by allowing you a shortcut to new areas once you beat certain bosses - but no, Hades requires to play from the first level EVERY time. you literally start from the very beginning even if you die at the final boss. Some early bosses even gets buffed up (alternate versions) once you beat them, which makes "
+    },
+    {
+      "recommendation_id": "236277193",
+      "voted_up": false,
+      "playtime_hours": 8.3,
+      "votes_up": 2,
+      "timestamp": "2026-09-26",
+      "language": "english",
+      "text": "This game has phenomenal voice acting. But the actual gameplay is really boring. There's no build variety with the boons. Each boon just buffs something. Nothing gets changed in a meaningful way. Same with the weapons, they change minor things but in the end, the game ends up with you just spamming left click and dash."
+    },
+    {
+      "recommendation_id": "226448079",
+      "voted_up": false,
+      "playtime_hours": 19.1,
+      "votes_up": 0,
+      "timestamp": "2026-05-26",
+      "language": "english",
+      "text": "great game, but difficulty feels unfair and kinda mid, punish you for all and honestly does not give you more enough things to makes you feel powerful. the rest of the game is amazing, art, music and characters. is one of the most beautiful games i have ever play in my life, a fantastic roguelike. but after all i cant stand with a game that just does not treat you as a normal person and give u a fair combat but just unfair and unbalance shit scenarios. anyways i will always say this game offers you more than that and is totally worth for the other things, easily one of the best roguelike and indie."
+    },
+    {
+      "recommendation_id": "214301146",
+      "voted_up": false,
+      "playtime_hours": 3.9,
+      "votes_up": 0,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "I've played a lot of Rouge likes lites looters ect... Nunholly is better sorry gang"
+    },
+    {
+      "recommendation_id": "213666314",
+      "voted_up": false,
+      "playtime_hours": 14.8,
+      "votes_up": 0,
+      "timestamp": "2025-12-19",
+      "language": "english",
+      "text": "I think i should stop writing reviews before playing the games even though i thought i knew many things about them So Hades is basically Bastion (devs' first game) with greek setting and very poorly implemented roguelike loop Artstyle and music are gorgeous, but man the game is basically the primary example of \"Dont judge the book by it's cover\" because it's literally making you play 2 hours before you can refund it such bad implementation of metaprogression, ~9 different resources to spend, are you tripping? FISHING???? also even though im not greek, im armenian, but seeing a culture so close to mine being represented so good yet so poorly to enjoy, i'm insulted to see it, it's not like ass"
+    },
+    {
+      "recommendation_id": "231534088",
+      "voted_up": false,
+      "playtime_hours": 17.2,
+      "votes_up": 3,
+      "timestamp": "2026-07-28",
+      "language": "english",
+      "text": "Seems to repetitive, kinda hard to progress. So basically you will grind for resources what you will spend for just a little better grind, for this it feels more like a idle clicker game than hack and slash"
+    },
+    {
+      "recommendation_id": "228252713",
+      "voted_up": false,
+      "playtime_hours": 9.5,
+      "votes_up": 6,
+      "timestamp": "2026-06-18",
+      "language": "english",
+      "text": "4/10 The combat is repetetive and boring. Dodge all over the place and attack over again. The rougelike element does have some variety but I think its a lot of repetition anyways. The story is not interesting either. I do think the proffesional reviewers are way off on the praise with this game. No its not a top 100 game unless you are a fan of rougelikes, so its a niche game and not for everyone."
+    },
+    {
+      "recommendation_id": "227208455",
+      "voted_up": false,
+      "playtime_hours": 4.7,
+      "votes_up": 3,
+      "timestamp": "2026-06-05",
+      "language": "english",
+      "text": "The game's great, except the gameplay is the most uninspired and boring \"action roguelite\" gameplay of all time. The writing, music, and voice acting are incredible, and the art is simply gorgeous, but the gameplay is just so bland that I felt like I was forcing myself through runs just to see the story unfold. If you're new to the roguelite genre I'd highly recommend it, but if you're like me and you've played a million and one different roguelites just give it a pass."
+    },
+    {
+      "recommendation_id": "222509807",
+      "voted_up": false,
+      "playtime_hours": 4.2,
+      "votes_up": 1,
+      "timestamp": "2026-04-04",
+      "language": "english",
+      "text": "Игра - унылое говно. В Доте 2 и то в разы интереснее ивентовый рогьюлайк сделали. Прям тряска, от беспомощности сюжета, до выкрученной на максимум сложности. Игра должна легко и РАДОСТНО проходиться, легко, налегке, на чилл вайбах, ЕСЛИ ты зашёл с таким настроением, то оно так и должно идти. Эта дебильная игрушка - из-за тупости разрабов - такого не позволяет. Мерзкий калыч. Подождём Выблядосов Выблядковичей, которые трясущимися руками побегут ставить \"have found this review funny\". Это ведь реально блеклая, никчемная игрулька. Как ЭТО получило Игру Года?.."
+    },
+    {
+      "recommendation_id": "236587963",
+      "voted_up": false,
+      "playtime_hours": 8.9,
+      "votes_up": 2,
+      "timestamp": "2026-10-01",
+      "language": "english",
+      "text": "Not my cup of tea. Too much happening on screen and somehow confusing whether it's you abilities or enemy attack. Dialogue seems to put on 1.5 speed. Aside from that I do believe it's an awesome game"
+    },
+    {
+      "recommendation_id": "221341567",
+      "voted_up": false,
+      "playtime_hours": 8.0,
+      "votes_up": 3,
+      "timestamp": "2026-03-22",
+      "language": "english",
+      "text": "I think I just expected too much from the game, given the overwhelmingly positive reviews. This is a decent roguelike, but it gets repetitive fairly quickly compared to other ones I've played (e.g. Noita), and it just got boring. Aside from that, the developers also made some politically motivated art & story decisions that didn't sit well with a number of people. All in all, it's not a bad game by any means, and it's probably worth it on sale for $5-10, but it's also not a perfect masterpiece like one might infer from its steam ratings."
+    },
+    {
+      "recommendation_id": "222226335",
+      "voted_up": false,
+      "playtime_hours": 13.9,
+      "votes_up": 3,
+      "timestamp": "2026-04-01",
+      "language": "english",
+      "text": "Games fun sometimes but the janky hitboxes and dudes constantly flinging shit from out of view is annoying as fuck"
+    },
+    {
+      "recommendation_id": "223355778",
+      "voted_up": false,
+      "playtime_hours": 14.9,
+      "votes_up": 5,
+      "timestamp": "2026-04-16",
+      "language": "english",
+      "text": "It's very interesting for the first few hours but gets boring quickly. It's not for everyone's taste. The issue is that by the time you realize how repetitive and boring this game is, you have already played for a few hours and can't apply for refund."
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Watch the Hades Orchestral Concert, Live from London!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783574995",
+      "snippet": "Update: The full video of this one-time-only performance is now available! On June 27 at London's Royal Festival Hall, our composer and audio director Darren Korb will be joined by his fellow Hades vocalists and conductor Austin Wintory in a one-time-only orchestral concert, Ballads of the Underworld! If you've enjoyed the music of Hades and Hades "
+    },
+    {
+      "source": "steam_news",
+      "title": "New Hades Merchandise!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444301",
+      "snippet": "Just in time for the holidays, we have a fresh batch of new Hades and Hades II merchandise available at Fangamer! Here's the latest: Regions of the Underworld Poster {STEAM_CLAN_IMAGE}/43315153/9a34c5cc606f196b2c47bda595f056ef4c26e8f7.png Behold the Underworld of Hades, which you now can display in all its dark splendor! The original version of thi"
+    },
+    {
+      "source": "steam_news",
+      "title": "As well as adding all of Hades 1 into Hades 2, the Zagreus' Journey mod now brings new boons, story beats, and more",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/rps/1832065502812395",
+      "snippet": "When Mark wrote about Zagreus' Journey back in December, the mod was already well on its way to completing its main goal: putting all of the original Hades into Hades 2. In the months since, modder Nikkel Mollenhauer has gone way beyond that target. The mod has officially hit 1.0 and it's added new story beats, boons, and a tonne of new cosmetics t"
+    },
+    {
+      "source": "wikipedia",
+      "title": "Doom Eternal",
+      "url": "https://en.wikipedia.org/wiki/Doom_Eternal",
+      "snippet": "progression systems. Josh West from GamesRadar liked the aggressiveness of the artificial intelligence, though he disliked the game for mixing boss characters"
+    },
+    {
+      "source": "wikipedia",
+      "title": "Roguelike",
+      "url": "https://en.wikipedia.org/wiki/Roguelike",
+      "snippet": "Light, The Binding of Isaac, Slay the Spire, Crypt of the NecroDancer, and Hades. To distinguish these from traditional roguelikes, such games may be referred"
+    }
+  ]
+}

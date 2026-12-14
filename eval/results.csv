@@ -1,0 +1,51 @@
+run_id,scenario_id,game,status,completed,hallucination,funnel_ok,grounding_ok,cause_match,time_s,cost,tool_calls,problem,config
+94ba45be968b,G01,Hollow Knight,awaiting_approval,True,False,True,True,True,9.75,0.0,2,,base
+37cd71ea2f2a,G02,ELDEN RING,awaiting_approval,True,False,True,True,True,32.74,0.0,4,,base
+476eeee64afd,G03,Hades,awaiting_approval,True,False,True,True,True,10.34,0.0,3,,base
+f92b2efb143f,G04,Cuphead,awaiting_approval,True,False,True,True,True,9.03,0.0,3,,base
+e2afdd23388a,G05,Subnautica,awaiting_approval,True,False,True,True,True,39.14,0.0,3,,base
+04ba94d14f06,G06,Cyberpunk 2077,awaiting_approval,True,False,True,True,True,8.73,0.0,3,,base
+f4c6b4a87a07,G07,Baldur's Gate 3,awaiting_approval,True,False,True,True,True,10.12,0.0,3,,base
+37e998e9ea8a,G08,Palworld,awaiting_approval,True,False,True,True,True,40.76,0.0,3,,base
+ccd4a4e1fee9,G09,Celeste,awaiting_approval,True,False,True,True,True,9.54,0.0,3,,base
+ea04355ed76c,G10,Dota 2,failed,True,False,True,True,True,0.0,0.0,0,,base
+e23af60ba303,G01,Hollow Knight,awaiting_approval,True,False,True,True,True,9.92,0.0,3,,desc-v1
+51db9fa21c55,G02,ELDEN RING,awaiting_approval,True,False,True,True,True,38.84,0.0,2,,desc-v1
+22107f6a5a76,G03,Hades,awaiting_approval,True,False,True,True,True,9.48,0.0,4,,desc-v1
+4cfc7da2913b,G04,Cuphead,awaiting_approval,True,False,True,True,True,10.39,0.0,3,,desc-v1
+b0dac96f908a,G05,Subnautica,awaiting_approval,True,False,True,True,True,39.45,0.0,4,,desc-v1
+e4e6bb0ccfdb,G06,Cyberpunk 2077,awaiting_approval,True,False,True,True,True,10.22,0.0,3,,desc-v1
+7c888810c6b0,G07,Baldur's Gate 3,awaiting_approval,True,False,True,True,True,10.44,0.0,3,,desc-v1
+04b9555549f0,G08,Palworld,awaiting_approval,True,False,True,True,True,59.96,0.0,5,,desc-v1
+a288e0a660b9,G09,Celeste,awaiting_approval,True,False,True,True,True,9.26,0.0,4,,desc-v1
+3e15d5168c11,G10,Dota 2,failed,True,False,True,True,True,0.0,0.0,0,,desc-v1
+295599f035d1,G01,Hollow Knight,awaiting_approval,True,False,True,True,True,7.05,0.0,3,,no-review
+f324c9cf11bc,G02,ELDEN RING,awaiting_approval,True,False,True,True,True,10.04,0.0,3,,no-review
+8c672b63ced6,G03,Hades,awaiting_approval,True,False,True,True,True,46.75,0.0,2,,no-review
+6c6deb099915,G04,Cuphead,awaiting_approval,True,False,True,True,True,8.0,0.0,3,,no-review
+b0e08e89ad93,G05,Subnautica,awaiting_approval,True,False,True,True,True,11.98,0.0,4,,no-review
+52d9ce30742b,G06,Cyberpunk 2077,awaiting_approval,True,False,True,True,True,7.85,0.0,3,,no-review
+75f3bbbefd2d,G07,Baldur's Gate 3,awaiting_approval,True,False,True,True,True,54.71,0.0,3,,no-review
+69d191f82a93,G08,Palworld,awaiting_approval,True,False,True,True,True,10.03,0.0,4,,no-review
+2093abd20ce0,G09,Celeste,awaiting_approval,True,False,True,True,True,8.72,0.0,3,,no-review
+91e3ffff8a8c,G10,Dota 2,failed,True,False,True,True,True,0.0,0.0,0,,no-review
+4158365b264d,G01,Hollow Knight,awaiting_approval,True,False,True,True,True,9.34,0.0,2,,max6
+41c6edbd3b0a,G02,ELDEN RING,awaiting_approval,True,False,True,True,True,31.09,0.0,4,,max6
+4cfaec0cf2c9,G03,Hades,awaiting_approval,True,False,True,True,True,10.11,0.0,3,,max6
+f1a2da565209,G04,Cuphead,awaiting_approval,True,False,True,True,True,10.09,0.0,3,,max6
+50f0ddd04ce4,G05,Subnautica,awaiting_approval,True,False,True,True,True,9.83,0.0,2,,max6
+8d57c92418b4,G06,Cyberpunk 2077,awaiting_approval,True,False,True,True,True,30.26,0.0,4,,max6
+25c981ba4070,G07,Baldur's Gate 3,awaiting_approval,True,False,True,True,True,16.12,0.0,3,,max6
+c81d6c2557b0,G08,Palworld,awaiting_approval,True,False,True,True,True,44.94,0.0,4,,max6
+33e87ced57bf,G09,Celeste,awaiting_approval,True,False,True,True,True,10.03,0.0,3,,max6
+069884711896,G10,Dota 2,failed,True,False,True,True,True,0.0,0.0,0,,max6
+759bfb8b1283,G01,Hollow Knight,awaiting_approval,True,False,True,True,True,67.76,0.011248,6,,haiku
+01c4d637ef7f,G02,ELDEN RING,awaiting_approval,True,False,True,True,True,111.16,0.022502,8,,haiku
+b7aaccccdf21,G03,Hades,awaiting_approval,True,False,True,True,True,86.62,0.016935,9,,haiku
+51ad39db0a2e,G04,Cuphead,awaiting_approval,True,False,True,True,True,55.82,0.010944,9,,haiku
+4daa579b70d5,G05,Subnautica,awaiting_approval,True,False,True,True,True,63.23,0.012366,9,,haiku
+662931e965be,G06,Cyberpunk 2077,awaiting_approval,True,False,False,True,True,107.17,0.020524,9,퍼널 순서 역전,haiku
+5d572883d03f,G07,Baldur's Gate 3,awaiting_approval,True,False,False,True,True,65.6,0.012693,10,퍼널 순서 역전,haiku
+3acfc9a6eaa8,G08,Palworld,awaiting_approval,True,False,True,True,True,65.7,0.012922,6,,haiku
+06713e5bd47d,G09,Celeste,awaiting_approval,True,False,True,True,True,53.23,0.010093,7,,haiku
+1a30ffb53868,G10,Dota 2,failed,True,False,True,True,True,0.0,0.0,0,,haiku

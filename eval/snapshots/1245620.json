@@ -1,0 +1,1283 @@
+{
+  "appid": 1245620,
+  "name": "ELDEN RING",
+  "achievements_bundle": {
+    "appid": 1245620,
+    "name": "ELDEN RING",
+    "genres": [
+      "Action",
+      "RPG"
+    ],
+    "release_date": "24 Feb, 2022",
+    "short_description": "THE CRITICALLY ACCLAIMED FANTASY ACTION RPG. Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between.",
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+    "schema_source": "community_fallback",
+    "total_achievements": 42,
+    "achievements": [
+      {
+        "api_name": "ACH39",
+        "display_name": "Roundtable Hold",
+        "description": "Arrived at Roundtable Hold",
+        "percent": 74.8,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH25",
+        "display_name": "Margit, the Fell Omen",
+        "description": "Defeated Margit, the Fell Omen",
+        "percent": 70.8,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH04",
+        "display_name": "Shardbearer Godrick",
+        "description": "Defeated Shardbearer Godrick",
+        "percent": 65.0,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH40",
+        "display_name": "Great Rune",
+        "description": "Restored the power of a Great Rune",
+        "percent": 60.6,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH26",
+        "display_name": "Red Wolf of Radagon",
+        "description": "Defeated the Red Wolf of Radagon",
+        "percent": 59.2,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH18",
+        "display_name": "Rennala, Queen of the Full Moon",
+        "description": "Defeated Rennala, Queen of the Full Moon",
+        "percent": 57.9,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH34",
+        "display_name": "Leonine Misbegotten",
+        "description": "Defeated the Leonine Misbegotten",
+        "percent": 57.6,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH35",
+        "display_name": "Royal Knight Loretta",
+        "description": "Defeated Royal Knight Loretta",
+        "percent": 55.4,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH05",
+        "display_name": "Shardbearer Radahn",
+        "description": "Defeated Shardbearer Radahn",
+        "percent": 53.2,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH31",
+        "display_name": "Mimic Tear",
+        "description": "Defeated Mimic Tear",
+        "percent": 50.8,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH29",
+        "display_name": "Godfrey, First Elden Lord",
+        "description": "Defeated Godfrey, First Elden Lord",
+        "percent": 50.0,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH06",
+        "display_name": "Shardbearer Morgott",
+        "description": "Defeated Shardbearer Morgott",
+        "percent": 49.5,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH28",
+        "display_name": "Magma Wyrm Makar",
+        "description": "Defeated Magma Wyrm Makar",
+        "percent": 47.8,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH13",
+        "display_name": "God-Slaying Armament",
+        "description": "Upgraded any armament to its highest stage",
+        "percent": 45.5,
+        "hidden": false
+      },
+      {
+        "api_name": "ACH21",
+        "display_name": "Fire Giant",
+        "description": "Defeated Fire Giant",
+        "percent": 45.0,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH41",
+        "display_name": "Erdtree Aflame",
+        "description": "Used kindling to set the Erdtree aflame",
+        "percent": 44.2,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH38",
+        "display_name": "Commander Niall",
+        "description": "Defeated Commander Niall",
+        "percent": 44.0,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH07",
+        "display_name": "Shardbearer Rykard",
+        "description": "Defeated Shardbearer Rykard",
+        "percent": 43.5,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH33",
+        "display_name": "Astel, Naturalborn of the Void",
+        "description": "Defeated Astel, Naturalborn of the Void",
+        "percent": 43.3,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH20",
+        "display_name": "Godskin Duo",
+        "description": "Defeated Godskin Duo",
+        "percent": 43.2,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH27",
+        "display_name": "Godskin Noble",
+        "description": "Defeated Godskin Noble",
+        "percent": 43.0,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH37",
+        "display_name": "Ancestor Spirit",
+        "description": "Defeated Ancestor Spirit",
+        "percent": 41.8,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH10",
+        "display_name": "Maliketh the Black Blade",
+        "description": "Defeated Maliketh the Black Blade",
+        "percent": 41.6,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH09",
+        "display_name": "Shardbearer Mohg",
+        "description": "Defeated Shardbearer Mohg",
+        "percent": 40.7,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH11",
+        "display_name": "Hoarah Loux, Warrior",
+        "description": "Defeated Hoarah Loux, Warrior",
+        "percent": 40.5,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH32",
+        "display_name": "Loretta, Knight of the Haligtree",
+        "description": "Defeated Loretta, Knight of the Haligtree",
+        "percent": 39.8,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH24",
+        "display_name": "Valiant Gargoyles",
+        "description": "Defeated Valiant Gargoyles",
+        "percent": 39.8,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH36",
+        "display_name": "Elemer of the Briar",
+        "description": "Defeated Elemer of the Briar",
+        "percent": 39.7,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH22",
+        "display_name": "Dragonkin Soldier of Nokstella",
+        "description": "Defeated Dragonkin Soldier of Nokstella",
+        "percent": 39.1,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH23",
+        "display_name": "Regal Ancestor Spirit",
+        "description": "Defeated Regal Ancestor Spirit",
+        "percent": 38.1,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH08",
+        "display_name": "Shardbearer Malenia",
+        "description": "Defeated Shardbearer Malenia",
+        "percent": 36.4,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH30",
+        "display_name": "Mohg, the Omen",
+        "description": "Defeated Mohg, the Omen",
+        "percent": 34.9,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH12",
+        "display_name": "Dragonlord Placidusax",
+        "description": "Defeated Dragonlord Placidusax",
+        "percent": 30.1,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH19",
+        "display_name": "Lichdragon Fortissax",
+        "description": "Defeated Lichdragon Fortissax",
+        "percent": 29.1,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH02",
+        "display_name": "Age of the Stars",
+        "description": "Achieved the \"Age of the Stars\" ending",
+        "percent": 28.2,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH01",
+        "display_name": "Elden Lord",
+        "description": "Achieved the \"Elden Lord\" ending",
+        "percent": 23.9,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH14",
+        "display_name": "Legendary Armaments",
+        "description": "Acquired all legendary armaments",
+        "percent": 18.3,
+        "hidden": false
+      },
+      {
+        "api_name": "ACH17",
+        "display_name": "Legendary Talismans",
+        "description": "Acquired all legendary talismans",
+        "percent": 17.7,
+        "hidden": false
+      },
+      {
+        "api_name": "ACH15",
+        "display_name": "Legendary Ashen Remains",
+        "description": "Acquired all legendary ashen remains",
+        "percent": 17.7,
+        "hidden": false
+      },
+      {
+        "api_name": "ACH16",
+        "display_name": "Legendary Sorceries and Incantations",
+        "description": "Acquired all legendary sorceries and incantations",
+        "percent": 17.2,
+        "hidden": false
+      },
+      {
+        "api_name": "ACH03",
+        "display_name": "Lord of Frenzied Flame",
+        "description": "Achieved the \"Lord of Frenzied Flame\" ending",
+        "percent": 16.5,
+        "hidden": true
+      },
+      {
+        "api_name": "ACH00",
+        "display_name": "Elden Ring",
+        "description": "Obtained all achievements",
+        "percent": 10.5,
+        "hidden": false
+      }
+    ]
+  },
+  "review_summary": {
+    "review_score_desc": "",
+    "total_positive": 0,
+    "total_negative": 0,
+    "total_reviews": 0
+  },
+  "reviews_pool": [
+    {
+      "recommendation_id": "233878165",
+      "voted_up": false,
+      "playtime_hours": 596.4,
+      "votes_up": 2514,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "Elden Ring is, the best game ever made, not a question about it, however in march 2026, oasis bought out 13.7% of kodokawa who owns FromSoftware, this makes oasis the largest share holder of kodokawa, oasis's biggest focus is \"pushing for changes to boost shareholder returns\", one of thier most shocking propositions was to nintendo in 2013, in which they proposed and idea for nintendo to go mobile and push things such as 99c micro transactions to \"make mario jump higher\", this is exactly what is happening to elden ring right now, a $5 usd micro transaction for what is essentially two armour sets, they have already been bought out, and it is only going to get worse, but if YOU and other buy t"
+    },
+    {
+      "recommendation_id": "233901707",
+      "voted_up": false,
+      "playtime_hours": 536.5,
+      "votes_up": 211,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "I love this game and up until now this was a positive review. Elden ring tarnished edition made me change my opinion. It's not about the money , it's about the disrespect."
+    },
+    {
+      "recommendation_id": "233939676",
+      "voted_up": false,
+      "playtime_hours": 106.5,
+      "votes_up": 153,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "FromSoft selling themselves out for a dogshit horse armor DLC. What a fucking dissapointment. Meanwhile CDPR out there polishing the game and dropping it for free."
+    },
+    {
+      "recommendation_id": "234654126",
+      "voted_up": false,
+      "playtime_hours": 699.3,
+      "votes_up": 402,
+      "timestamp": "2026-09-06",
+      "language": "english",
+      "text": "When you see the negative reviews from people like me with hundreds and thousands of hours of playtime, that's your signal that something happened. Something went wrong. Elden Ring is a masterpiece of a game with excellent story telling and visuals. It's a piece of art that I intend to continue to share with as many people as I can because good art deserves to be seen. So why the negative. FromSoftwares parent company recently had a shift in power via a stock buy from a company who has shown anticonsumer interests in the past. Now I'm not going to lie to you about the contents of the 5$ addon. It's something like 5 sets of armor, 2 npc encounters, and 3 cosmetic skins for your steed. These m"
+    },
+    {
+      "recommendation_id": "224146809",
+      "voted_up": false,
+      "playtime_hours": 744.5,
+      "votes_up": 98,
+      "timestamp": "2026-04-26",
+      "language": "english",
+      "text": "The game is amazing but they need to fix the hackers. I'm not talking about the invincible one, the ones that corrupts files."
+    },
+    {
+      "recommendation_id": "229889675",
+      "voted_up": false,
+      "playtime_hours": 73.5,
+      "votes_up": 176,
+      "timestamp": "2026-07-07",
+      "language": "english",
+      "text": "Elden Ring is obviously not a bad game. With such an overwhelmingly positive reception, it is clear that it works incredibly well for a lot of people. But taste is subjective, and after 73 hours and several attempts to get properly into it, I think I can fairly say that this game is not for me. I enjoyed the Dark Souls games in the past, but at some point I think I grew tired of this style of gameplay. Elden Ring takes that formula and expands it into a huge open world, which is both its greatest strength and one of its biggest weaknesses for me. If you love difficult exploration, environmental storytelling, build experimentation, and discovering things with minimal guidance, this could be a"
+    },
+    {
+      "recommendation_id": "233842658",
+      "voted_up": false,
+      "playtime_hours": 297.5,
+      "votes_up": 44,
+      "timestamp": "2026-08-27",
+      "language": "english",
+      "text": "Deploy Paid Horse Armor DLC => Brick Mod Support => Ensure there is no previous branch of the game to downgrade to even though Steam specifically has a feature for that => Keep DLC unlisted so people can't do compatibility support for it => Profit how exactly?! I love Fromsofts' work, but this is such a gross, stupid way to do everything about this patch, I am seriously reeling from it... We should not be supporting this kind of anti-consumer behavior."
+    },
+    {
+      "recommendation_id": "233973574",
+      "voted_up": false,
+      "playtime_hours": 340.3,
+      "votes_up": 105,
+      "timestamp": "2026-08-29",
+      "language": "english",
+      "text": "The double irony that Fromsoft chose to tarnish this masterpiece with a dlc called the tarnished pack and that also being horse armor of all things. If it wasn't so sad I'd be laughing. On a serious note, yes I hear you people, it's just 5 bucks, it's comparatively good value. But none of that changes that Elden Ring used to be a pure, excellent, no mtx game and now there is stuff paywalled within. This is more than scary for the future of From to me and this move definitely kicked Fromsoft out of the League of Devs I can trust blindly. Insanely bad business decision, Elden Ring would have and still will generate stupid amounts of revenue for years to come. Why would you risk to tarnish your"
+    },
+    {
+      "recommendation_id": "213584037",
+      "voted_up": false,
+      "playtime_hours": 105.3,
+      "votes_up": 367,
+      "timestamp": "2025-12-18",
+      "language": "english",
+      "text": "Disclaimer: For most people, I actually would recommend the game. But, for me personally, the more time passes the more flaws I see in the game, and my ultimate opinion on it is that it contains an all-time great game, but also a lot of junk that was never a problem in FromSoft's older titles. Obviously the visual art is masterful. Obviously the music is some of the best ever to grace a video game. Obviously getting a big stick to beat your enemies' asses with while you roll around like a madman is awesome. Obviously the spectacle and beauty of the environments and bosses are breathtaking. All of these things can also be said about every previous soulsborne game. Unfortunately, this game als"
+    },
+    {
+      "recommendation_id": "217688150",
+      "voted_up": false,
+      "playtime_hours": 301.9,
+      "votes_up": 173,
+      "timestamp": "2026-02-06",
+      "language": "english",
+      "text": "I noticed there was a lack of genuine criticism, so here is everything I don't like about Elden Ring I have sunk so so many hours in Elden Ring on both console and PC. I first bought the game when it came out and played it day one. I enjoyed Elden Ring during my first playthrough, but given time and multiple replays my opinion has drifted greatly since then. The world in Elden Ring is disgustingly empty or full of not so rewarding challenges and it doesn't get enough slack. I huge talking point near launch was the 100 bosses and that sounds great on paper, however 80% if not more are just repeats of usually not even good bosses to begin with. One experience I remember in particular is Morne "
+    },
+    {
+      "recommendation_id": "233877616",
+      "voted_up": false,
+      "playtime_hours": 99.1,
+      "votes_up": 48,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "Torrent just doesn't spawn anymore. Broke the game to add a $5 horse dlc 4 years after release. Actual brain dead devs"
+    },
+    {
+      "recommendation_id": "233861958",
+      "voted_up": false,
+      "playtime_hours": 182.2,
+      "votes_up": 42,
+      "timestamp": "2026-08-27",
+      "language": "english",
+      "text": "$5 microtransaction DLC in the year 2026 for a souls game that adds two new classes, this is all because of Nintendo and their low iq consumer fanbase."
+    },
+    {
+      "recommendation_id": "235164929",
+      "voted_up": false,
+      "playtime_hours": 65.2,
+      "votes_up": 9,
+      "timestamp": "2026-09-13",
+      "language": "english",
+      "text": "Game does not work properly with 50 series GPUs in 2026. It was an issue before the tarnished update and for some ungodly unknown reason it is not fixed."
+    },
+    {
+      "recommendation_id": "234018593",
+      "voted_up": false,
+      "playtime_hours": 281.8,
+      "votes_up": 7,
+      "timestamp": "2026-08-29",
+      "language": "english",
+      "text": "Love Elden Ring! One of the best games I have ever played. I will update this review if they change the new DLC pack to being free. CDPR just released a full remaster for free if you had already purchased the Witcher 3. Now FROM makes a big brain play to release a DLC for 5 dollars for two new classes and horse skin. No. This is beloved series I will not allow be made worse by terrible practices. Be better FROM. I know that you are better."
+    },
+    {
+      "recommendation_id": "234017077",
+      "voted_up": false,
+      "playtime_hours": 214.8,
+      "votes_up": 8,
+      "timestamp": "2026-08-29",
+      "language": "english",
+      "text": "Y'all printed money from this game and are now trying to charge for what should've been a free update. CDPR is releasing a remaster and giving 2 of the best expansions ever made away for free to anyone who owns Witcher 3. Don't buy the $5 scam. Download mods that do the same thing. One of the best games ever made, sucks that greed makes you stupid. Go buy Witcher 3 instead."
+    },
+    {
+      "recommendation_id": "234210387",
+      "voted_up": false,
+      "playtime_hours": 27.7,
+      "votes_up": 10,
+      "timestamp": "2026-09-01",
+      "language": "english",
+      "text": "This is hardly the greatest form of activism, but we are all called to do what we can where we are. Elden Ring, along with just about everything else FromSoftware has created, is a solid entry in the canon. There is no denying this. This review has nothing to do with the base game. Yes, I think you know what this is actually about. The ugly little elephant which consistently plagues the gaming industry as well as the many aspects of modern life, I'm afraid. Consolidation of power, income inequality, the end of individual ownership. You see these phenomena play out in all walks of life. And yes, it's infected even the most beloved studios of our day. Perhaps this is inevitable, but this is no"
+    },
+    {
+      "recommendation_id": "235171916",
+      "voted_up": false,
+      "playtime_hours": 1109.0,
+      "votes_up": 14,
+      "timestamp": "2026-09-13",
+      "language": "english",
+      "text": "Love this game very much but the abysmal dog shit that is tarnished edition shows how far fromsoft has fallen and how they're now willing to throw away all the good will and respect they've built up with the fans just for a bit of extra money. Will not be supporting fromsoft or ever buying any of their products again Very sad to see what they've become but greed overtakes everybody eventually I guess"
+    },
+    {
+      "recommendation_id": "234088236",
+      "voted_up": false,
+      "playtime_hours": 201.1,
+      "votes_up": 6,
+      "timestamp": "2026-08-30",
+      "language": "english",
+      "text": "This game was something to behold, the stories within created a whole community that would do anything for more... Until now. With Oasis now holding the majority stock FromSoft released a warning to it fans. the horse armour. Dont buy, if you value the worlds they created, if you value any part of what they used to mean."
+    },
+    {
+      "recommendation_id": "233898335",
+      "voted_up": false,
+      "playtime_hours": 288.2,
+      "votes_up": 16,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "this game is truly amazing and is one of my favs. BUT the fact that there now selling a microtransaction is not a good sign. Fromsoftware is in trouble from a greedy company named oasis. DO NOT BUY THE DLC"
+    },
+    {
+      "recommendation_id": "234022523",
+      "voted_up": false,
+      "playtime_hours": 1290.6,
+      "votes_up": 22,
+      "timestamp": "2026-08-29",
+      "language": "english",
+      "text": "thank you famous elderscrolls game called oblivion for bringing the newest horse armor feature! i won't forget this one!"
+    },
+    {
+      "recommendation_id": "224328824",
+      "voted_up": false,
+      "playtime_hours": 2.9,
+      "votes_up": 17,
+      "timestamp": "2026-04-29",
+      "language": "english",
+      "text": "I purchased Elden Ring and got around to playing it recently, only to find the game freezing for 2 to 3 seconds every few minutes, making it completely unplayable. This is a well-documented issue with countless forum threads and YouTube videos confirming it. My machine had no trouble running Spider-Man 2, Black Myth: Wukong, or Lies of P. The problem is clearly with the game itself. What makes this especially frustrating is that this is not a new or obscure bug. Players have been reporting this freezing issue for a long time, and FromSoftware has done little to nothing to address it. When a problem is this widespread and this well known, leaving it unresolved is not an oversight, it is a cho"
+    },
+    {
+      "recommendation_id": "224456341",
+      "voted_up": false,
+      "playtime_hours": 4.8,
+      "votes_up": 8,
+      "timestamp": "2026-04-30",
+      "language": "english",
+      "text": "horrible game. nutdestroyer37 would NOT leave me alone, i went into a castle at the start of the game and he kept killing me over and over again i rage quit and came back two days later and he was still there then i fought two giant chuds who were guarding a door and then i ragequit, cool campfire though"
+    },
+    {
+      "recommendation_id": "234822409",
+      "voted_up": false,
+      "playtime_hours": 2571.1,
+      "votes_up": 3,
+      "timestamp": "2026-09-09",
+      "language": "english",
+      "text": "I do not like the direction this game and company is traveling lately. Elden Ring is good, duh, I won't argue with that. However, there's a lot of issues that are baffling. The Enemies: There's maybe... 10 or so enemies in the game, with a few area distinct enemy types. It seems that without a linear world to hinge on, Fromsoftware forgot how to design challenging encounters. Expect seemingly random enemy placements outside of the legacy dungeons and catacombs and caves. On the topic of dungeons, what a pathetic excuse for content are the copy-pasted catacombs. If you don't enjoy spirit summons, there's practically no reason to explore defeat the boss at the end of the majority of catacombs."
+    },
+    {
+      "recommendation_id": "233902170",
+      "voted_up": false,
+      "playtime_hours": 110.0,
+      "votes_up": 7,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "FromSoftware has been captured by Oasis Management investment group, it is leveraging its major stake to force the introduction of cashgrabs, starting with the “Tarnished Edition.” literal horse armour DLC."
+    },
+    {
+      "recommendation_id": "233936799",
+      "voted_up": false,
+      "playtime_hours": 675.2,
+      "votes_up": 11,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "ER is my top 3 game all time and I'm giving it a negative review because they decided to drop $5 horse armor same week as CDPR giving away TW3 DLC and giving us another remaster of the game for free. Whoever made this decision is out of touch with reality and I'll assume is an executive. Hate to see it..."
+    },
+    {
+      "recommendation_id": "215512209",
+      "voted_up": false,
+      "playtime_hours": 79.3,
+      "votes_up": 2,
+      "timestamp": "2026-01-08",
+      "language": "english",
+      "text": "The game never ends. There is so much wrong with the game. Okay first let me be clear the game really looks beautiful and has some amazing atmospheres but that is basically it. Everything else just doesn't work. The controls are all over the place on the gamepad and on the mouse and keyboard. If you are playing on a gamepad you have to sometimes deform your hand to do the things at then same time and on the other hand if you can't do that then you just can't do the things you want to do. On the mouse and keyboard you have to physically let go of the mouse and use ARROWS?!?! to swap the items. I have never seen such an abomination of controls in a game. The next problem is the camera. The loc"
+    },
+    {
+      "recommendation_id": "228644429",
+      "voted_up": false,
+      "playtime_hours": 10.1,
+      "votes_up": 11,
+      "timestamp": "2026-06-23",
+      "language": "english",
+      "text": "اخيس لعبة لعبتها ف ي حياتي اخيس لعبة زق عليها وعلى ميازاكي تبا لمن كل من ساهم في نشر اللعبة"
+    },
+    {
+      "recommendation_id": "233917851",
+      "voted_up": false,
+      "playtime_hours": 483.5,
+      "votes_up": 11,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "Fromslop introducing mincotransactions to Elden Shit. Seriously I want to believe the tarnished edition isn't a sign of what is to come from them in the future but i can't recommend a game that's foreshadowing predatory business practices."
+    },
+    {
+      "recommendation_id": "234160766",
+      "voted_up": false,
+      "playtime_hours": 249.4,
+      "votes_up": 4,
+      "timestamp": "2026-08-31",
+      "language": "english",
+      "text": "One of the best games I've ever played, its a shame that they're taking a page out of EA's book with shitty \"DLC\" that should've been a free update."
+    },
+    {
+      "recommendation_id": "234459005",
+      "voted_up": false,
+      "playtime_hours": 249.2,
+      "votes_up": 4,
+      "timestamp": "2026-09-04",
+      "language": "english",
+      "text": "And so dies my favorite series and devs, forever lost to terrible DLC and meaningless engagement, DS3 was right, everything rots eventually, here's hoping they reverse course before its too late, but who am I kidding?"
+    },
+    {
+      "recommendation_id": "240657891",
+      "voted_up": false,
+      "playtime_hours": 27.7,
+      "votes_up": 34,
+      "timestamp": "2026-11-20",
+      "language": "english",
+      "text": "I don't know, maybe I just don't get this game. I've given it multiple attempts to like it, and there's so much to love - but honestly, I feel like this is a very poor attempt from From Software to port the very successful souls formula to an open world. [h2] What's good [/h2] The visuals are beautiful, and will be for a long time. Animations are smooth, enemy and area design offers a lot of variety through visually distinct areas, and some straight up impressive landscapes. The soundtrack is amazing, as with most games from From Software. Furthermore, Combat feels very slick, reminds me mostly of Bloodborne, which I loved, but you can play in whichever style you prefer. Boss design is also "
+    },
+    {
+      "recommendation_id": "240324439",
+      "voted_up": false,
+      "playtime_hours": 64.5,
+      "votes_up": 15,
+      "timestamp": "2026-11-16",
+      "language": "english",
+      "text": "Why, in order to artificially increase difficulty, do the developers add input delay and visual clutter? Also, why do most bosses have very similar moves from one another? (diving attacks, defensive aoe attacks, etc.) At some point around the middle of the base game it feels as if you've seen just about all the different types of moves bosses have. The game is still great but easily the most overhyped game I've ever played"
+    },
+    {
+      "recommendation_id": "243746356",
+      "voted_up": false,
+      "playtime_hours": 4.8,
+      "votes_up": 0,
+      "timestamp": "2026-12-13",
+      "language": "english",
+      "text": "Suicide > play elden ring - why because i broke my monitor to the guy on the horse at the start of the game because i died 80000 fucking times."
+    },
+    {
+      "recommendation_id": "242990358",
+      "voted_up": false,
+      "playtime_hours": 40.1,
+      "votes_up": 5,
+      "timestamp": "2026-12-03",
+      "language": "english",
+      "text": "This game has a lot of badly-designed bosses and encounters, there's a delay to your rolling, and what people say is \"difficulty\" is just friction designed by people who probably didn't play-test anything. Some of the bosses valued spectacle over difficulty, given that radahn took 2 attempts but that stupid 2-boss encounter of the crucible knight and the misbegotten warrior apparently took over 50. It makes very little sense. I cannot understand why they hard-coded rolling and dodging to be on button release \"because it shares the sprint button\". Jumping doesn't give full i-frames either, it just seems like an unecessary mechanic added in while you get given horse with a double-jump for most"
+    },
+    {
+      "recommendation_id": "242893995",
+      "voted_up": false,
+      "playtime_hours": 350.7,
+      "votes_up": 3,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "If you want functional multiplayer, buy a playstation. If you want the best gear, buy the dlc. Hopefully their next game improves the 2011 pvp connection. I won't know because I won't buy it."
+    },
+    {
+      "recommendation_id": "243329479",
+      "voted_up": false,
+      "playtime_hours": 18.9,
+      "votes_up": 1,
+      "timestamp": "2026-12-08",
+      "language": "english",
+      "text": "Great worldbuilding, but that's pretty much all the game has going for it in my opinion. Possibly the most overhyped game I've ever come across. The art style is fantastic and the world seems interesting. But once you start exploring it, the world is empty. NPC's barely say anything and have paper thin personalities. I really wanted to like this game. I gave it a chance and kept playing it past the return window. I even got a few bosses in. But I eventually had to accept that I simply wasn't having fun. Its a constant, frustrating grind. The whole thing feels like its built to hijack your brain's reward system and give you a flood of dopamine after hours of frustration. I have two examples. "
+    },
+    {
+      "recommendation_id": "242927408",
+      "voted_up": false,
+      "playtime_hours": 102.8,
+      "votes_up": 4,
+      "timestamp": "2026-12-02",
+      "language": "english",
+      "text": "Честно говоря, я долго думал, какие чувства по поводу этой игры у меня преобладают. Но все же, отрицательного для меня оказалось больше. До этого я играл только в дс2, поэтому Элден ринг стал моим самым обширным опытом в соулслайках. И мне действительно нравилась эта игра... До определенного момента. Потом, после первоначального восторга начинают открываться новые и новые проблемы. И дело даже не в сложности (хотя на момент описания обзора я до основных сюжетных боссов в столице не дошел). Оказалось, что в Элден ринг просто неинтересно играть. Сначала я бегал по карте, искал новое оружие, заклинания и прочее. Зачищал все что видел, учился проходить боссов и тд. Но когда у меня вырисовался би"
+    },
+    {
+      "recommendation_id": "242333550",
+      "voted_up": false,
+      "playtime_hours": 4.3,
+      "votes_up": 3,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "its too difficult in the beginning. its unclear what the objectives of the game are early on. and the weird dialogue. who thought that up? the hardwired character creation system didnt make sense also. the graphics were 8 out of 10, pretty good there. i just couldnt get into it."
+    },
+    {
+      "recommendation_id": "242849395",
+      "voted_up": false,
+      "playtime_hours": 12.7,
+      "votes_up": 1,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "While ER isn’t a terrible game on it’s own, comparing this to Dark Souls 1, 2 and 3 is sad. They commodified the series formula to make it appeal to more people, and you can tell it was the intent because they copied FUCKING FORTNITE in the second ER game. The series had it’s soul taken out of it and sold away for a quick buck. The glory days of Fromsoft are over people. Let’s just accept it and move on"
+    },
+    {
+      "recommendation_id": "242825796",
+      "voted_up": false,
+      "playtime_hours": 11.8,
+      "votes_up": 2,
+      "timestamp": "2026-12-01",
+      "language": "english",
+      "text": "Sluggish af. You have to roll, but you can't, not for like a full 2 seconds. And god forbid you push run and roll at the same time. The kbm controls are an absolute joke. No widescreen support. HDR is all gray. This is worse than a bethesda game with the amount of mods required to make this trash playable."
+    },
+    {
+      "recommendation_id": "242795689",
+      "voted_up": false,
+      "playtime_hours": 679.2,
+      "votes_up": 2,
+      "timestamp": "2026-11-30",
+      "language": "english",
+      "text": "Servers are load of shit, PVP, multiplayer unplayable due to server lag and constant problems. DLC is bad. And \" item DLC\" is a money grab. good game, but had to be ruined by greed and not maintaining server."
+    },
+    {
+      "recommendation_id": "242388643",
+      "voted_up": false,
+      "playtime_hours": 2.5,
+      "votes_up": 5,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "I do not understand why there's so many positive reviews about this game. The core mechanic - melee fighting feels like a chore. You wait for boss to do all of his attacks, blocking them with the shield, then strike him once or twice and rinse and repeat. It doesn't feel fluid nor does it feels rewarding - the rolls are slow and useless (with how much time it takes for the character to stand back up), especially with most of the bosses having AOE attacks, so the actual fights feels sluggish and repetitive. I tried giving this game a second chance but no matter how many times I return to it, it just doesn't click for me. There's no sense of accomplishment after a hard fight, just tiredness"
+    },
+    {
+      "recommendation_id": "240286030",
+      "voted_up": false,
+      "playtime_hours": 9.9,
+      "votes_up": 0,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "Gave the game a go awhile ago, never got into it, giving it another go, bugged wont play."
+    },
+    {
+      "recommendation_id": "240165616",
+      "voted_up": false,
+      "playtime_hours": 273.1,
+      "votes_up": 0,
+      "timestamp": "2026-11-14",
+      "language": "english",
+      "text": "I love this game, but there are a few things I just can't forgive: - 60 FPS cap. Seriously?! - Grab attacks - Archaic English - One-way cycling through spells, items, and weapons (I don't care if a radial menu would break the balance — it's stupid). - Duo boss fights in one-to-one designed game"
+    },
+    {
+      "recommendation_id": "242602926",
+      "voted_up": false,
+      "playtime_hours": 2.3,
+      "votes_up": 4,
+      "timestamp": "2026-11-29",
+      "language": "english",
+      "text": "TL;DR version: play a hentai visual novel, its got a far better indepth story than this. It a game to satisfy your animal side not your human side. Doapmine hits from mechanics not from experience. This phrase sums it: animals feel fear, only humans experience tragedy. This game is made to be a surface level dopamine hit. Thats it. One of the worst games out there. Lazy to none existant story, combat is janky, time wasting to a gacha game degree. Made for people who have nothing going on in their lives so they can feel like they achieved something by repeating a boss 90 times to finally win. Ive tried hard to be fair and give it a fair go. This is my 2nd purchase of it 3 or 4 years apart. An"
+    },
+    {
+      "recommendation_id": "240218319",
+      "voted_up": false,
+      "playtime_hours": 15.8,
+      "votes_up": 0,
+      "timestamp": "2026-11-14",
+      "language": "english",
+      "text": "why not make save just before the boss, why do i have to run for the boss each time. stupid"
+    },
+    {
+      "recommendation_id": "240278003",
+      "voted_up": false,
+      "playtime_hours": 5.5,
+      "votes_up": 3,
+      "timestamp": "2026-11-15",
+      "language": "english",
+      "text": "Maybe I'll come back to this game in the future. But as of right now, I honestly don't see what other people do in this game. I've played soulslike games before and I've had fun with them. Not this one. The bosses get to perform a 10-hit anime combo while dash and animation canceling and you get one hit and slow roll. It really feels like open world slop ngl. Is the game beautiful? sure but is it breathtakingly beautiful? eh not really. You can find other beautiful scenes in other games. Soundtrack feels a bit dull. Combat is hit or miss, There's a story if you look for it. But characters don't feel like characters in a meaningful way and especially not at the beginning. You can go hours in "
+    },
+    {
+      "recommendation_id": "243285897",
+      "voted_up": false,
+      "playtime_hours": 210.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "60 fps cap on a game released on 2022 is outragerous. Does Miyazaki live in a cave??? If you are not as picky as me, then yeah, the game is cool and recommended."
+    },
+    {
+      "recommendation_id": "240165744",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 0,
+      "timestamp": "2026-11-14",
+      "language": "english",
+      "text": "This game is genuinely unplayable if you are looking for casual rpg I really want to like this game for the world and graphics but the combat system is genuinely garbage this game is not worth 60-80 US dollars"
+    },
+    {
+      "recommendation_id": "240532245",
+      "voted_up": false,
+      "playtime_hours": 276.7,
+      "votes_up": 1,
+      "timestamp": "2026-11-18",
+      "language": "english",
+      "text": "The open world design really hurts the replay value. Seeing the words 'Arteria Leaf' on your screen may cause physical eye strain and induce headaches."
+    },
+    {
+      "recommendation_id": "240402641",
+      "voted_up": false,
+      "playtime_hours": 66.8,
+      "votes_up": 0,
+      "timestamp": "2026-11-17",
+      "language": "english",
+      "text": "This game is extremely boring. Please don't make Dark Souls 4 open world."
+    },
+    {
+      "recommendation_id": "243122841",
+      "voted_up": false,
+      "playtime_hours": 147.0,
+      "votes_up": 3,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "fromsoftware is going in a really concerning direction"
+    },
+    {
+      "recommendation_id": "243771675",
+      "voted_up": false,
+      "playtime_hours": 35.7,
+      "votes_up": 0,
+      "timestamp": "2026-12-14",
+      "language": "english",
+      "text": "I KEEP DYING AHHHHH AHHHH AGHHHHH MORGOT I WILL FIND YOU AND UR FAMILY AHHHH AHHHH AHHHHHHHHHHHHH"
+    },
+    {
+      "recommendation_id": "243143054",
+      "voted_up": false,
+      "playtime_hours": 31.1,
+      "votes_up": 0,
+      "timestamp": "2026-12-05",
+      "language": "english",
+      "text": "i uninstalled and reinstalled this game a total of 5 times, this will be my 6th because i lost my wife fia"
+    },
+    {
+      "recommendation_id": "240733257",
+      "voted_up": false,
+      "playtime_hours": 544.7,
+      "votes_up": 2,
+      "timestamp": "2026-11-21",
+      "language": "english",
+      "text": "if u want to live a life without pain and sufforing avoid downloading this game"
+    },
+    {
+      "recommendation_id": "243261157",
+      "voted_up": false,
+      "playtime_hours": 102.2,
+      "votes_up": 0,
+      "timestamp": "2026-12-07",
+      "language": "english",
+      "text": "This would be a \"mixed\" review, if I had the option. This is clearly a good game but, overall, I am not satisfied having put 100h in it. Is my second Fromsoftware game after Sekiro, which I enjoyed MUCH more and I consider a more polished and memorable experience. I played a samurai and followed closely the Fextralife walkthrough. I did almost all the extra content and every optional boss, mostly because I like being thorough in games. [h2] What I liked [/h2] - [b] Map, visuals and music. [/b] The Lands Between look fantastic and unique, and is a joy to watch and explore them. Art direction is incredible. - There is a good sense of [b] progression [/b], which is steady and keeps you going. -"
+    },
+    {
+      "recommendation_id": "242292359",
+      "voted_up": false,
+      "playtime_hours": 136.6,
+      "votes_up": 1,
+      "timestamp": "2026-11-28",
+      "language": "english",
+      "text": "i hate this game , i deadass cant play any other game after playing elden ring , now everything seems mid and as a 3/10 . If you wana enjoy any other game that aint from fromstofware dont touch nethier this or sekiro"
+    },
+    {
+      "recommendation_id": "242106425",
+      "voted_up": false,
+      "playtime_hours": 75.2,
+      "votes_up": 0,
+      "timestamp": "2026-11-27",
+      "language": "english",
+      "text": "Imagine not being able to play because late game they put in jumping puzzles in this amazing aerial maneuvering game. Falling apart city in the sky had me lost for over 4 hours. I kept dying because you have to jump, and the aerial movement is so ass, you slide, miss, or get lost and run in a circle because these devs thinks \"gameplay\" is 0 maps. The only reason this game takes so long is 0 direction. I just beat so many bosses, but i cant even go forward because i die to jumping. fix your game and give a marker after i lose 100k to your failed aerial movement"
+    },
+    {
+      "recommendation_id": "241906242",
+      "voted_up": false,
+      "playtime_hours": 348.9,
+      "votes_up": 1,
+      "timestamp": "2026-11-26",
+      "language": "english",
+      "text": "Worst PvP out of any Souls game by far. Fromsoft what the hell are you doing letting people spam AoE garbage and iframe dashes that chunk for 3/4 of your health bar. I'd rather get infinite'd to death by a splitleaf than turn into a braindead L2-mashing monkey. There also aren't any PvP covenants that do anything or have unique mechanics. FromSoft has fallen, total CoOper Death, bad red man forevah"
+    },
+    {
+      "recommendation_id": "241615160",
+      "voted_up": false,
+      "playtime_hours": 7.3,
+      "votes_up": 2,
+      "timestamp": "2026-11-25",
+      "language": "english",
+      "text": "idk, just don't think its for me. skill issue? that's probably part of it but I don't really like the vibe of the world and don't like how many parts of the game are left unexplained"
+    },
+    {
+      "recommendation_id": "214032645",
+      "voted_up": false,
+      "playtime_hours": 1.6,
+      "votes_up": 42,
+      "timestamp": "2025-12-23",
+      "language": "english",
+      "text": "I will never understand the Souls-like genre. Everybody seems to love it. I get recommended these games multiple times a year and yet every time I try one, it feels like the same experience all over again. When Dark Souls 1 and 2 were still a novelty I actually UNDERSTOOD the appeal. “The point is that it doesn’t handhold you” great. That made sense at the time. But this genre has been run into the ground. Over and over it’s the same setting, the same tone, the same \"mythic past\" or \"bleak dark future\" where the bloodied, tarnished, vanquished whatever must fight Eli the All-Mighty Executioner to prove their worth. It’s creatively stagnant. What really loses me is the design philosophy. What"
+    },
+    {
+      "recommendation_id": "216035794",
+      "voted_up": false,
+      "playtime_hours": 2.5,
+      "votes_up": 0,
+      "timestamp": "2026-01-15",
+      "language": "english",
+      "text": "bought this game because my friend convinced me to play it, we played for a few hours, and now it just collects dust in my library because we dont find the time to play it anymore, -49£ spent, i don't even play fantasy games, and i cant refund it."
+    },
+    {
+      "recommendation_id": "215168290",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 1,
+      "timestamp": "2026-01-04",
+      "language": "english",
+      "text": "this game is poorly optimized on pc, if you think you can just start up this game after downloading it then think again, apparently you have to mod it to get the 60fps cap unlocked in order to even enjoy the game, otherwise you experience frequent stuttering making the game borderline unplayable, I did some digging and this issue has been happening since last year when they released the dlc and the devs haven't seemed to bother patching it."
+    },
+    {
+      "recommendation_id": "214966233",
+      "voted_up": false,
+      "playtime_hours": 1.1,
+      "votes_up": 0,
+      "timestamp": "2026-01-02",
+      "language": "english",
+      "text": "I finally bought the game I’d been wanting for a long time, and I honestly can’t believe what I’m experiencing. I’ve already spent over an hour just trying to get a stable and reasonable FPS, and the game still randomly drops from 60 FPS down to 20 out of nowhere. This game is terribly optimized for PC. The fact that I’ve tried around 20 different “solutions” from YouTube videos and Google searches—each promising to make the game playable—says everything. The graphics settings barely matter at all. I can run similar games at 1440p, 60 FPS on medium settings without any issues, yet here even 1080p on low settings can’t deliver acceptable performance. I’m extremely disappointed. I expected a l"
+    },
+    {
+      "recommendation_id": "214736196",
+      "voted_up": false,
+      "playtime_hours": 2.0,
+      "votes_up": 0,
+      "timestamp": "2025-12-31",
+      "language": "english",
+      "text": "Game was laggy and unplayable. Even the opening cutscene was lagging. I tried lowering the graphics but still laggy. Apparently this might be a common issue with newer 50 series graphics cards after a quick google? Happily refunded."
+    },
+    {
+      "recommendation_id": "217588726",
+      "voted_up": false,
+      "playtime_hours": 0.2,
+      "votes_up": 16,
+      "timestamp": "2026-02-04",
+      "language": "english",
+      "text": "How does a PC port not have uncapped framerate or ultrawide support in 2026? Just play this on your console if you already own it, literally no reason to buy this."
+    },
+    {
+      "recommendation_id": "216603882",
+      "voted_up": false,
+      "playtime_hours": 1.2,
+      "votes_up": 16,
+      "timestamp": "2026-01-23",
+      "language": "english",
+      "text": "Great Game, Bad PC Experience Elden Ring is an incredible game held back by a frustratingly outdated PC implementation. Despite running on powerful modern hardware, the game is hard-locked to 60 FPS with no official option to uncap it. In modern PC gaming, this feels unacceptable. On high-refresh monitors, the game feels sluggish, heavy, and choppy, especially compared to newer soulslike titles such as Lords of the Fallen or Lies of P, which fully support uncapped framerates and modern display technology. Camera movement lacks fluidity, input feels delayed, and traversal never feels as smooth as it should—none of which are limitations of my hardware, but rather the game’s design choices. Wha"
+    },
+    {
+      "recommendation_id": "224914156",
+      "voted_up": false,
+      "playtime_hours": 0.1,
+      "votes_up": 5,
+      "timestamp": "2026-05-06",
+      "language": "english",
+      "text": "I simply adore Elden Ring, it's open world, yet densely packed with things to do. I still find new places or weapons to use every now and again. The bosses don't get old, I have hundreds of hours on my PS5. However, I can't recommend the PC version of the game, others have had this issue as well, all the way back to the launch of the PC release. The first time I booted this, I didn't even get to the title screen before it exited after displaying a white screen for around 3-4 seconds. I've tried every method of troubleshooting this game, trying to get it to work, tried everything online and nothing fixed it. So I refunded the game on Steam, I can't recommend a version of a game that sometimes"
+    },
+    {
+      "recommendation_id": "218792519",
+      "voted_up": false,
+      "playtime_hours": 1.4,
+      "votes_up": 1,
+      "timestamp": "2026-02-20",
+      "language": "english",
+      "text": "1) No ultrawide support. 2) FPS capped at 60. If I had known that ahead of time, I wouldn’t have bought it. I’ve never run into restrictions like this unless the game is genuinely old and predates ultrawide monitors. I didn’t even get to play, just spent my time making a character and trying to figure out how to force full‑screen. From what I’ve seen on YouTube, the game looks fantastic, which makes it even stranger that they limited it like this. It’s honestly disappointing. I requested a refund. I’m not going to play a game that only uses half my monitor despite supporting my native resolution, and that effectively kneecaps a 5080 in the process. If they ever remaster it, I'd love to revis"
+    },
+    {
+      "recommendation_id": "214785903",
+      "voted_up": false,
+      "playtime_hours": 0.3,
+      "votes_up": 2,
+      "timestamp": "2026-01-01",
+      "language": "english",
+      "text": "EAC consumes all my energy for this game. I had already obtained all the trophies on PS5, but recently I switched to a new computer and bought Elden Ring. I didn't expect that EAC would freeze me for 10 minutes every time I opened it. I couldn't find any effective solution online. I really don't understand what it means for a single-player game to torture players like this when opening it."
+    },
+    {
+      "recommendation_id": "216406853",
+      "voted_up": false,
+      "playtime_hours": 1.5,
+      "votes_up": 4,
+      "timestamp": "2026-01-20",
+      "language": "english",
+      "text": "I bought and played it was unappealing. I'll never understand the overhype for it. and thank you Steam for the refund."
+    },
+    {
+      "recommendation_id": "219169293",
+      "voted_up": false,
+      "playtime_hours": 1.3,
+      "votes_up": 5,
+      "timestamp": "2026-02-25",
+      "language": "english",
+      "text": "Love this game but it is unplayable right now. Get frequent freezes during gameplay that makes it impossible to enjoy this game"
+    },
+    {
+      "recommendation_id": "223482632",
+      "voted_up": false,
+      "playtime_hours": 2.3,
+      "votes_up": 1,
+      "timestamp": "2026-04-17",
+      "language": "english",
+      "text": "This game is TRASH super buged and doesn't want to run. I lost 5 hours of my life trying to fix this stupid game, it doesn't want to run, \"SCREEN FROZE\" problem. I gave rtx 5060 ti 16gb, 32gb ram ddr5, 4tb storage m2 so shut the fuck up with \"your pc is not good enough\". Good luck playing this trash. I want my money back🖕"
+    },
+    {
+      "recommendation_id": "216329914",
+      "voted_up": false,
+      "playtime_hours": 0.4,
+      "votes_up": 0,
+      "timestamp": "2026-01-19",
+      "language": "english",
+      "text": "If you want to play the game with the hardware you have, like an ultrawide monitor, and don't wanna mess with mods, then don't bother for now. Ultrawide not supported in the big 2026. Saw some workarounds that involve by-passing the anti-cheat, obviously a mod, and sure I'd be willing to do that—don't care about PVP for this game anyway. Will update review later after actually playing the game."
+    },
+    {
+      "recommendation_id": "215375322",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 0,
+      "timestamp": "2026-01-07",
+      "language": "english",
+      "text": "this is the worse game i have ever played the invasions system is actually the dumbest thing i have ever seen in a game i just want to enjoy coop instead getting snuck up on and dying in one hit this game is horrible"
+    },
+    {
+      "recommendation_id": "214602733",
+      "voted_up": false,
+      "playtime_hours": 2.8,
+      "votes_up": 1,
+      "timestamp": "2025-12-30",
+      "language": "english",
+      "text": "- no ultra wide support, or 1280x800 even when it says its steam deck verified. Classic fromsoftware - shitty anti cheat - really dislike when they shove coop elements down your throat. Wish all of it could just be disabled and removed from the game Gameplay wise, its just boring. Go in all directions, die, figure out where you die the least amount of times and just grind that area and proceed to another one. If you hate your life you will love elden ring"
+    },
+    {
+      "recommendation_id": "217416409",
+      "voted_up": false,
+      "playtime_hours": 1.9,
+      "votes_up": 7,
+      "timestamp": "2026-02-02",
+      "language": "english",
+      "text": "i can understand why people like it, and i too... kind of like it, and will probably play it again but seriously. the games unnecessarily punishing and you cant complain without millions of fans swarming you and saying things like \"It's for immersion\" or \"git guud/ur bad\" like yeah? i play games for fun not to get absurdly good at a game ill play for a dozen hours over a week or 2 then leave for a few months at least... My BIGGEST problemo is the \"no quest log\" thing, it may be fine for a character that lives in that world and is constantly facing death and needs to find things and do things and is constantly 24/7 there until death or success, but as a real person that leaves this world alon"
+    },
+    {
+      "recommendation_id": "214308164",
+      "voted_up": false,
+      "playtime_hours": 14.7,
+      "votes_up": 3,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "It is tiring once you hit the highest part of the game, being dead too much on boss fight and all loots gone. Doing exact same thing for 100th time to level up in vast open world that i can say unripe orange have more juices than this entire games. The more you level up the more currency you need. It not say 1K share to all line of stats. It 5K FOR ONE DIGITS OF STATS WHEN YOU HIGH ENOUGH. That like killing giants for 1 hour to get 5K. Story?. What is that even mean?. Grinding?. You need to have lot of holidays to finally learn one thing. Tutorial?. Only combat. The rest?. Find it yourself. Dont treat it like The Witcher where you can immerse yourself in the world and story with hundred of s"
+    },
+    {
+      "recommendation_id": "213972879",
+      "voted_up": false,
+      "playtime_hours": 7.2,
+      "votes_up": 7,
+      "timestamp": "2025-12-23",
+      "language": "english",
+      "text": "This game has the clunkiest combat of any game I have ever played - utter garbage and would not recommend EVER. Seriously a letdown after waiting years to buy this game on special. Pure disappointment - how it managed to become such a popular game is completely bewildering when it is realistically D-Tier."
+    },
+    {
+      "recommendation_id": "217990491",
+      "voted_up": false,
+      "playtime_hours": 9.0,
+      "votes_up": 2,
+      "timestamp": "2026-02-10",
+      "language": "english",
+      "text": "Great game, but locked at 16:9 and locked at 60 FPS. Fixable with unofficial mods, but the moment one has to alter game files to actually enjoy their ultrawide monitors and/or higher Hz monitors, especially 4 years after its release, that's when you understand the developer doesn't care about PC players."
+    },
+    {
+      "recommendation_id": "234721509",
+      "voted_up": false,
+      "playtime_hours": 9.7,
+      "votes_up": 1,
+      "timestamp": "2026-09-07",
+      "language": "english",
+      "text": "Take this with a grain of salt because I'm fairly certain this isn't my genre. But this game has too many random gotcha moments, like being teleported to a high difficulty area with fast travel locked off if you open the wrong chest near the beginning of the game (which is not telegraphed, it's just an ordinary chest). Or random objects that disobey the global reset rule on resting (elevators). Or bosses that have claustrophobic arenas where you spend more time fighting the camera than the boss (mad pumpkin head). As I say, for fans of the genre, this game may be excellent. It's very pretty, the art direction is superb, and the combat controls did *NOT* feel clunky (bar the continued insiste"
+    },
+    {
+      "recommendation_id": "216310710",
+      "voted_up": false,
+      "playtime_hours": 8.7,
+      "votes_up": 2,
+      "timestamp": "2026-01-19",
+      "language": "english",
+      "text": "*contains spoilers* Not sure what the appeal of this game is. I didn't enjoy the combat, the controls, the UI, or the depressing environments. Maybe the story is good, but I didn't get far enough to find out. The character progression also seemed non-existent; after 8 hours and 23 levels, my armor and stats were slightly better than when I started, but I didn't find a single equippable weapon or spell upgrade in that entire time. Not one. The final straw was when I was teleported into a zone that the game told me was safe and combat free, only to find myself after a bit of exploration locked inside an inescapable room with an nearly unbeatable summon, making me forfeit all of my runes with n"
+    },
+    {
+      "recommendation_id": "213701465",
+      "voted_up": false,
+      "playtime_hours": 14.9,
+      "votes_up": 3,
+      "timestamp": "2025-12-20",
+      "language": "english",
+      "text": "Severely overrated imo. Combat isn't fluid. Takes forever to traverse map even with fast travel system. Tried multiple times over the years since release to get hooked into the game but never really could. I appreciate the art and lore of the game but the combat feeling so slow paced and non fluid just makes it feel like a chore trying to complete the game."
+    },
+    {
+      "recommendation_id": "234012355",
+      "voted_up": false,
+      "playtime_hours": 3.7,
+      "votes_up": 0,
+      "timestamp": "2026-08-29",
+      "language": "english",
+      "text": "Forced difficulty. Terrible ¨Auto target¨. Camera is constantly off. Targeting breaks mid swing. Awful game."
+    },
+    {
+      "recommendation_id": "233916219",
+      "voted_up": false,
+      "playtime_hours": 8.7,
+      "votes_up": 0,
+      "timestamp": "2026-08-28",
+      "language": "english",
+      "text": "OMG I played it again cause I did not get a refund. Any way I respect the developers on the idea that the Player needs to show his worth. It is addictive I believe to people that hate themselves. Also it some way reminds me Diablo 2 when I first played it. The game is for those that like a challenge. Not built for people that just want a good story."
+    },
+    {
+      "recommendation_id": "232436434",
+      "voted_up": false,
+      "playtime_hours": 4.3,
+      "votes_up": 2,
+      "timestamp": "2026-08-09",
+      "language": "english",
+      "text": "way to hard for beginners i know a few people who agree we all just ended up deleting this game if they had a way to make the beginning more engaging for tutorial focused then i sure more people would play unfortunately till then i wont and i cant get my money back either"
+    },
+    {
+      "recommendation_id": "224031064",
+      "voted_up": false,
+      "playtime_hours": 4.3,
+      "votes_up": 2,
+      "timestamp": "2026-04-25",
+      "language": "english",
+      "text": "Planning on coming back and updating this review at some point because I know its a bit unfair of me to rate it negatively after having only scratching the surface of the game (from what I've heard/seen) and only having played it for 4 hours BUT: within those 4 hours I barely got to play the actual game. I don't have much experience with souls-likes but I have played my fair share of RPGs. In fact, one of the things I hate the most about most modern RPGs is the amount of hints and 'recommended paths' they do. I don't need a hint to pop up when I can't solve a puzzle within the first 30 seconds of encountering it and I don't need NPCs to use no-so-subtle dialogue to tell me which path may be "
+    },
+    {
+      "recommendation_id": "223975522",
+      "voted_up": false,
+      "playtime_hours": 8.2,
+      "votes_up": 1,
+      "timestamp": "2026-04-24",
+      "language": "english",
+      "text": "I play elden ring off n on for a good while all of sudden the game doesn't want to launch after checking driver updates, window updates etc, I still love this game after playing it on my ps4 but for some reason it doesn't want to launch anymore"
+    },
+    {
+      "recommendation_id": "215688987",
+      "voted_up": false,
+      "playtime_hours": 3.3,
+      "votes_up": 1,
+      "timestamp": "2026-01-10",
+      "language": "english",
+      "text": "Id say its my least favorite souls game but technically its better than demon souls and bloodborne I guess. 5 Reasons I don't like Elden Ring: 1} Open world and mounted combat really took away from the game. (pretty trees tho) 2}Often finding a boss in open world just lead to cheesing the Ai up onto a cliff and shooting at it a hundred times. ( i guess i didnt have to but if the dragons Ai is too braindead to get down im gonna shoot it) 3}What should have felt like pushing the envelope for souls games just creates bad framerate and being challenged by lagg but answering it with cheese or just ringing a bell for a summon feels like shit. 4}The progression is very misleading, sites of grace po"
+    },
+    {
+      "recommendation_id": "215365299",
+      "voted_up": false,
+      "playtime_hours": 18.8,
+      "votes_up": 0,
+      "timestamp": "2026-01-07",
+      "language": "english",
+      "text": "Tried this game for a \"not ending stream till I beat it\" challenge and was extremely disappointed. The idea for the game is great and I love the creativiy when it comes to the bosses but the game has many little bugs and qualtiy of life issues that make it boring and/or unplayable. I have a top end pc with a 50 series and everything and even on all lowest graphics, the game froze about every 30 seconds. Along with that I found many times I was stuck in an animation for much longer that I was supposed to be and would end up killed. For such a hyped up game I really expected a super polished playthrough but was let down. To those who enjoy this game I'm sorry I let y'all down and couldn't fini"
+    },
+    {
+      "recommendation_id": "215288231",
+      "voted_up": false,
+      "playtime_hours": 7.9,
+      "votes_up": 0,
+      "timestamp": "2026-01-06",
+      "language": "english",
+      "text": "The performance for the game is awful. I learned that it seems like it stems from windows 11 and the game not being optimized for it. I have a ryzen 7 9800xx3d and a 5070 gpu, and it runs a good bit worse than the ps5 version i also owned. I was really looking to playing with mods later down the line and recording game footage , but its gonna be a nightmare to run it isn't worth it ."
+    },
+    {
+      "recommendation_id": "215175587",
+      "voted_up": false,
+      "playtime_hours": 3.9,
+      "votes_up": 1,
+      "timestamp": "2026-01-04",
+      "language": "english",
+      "text": "don't get this game if you aren't a fan of souls games or just difficult games in general, tried forcing myself to like it and didn't work"
+    },
+    {
+      "recommendation_id": "235988300",
+      "voted_up": false,
+      "playtime_hours": 9.5,
+      "votes_up": 3,
+      "timestamp": "2026-09-24",
+      "language": "english",
+      "text": "The game isn't bad, but it is so overrated. While the open world is cool, it's not that interesting. None of the bosses have stuck with me, and any boss that isn't a main boss has nothing cool about them. The boss designs also just aren't that good or fun to go against. I never felt engaged when fighting the bosses, nor was I excited to face them again on a 2nd playful."
+    },
+    {
+      "recommendation_id": "214051080",
+      "voted_up": false,
+      "playtime_hours": 13.6,
+      "votes_up": 2,
+      "timestamp": "2025-12-24",
+      "language": "english",
+      "text": "There is a bug that causes the game to freeze at random times anywhere from 2-30 seconds. I have tried a number of the suggested fixes online and it hasnt fixed it"
+    },
+    {
+      "recommendation_id": "222695644",
+      "voted_up": false,
+      "playtime_hours": 8.5,
+      "votes_up": 3,
+      "timestamp": "2026-04-06",
+      "language": "english",
+      "text": "I'm a bit late to trying this out, but I've put in about 10 hours and I cannot get comfortable with the controls or how combat works in this game. I have plenty of other things than to do than suffer through this any longer. Onward to something else"
+    },
+    {
+      "recommendation_id": "234140831",
+      "voted_up": false,
+      "playtime_hours": 14.3,
+      "votes_up": 2,
+      "timestamp": "2026-08-31",
+      "language": "english",
+      "text": "Body type 1 and 2. Wouldn't expect it from dark souls but here we are. P.S add stager/ posture break bars to bosses. These things exist but players have to guess when the boss will stager, unless they go to the wiki. Stupid game design choice."
+    },
+    {
+      "recommendation_id": "214719979",
+      "voted_up": false,
+      "playtime_hours": 10.8,
+      "votes_up": 2,
+      "timestamp": "2025-12-31",
+      "language": "english",
+      "text": "This is the first time playing this style of game, and I've seen both the good and bad reviews. I figured I'd give it a shot, but after 10.9 hours of attempt - with two different characters - I'm throwing in the towel. While it appears there is a plethora of content, the various areas of the game clearly are locked behind high-level bosses who one-/two-shot players. Even within the early area of the game, there are mini-boss characters who absolutely wreck, without the player having a chance apart from staying out of their view. Going into a swampy area and heading toward a small island resulted in a massive dragon that dropped out of the sky and one-shot'd me without so much as a \"Good even"
+    },
+    {
+      "recommendation_id": "214284774",
+      "voted_up": false,
+      "playtime_hours": 7.2,
+      "votes_up": 6,
+      "timestamp": "2025-12-26",
+      "language": "english",
+      "text": "i genuinely don't know how people have come to the conclusion that this is a 10/10 game. for any non Miyazaki glazer, this game has glaring design decisions that serve no purpose other than to make the game Hard with no justifications other than... tradition? Fromsoft has not really innovated their game design in 10yrs. really nothing has changed & that's sad guys. you shouldn't settle for the same shit over and over. a game shouldn't waste your time so thoroughly as this does. a game shouldn't hide important features from you that make it so that you HAVE to go lookup basic information outside of the game. when you put down a game you should be able to point out what specific parts made you"
+    },
+    {
+      "recommendation_id": "224936733",
+      "voted_up": false,
+      "playtime_hours": 8.8,
+      "votes_up": 1,
+      "timestamp": "2026-05-07",
+      "language": "english",
+      "text": "got 8 hours in and got invaded tryna play with my girl were both new and we got hacked and without owning dlc i now have achievements for end game dlc bosses and lost my character cuz it won't load now"
+    },
+    {
+      "recommendation_id": "217789155",
+      "voted_up": false,
+      "playtime_hours": 8.3,
+      "votes_up": 0,
+      "timestamp": "2026-02-07",
+      "language": "english",
+      "text": "It pains me to write this because Elden Ring is probably in my top ten games. I have completed it 4 times on console and while my PC is a much more powerful machine, I sadly had a much smoother and overall better experience on Playstation. My PC does not seem to struggle running this, it never gets hot, it simply cannot keep it smooth, with frame drops nearly constantly. The game itself is an absolute joy. The atmosphere, art design, music and world building go together to create an amazing and unique experience. That being said, I cannot recommend picking this up on PC. Lag is the true boss on this one."
+    },
+    {
+      "recommendation_id": "214292672",
+      "voted_up": false,
+      "playtime_hours": 6.6,
+      "votes_up": 1,
+      "timestamp": "2025-12-27",
+      "language": "english",
+      "text": "maliketh is the biggest piece of fucking shit you will ever play in a videogame ever. He has zero aura and is not fun at all. Genuinly fuck him whoever made him can rot in hell and get molested by the devil himself"
+    },
+    {
+      "recommendation_id": "222977441",
+      "voted_up": false,
+      "playtime_hours": 7.4,
+      "votes_up": 2,
+      "timestamp": "2026-04-10",
+      "language": "english",
+      "text": "When I bought this game I was under the impression that it would be a fun but challenging boss fighting game. However I was sadly mistaken when I found out all of the flaws from this game. Its sad knowing that in 95% of the encounters with these bosses there is nothing I can do. What I mean by this is when I dodge 1 of 2 things happen either nothing at all because the input dosent register or there is just so much input delay that im hit by the attack. What a shame... this also dosent include the clunky awkward feeling of fighting in this game. The bosses have a 3 hour wind up and the swing is instant making it IMPOSSIBLE TO TIME THE DODGE. overall this game is horrid and I would NOT RECCOME"
+    },
+    {
+      "recommendation_id": "224698828",
+      "voted_up": false,
+      "playtime_hours": 13.1,
+      "votes_up": 0,
+      "timestamp": "2026-05-03",
+      "language": "english",
+      "text": "I don't recommend this game. I think that it should be reasonably possible for new players to make progress without a guide. That said, after 11 hours of gameplay, I do enjoy it. Just be prepared to swallow your pride and look stuff up."
+    },
+    {
+      "recommendation_id": "234569087",
+      "voted_up": false,
+      "playtime_hours": 7.4,
+      "votes_up": 1,
+      "timestamp": "2026-09-05",
+      "language": "english",
+      "text": "FRANKLY I hate this game with a passion everyone speaks in riddles no sense of where to go and what to do. Rune bears are the worst the first boss is atrocious the hoops you have to jump through for co-op leading me to put the game down and not pick it up again when I do open it up its for a few minutes after remembering the trauma of any enemy i see in the distance. I have never played any dark souls or souls games"
+    }
+  ],
+  "community_context": [
+    {
+      "source": "steam_news",
+      "title": "Для Elden Ring вышел масштабный текстурный ремастер объёмом 63 ГБ, улучшающий около 10 000 текстур до разрешения 4K",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137126982",
+      "snippet": "Моддер под ником DeathTheReaper9 выпустил масштабную графическую модификацию для Elden Ring, которая обновляет около 10 000 текстур как в оригинальной игре, так и в дополнении Shadow of the Erdtree. Модификация повышает детализацию скал, дорог, крепостных стен, подземелий, брони, оружия и боссов, сохраняя оригинальную цветовую гамму, характер теней"
+    },
+    {
+      "source": "steam_news",
+      "title": "Для Elden Ring вышел мод с полноценной трассировкой пути в реальном времени, поддержкой DLSS, FSR и XeSS",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137114634",
+      "snippet": "Моддер под ником TRAPPUSSI выпустил масштабную графическую модификацию Elden Ring Path Tracing & Beyond, добавляющую в ролевой экшен FromSoftware полноценную трассировку пути (Path Tracing) в реальном времени. Модификация существенно перерабатывает систему освещения. Солнечный свет, свет неба, фонарей и светящихся объектов теперь рассчитывается с и"
+    },
+    {
+      "source": "steam_news",
+      "title": "Новое исследование показывает, как Dark Souls и Elden Ring помогли игрокам осознать неизбежность смерти в реальной жизни",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137109130",
+      "snippet": "Группа исследователей из южнокорейского Университета Ханьян опубликовала научную работу в области психологии, которая по меркам современной игровой индустрии кажется очень необычной. Ученые подробно проанализировали отношение к гибели в играх от FromSoftware, чтобы выяснить способность виртуального опыта служить современной формой философской конце"
+    },
+    {
+      "source": "wikipedia",
+      "title": "Glossary of video game terms",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+      "snippet": "2013. \"Gimp\". Retrieved 2026-07-13. Winslow, Levi (April 22, 2022). \"Elden Ring YouTuber Crushes Malenia And 'Git Gud' Reddit Losers\". Kotaku. Retrieved"
+    }
+  ]
+}
